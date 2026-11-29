@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T01:26",
+ "generated": "2026-11-29T07:28",
  "topics": [
   "Law",
   "Politics",
@@ -16,23 +16,19 @@
    "ok": true,
    "count": 0
   },
-  "Judge Business School": {
+  "EA Cambridge": {
    "ok": true,
-   "count": 6
-  },
-  "King's E-Lab": {
-   "ok": true,
-   "count": 5
-  },
-  "Centre of Governance and Human Rights (CGHR)": {
-   "ok": true,
-   "count": 0
+   "count": 1
   },
   "Institute of Criminology": {
    "ok": true,
    "count": 0
   },
-  "Bennett": {
+  "King's E-Lab": {
+   "ok": true,
+   "count": 5
+  },
+  "POLIS (Politics & International Studies)": {
    "ok": true,
    "count": 0
   },
@@ -40,17 +36,21 @@
    "ok": true,
    "count": 2
   },
-  "POLIS (Politics & International Studies)": {
+  "Judge Business School": {
    "ok": true,
-   "count": 0
-  },
-  "EA Cambridge": {
-   "ok": true,
-   "count": 1
+   "count": 6
   },
   "Faculty of Law": {
    "ok": true,
    "count": 19
+  },
+  "Centre of Governance and Human Rights (CGHR)": {
+   "ok": true,
+   "count": 1
+  },
+  "Bennett": {
+   "ok": true,
+   "count": 0
   },
   "Centre for Geopolitics": {
    "ok": true,
@@ -284,15 +284,40 @@
    "alsoListed": [
     {
      "source": "Faculty of Law",
-     "url": "https://www.law.cam.ac.uk/events/professor-andreas-von-hirsch-memorial-event"
+     "url": "https://www.law.cam.ac.uk/press/events/2026/12/institute-criminology-professor-andreas-von-hirsch-memorial-event"
     },
     {
      "source": "Faculty of Law",
-     "url": "https://www.law.cam.ac.uk/press/events/2026/12/institute-criminology-professor-andreas-von-hirsch-memorial-event"
+     "url": "https://www.law.cam.ac.uk/events/professor-andreas-von-hirsch-memorial-event"
     }
    ],
    "access": "register",
    "accessNote": "Please register to attend either in-person or online by clicking the link at the bottom of this page.",
+   "highlight": false,
+   "highlightWhy": []
+  },
+  {
+   "id": "centre-understanding-refusing-finding-inspiration-towards-a-living-critique-of-domination",
+   "title": "Understanding, Refusing, Finding Inspiration: Towards a Living Critique of Domination",
+   "start": "2026-12-02T17:00",
+   "end": "2026-12-02T18:30",
+   "allDay": false,
+   "venue": "Room SG2, Alison Richard Building, 7 West Road, Cambridge, CB3 9DP",
+   "speaker": "",
+   "organiser": "Centre of Governance and Human Rights (CGHR)",
+   "series": "",
+   "description": "In this talk, Martin Breaugh proposes a “living critique of domination” grounded in three gestures for radically rethinking politics and rediscovering emancipatory horizons.",
+   "url": "https://www.cghr.polis.cam.ac.uk/events/understanding-refusing-finding-inspiration-towards-a-living-critique-of-domination/",
+   "source": "Centre of Governance and Human Rights (CGHR)",
+   "sourceGroup": "Research centre",
+   "booking": "https://ctrp-cghr-martin-breaugh.eventbrite.co.uk",
+   "topics": [
+    "Rights & Justice",
+    "Politics"
+   ],
+   "alsoListed": [],
+   "access": "register",
+   "accessNote": "",
    "highlight": false,
    "highlightWhy": []
   },
