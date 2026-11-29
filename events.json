@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T13:14",
+ "generated": "2026-11-29T19:07",
  "topics": [
   "Law",
   "Politics",
@@ -20,6 +20,10 @@
    "ok": true,
    "count": 1
   },
+  "Institute of Criminology": {
+   "ok": true,
+   "count": 0
+  },
   "Cambridge Enterprise": {
    "ok": true,
    "count": 2
@@ -32,17 +36,17 @@
    "ok": true,
    "count": 6
   },
-  "Institute of Criminology": {
-   "ok": true,
-   "count": 0
-  },
   "King's E-Lab": {
    "ok": true,
-   "count": 5
+   "count": 4
   },
   "Faculty of Law": {
    "ok": true,
    "count": 19
+  },
+  "Centre for Geopolitics": {
+   "ok": true,
+   "count": 3
   },
   "Centre of Governance and Human Rights (CGHR)": {
    "ok": true,
@@ -51,10 +55,6 @@
   "Bennett": {
    "ok": true,
    "count": 0
-  },
-  "Centre for Geopolitics": {
-   "ok": true,
-   "count": 3
   },
   "Eventbrite": {
    "ok": true,
@@ -67,30 +67,6 @@
   }
  },
  "events": [
-  {
-   "id": "elab-6aa94fc5fe463936242563f7",
-   "title": "Laidlaw Programme Leadership and Research Day",
-   "start": "2026-11-29T09:00",
-   "end": "2026-11-29T17:00",
-   "allDay": false,
-   "venue": "",
-   "speaker": "",
-   "organiser": "King's Entrepreneurship Lab (King's E-Lab)",
-   "series": "",
-   "description": "Leadership and Research Training for our Laidlaw Scholars. By invite only.",
-   "url": "https://www.kingselab.org/all-events/904x7kfghlh3eqs4unehuuj8cstksw",
-   "source": "King's E-Lab",
-   "sourceGroup": "Entrepreneurship",
-   "booking": null,
-   "topics": [
-    "Entrepreneurship"
-   ],
-   "alsoListed": [],
-   "access": "",
-   "accessNote": "",
-   "highlight": false,
-   "highlightWhy": []
-  },
   {
    "id": "ce-commercialisation-101-online-essentials",
    "title": "Commercialisation 101: Online Essentials",
