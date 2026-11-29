@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T19:05",
+ "generated": "2026-11-29T01:26",
  "topics": [
   "Law",
   "Politics",
@@ -16,22 +16,6 @@
    "ok": true,
    "count": 0
   },
-  "EA Cambridge": {
-   "ok": true,
-   "count": 1
-  },
-  "POLIS (Politics & International Studies)": {
-   "ok": true,
-   "count": 0
-  },
-  "Cambridge Enterprise": {
-   "ok": true,
-   "count": 2
-  },
-  "Institute of Criminology": {
-   "ok": true,
-   "count": 0
-  },
   "Judge Business School": {
    "ok": true,
    "count": 6
@@ -40,21 +24,37 @@
    "ok": true,
    "count": 5
   },
-  "Faculty of Law": {
-   "ok": true,
-   "count": 20
-  },
-  "Centre for Geopolitics": {
-   "ok": true,
-   "count": 3
-  },
   "Centre of Governance and Human Rights (CGHR)": {
    "ok": true,
-   "count": 1
+   "count": 0
+  },
+  "Institute of Criminology": {
+   "ok": true,
+   "count": 0
   },
   "Bennett": {
    "ok": true,
    "count": 0
+  },
+  "Cambridge Enterprise": {
+   "ok": true,
+   "count": 2
+  },
+  "POLIS (Politics & International Studies)": {
+   "ok": true,
+   "count": 0
+  },
+  "EA Cambridge": {
+   "ok": true,
+   "count": 1
+  },
+  "Faculty of Law": {
+   "ok": true,
+   "count": 19
+  },
+  "Centre for Geopolitics": {
+   "ok": true,
+   "count": 3
   },
   "Eventbrite": {
    "ok": true,
@@ -67,30 +67,6 @@
   }
  },
  "events": [
-  {
-   "id": "dept-www-law-cam-ac-uk-events-cambridge-medical-law-society-debate-thbt-patient-autonomy-should-prevail-over-medical",
-   "title": "Cambridge Medical Law Society debate: 'THBT patient autonomy should prevail over medical paternalism '",
-   "start": "2026-11-28T18:00",
-   "end": "2026-11-28T19:30",
-   "allDay": false,
-   "venue": "Christ's College, Yusuf Hamied Theatre",
-   "speaker": "",
-   "organiser": "Faculty of Law",
-   "series": "",
-   "description": "Date/time: \n\n Saturday 28 November 2026 \n\n 6:00pm to 7:30pm\n\n Location: \n\n Christ's College, Yusuf Hamied Theatre\n\n Sign up\n\n About \n\n Join us for an interactive debate on a topical issue at the intersection of medicine, ethics and law. Expect competing perspectives, audience participation and plenty of room for discussion.\n Depending on numbers, we will have 2-3 speakers on each side presenting 6 minute speeches each. POIs can be made between the 1st and 6th minute of the speech by the opposing team or by audience members. There will be an opportunity for both sides to give a 4 minute reply speech at the end, if they would like to do so. \n\nInterested in spectating? You are more than welcome. As mentioned above, there will be opportunities to contribute to the debate by making POIs. At the end, you will be able to deliver your verdict by voting on the motion. No sign-up for spectating required, but you may want to if you would like a reminder email prior. \n Instagram: @cumedlawsociety\n Email: cumls@cambridgesu.co.uk (to join the mailing list)\n\n Contact \n\n Email: cumls@cambridgesu.co.uk",
-   "url": "https://www.law.cam.ac.uk/events/cambridge-medical-law-society-debate-thbt-patient-autonomy-should-prevail-over-medical",
-   "source": "Faculty of Law",
-   "sourceGroup": "Department",
-   "booking": null,
-   "topics": [
-    "Law"
-   ],
-   "alsoListed": [],
-   "access": "open",
-   "accessNote": "No sign-up for spectating required, but you may want to if you would like a reminder email prior.",
-   "highlight": false,
-   "highlightWhy": []
-  },
   {
    "id": "elab-6aa94fc5fe463936242563f7",
    "title": "Laidlaw Programme Leadership and Research Day",
@@ -317,31 +293,6 @@
    ],
    "access": "register",
    "accessNote": "Please register to attend either in-person or online by clicking the link at the bottom of this page.",
-   "highlight": false,
-   "highlightWhy": []
-  },
-  {
-   "id": "centre-understanding-refusing-finding-inspiration-towards-a-living-critique-of-domination",
-   "title": "Understanding, Refusing, Finding Inspiration: Towards a Living Critique of Domination",
-   "start": "2026-12-02T17:00",
-   "end": "2026-12-02T18:30",
-   "allDay": false,
-   "venue": "Room SG2, Alison Richard Building, 7 West Road, Cambridge, CB3 9DP",
-   "speaker": "",
-   "organiser": "Centre of Governance and Human Rights (CGHR)",
-   "series": "",
-   "description": "In this talk, Martin Breaugh proposes a “living critique of domination” grounded in three gestures for radically rethinking politics and rediscovering emancipatory horizons.",
-   "url": "https://www.cghr.polis.cam.ac.uk/events/understanding-refusing-finding-inspiration-towards-a-living-critique-of-domination/",
-   "source": "Centre of Governance and Human Rights (CGHR)",
-   "sourceGroup": "Research centre",
-   "booking": "https://ctrp-cghr-martin-breaugh.eventbrite.co.uk",
-   "topics": [
-    "Rights & Justice",
-    "Politics"
-   ],
-   "alsoListed": [],
-   "access": "register",
-   "accessNote": "",
    "highlight": false,
    "highlightWhy": []
   },
