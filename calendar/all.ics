@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:ce-commercialisation-101-online-essentials@cambridge-events
-DTSTAMP:20261130T133503Z
+DTSTAMP:20261130T192011Z
 DTSTART;TZID=Europe/London:20261130T093000
 DTEND;TZID=Europe/London:20261130T103000
 SUMMARY:Commercialisation 101: Online Essentials
@@ -39,7 +39,7 @@ DESCRIPTION:Cambridge Enterprise\nTopics: Entrepreneurship\nDetails: https:
 END:VEVENT
 BEGIN:VEVENT
 UID:jbs-retail-capital-in-venture-capital@cambridge-events
-DTSTAMP:20261130T133503Z
+DTSTAMP:20261130T192011Z
 DTSTART;TZID=Europe/London:20261201T111500
 DTEND;TZID=Europe/London:20261201T123000
 SUMMARY:Retail capital as a stepping stone in venture capital: theory and e
@@ -54,7 +54,7 @@ DESCRIPTION:Finance Seminar Series On-campus events Research seminars\nTopi
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-274454@cambridge-events
-DTSTAMP:20261130T133503Z
+DTSTAMP:20261130T192011Z
 DTSTART;TZID=Europe/London:20261201T130000
 DTEND;TZID=Europe/London:20261201T170000
 SUMMARY:Observing Empire: A systems-theoretical perspective on colonial vio
@@ -82,7 +82,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:dept-www-law-cam-ac-uk-press-events-2026-12-talking-animals-law-and-phi
  losophy-e@cambridge-events
-DTSTAMP:20261130T133503Z
+DTSTAMP:20261130T192011Z
 DTSTART;TZID=Europe/London:20261201T170000
 DTEND;TZID=Europe/London:20261201T180000
 SUMMARY:Talking Animals\, Law and Philosophy event: 'Whale Legal Personhood
@@ -106,7 +106,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:dept-www-law-cam-ac-uk-events-cambridge-legal-theory-discussion-group-c
  ltdg-cons@cambridge-events
-DTSTAMP:20261130T133503Z
+DTSTAMP:20261130T192011Z
 DTSTART;TZID=Europe/London:20261201T181500
 DTEND;TZID=Europe/London:20261201T194500
 SUMMARY:Cambridge Legal Theory Discussion Group (CLTDG): 'Is Consent Fundam
@@ -134,28 +134,30 @@ DESCRIPTION:Faculty of Law\nTopics: Law\, Criminology\nDetails: https://www
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-274462@cambridge-events
-DTSTAMP:20261130T133503Z
+DTSTAMP:20261130T192011Z
 DTSTART;TZID=Europe/London:20261202T130000
 DTEND;TZID=Europe/London:20261202T140000
 SUMMARY:Climate Diplomacy
+LOCATION:Lecture Room 4\, Department of Engineering
 URL:https://talks.cam.ac.uk/talk/index/274462/
-CATEGORIES:International,Policy
-DESCRIPTION:Speaker: Tom Pravda\nCentre for Climate Repair\nTopics: Interna
- tional\, Policy\nDetails: https://talks.cam.ac.uk/talk/index/274462/\nForm
- er Senior UK diplomat\, Tom Pravda\, will speak on how to navigate the oft
- en difficult terrain of communicating climate action\, including climate r
- epair. \n\n Tom Pravda is a former Senior UK Diplomat\, specialising in in
- ternational security. His roles included overseeing UK policies on Iran\, 
- Syria\, COVID vaccines\, Climate Security\, and countering the Islamic Sta
- te. He has consulted for a range of public and private sector clients incl
- uding the UN\, US Government and Oxford Analytica. He has founded and led 
- a number of international NGOs\, including the world’s largest campaigni
- ng group\, Avaaz.org. He left government to set up Climate Hub\, which wor
- ks to improve the management of climate risk.
+CATEGORIES:Politics,International
+DESCRIPTION:Speaker: Tom Pravda\nCentre for Climate Repair\nTopics: Politic
+ s\, International\nDetails: https://talks.cam.ac.uk/talk/index/274462/\nFo
+ rmer UK diplomat\, Tom Pravda\, on how to navigate the tricky terrain of e
+ ngaging governments and activists on climate repair\, and the far less tri
+ cky task of engaging the general public.\n\n Tom Pravda is a former Senior
+  UK Diplomat\, specialising in international security. His roles included 
+ overseeing UK policies on Iran\, Syria\, COVID vaccines\, Climate Security
+ \, and countering the Islamic State. He has consulted for a range of publi
+ c and private sector clients including the UN\, US Government and Oxford A
+ nalytica. He has founded and led a number of international NGOs\, includin
+ g the world’s largest campaigning group\, Avaaz.org. He left government 
+ to set up Climate Hub\, which works to improve the management of climate r
+ isk.
 END:VEVENT
 BEGIN:VEVENT
 UID:jbs-the-value-of-codifying-organisational-knowledge@cambridge-events
-DTSTAMP:20261130T133503Z
+DTSTAMP:20261130T192011Z
 DTSTART;TZID=Europe/London:20261202T150000
 DTEND;TZID=Europe/London:20261202T160000
 SUMMARY:The value of codifying organisational knowledge
@@ -171,7 +173,7 @@ DESCRIPTION:Economics and Policy seminar series On-campus events Research s
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-273144@cambridge-events
-DTSTAMP:20261130T133503Z
+DTSTAMP:20261130T192011Z
 DTSTART;TZID=Europe/London:20261202T170000
 DTEND;TZID=Europe/London:20261202T190000
 SUMMARY:Institute of Criminology - Professor Andreas von Hirsch Memorial Ev
@@ -199,7 +201,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:centre-understanding-refusing-finding-inspiration-towards-a-living-crit
  ique-of-d@cambridge-events
-DTSTAMP:20261130T133503Z
+DTSTAMP:20261130T192011Z
 DTSTART;TZID=Europe/London:20261202T170000
 DTEND;TZID=Europe/London:20261202T183000
 SUMMARY:Understanding\, Refusing\, Finding Inspiration: Towards a Living Cr
@@ -220,7 +222,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:centre-gender-populism-and-the-far-right-a-case-study-of-germanys-afd@c
  ambridge-events
-DTSTAMP:20261130T133503Z
+DTSTAMP:20261130T192011Z
 DTSTART;TZID=Europe/London:20261202T173000
 DTEND;TZID=Europe/London:20261202T190000
 SUMMARY:The AfD\, gender and the normalisation of right-wing extremism
@@ -233,7 +235,7 @@ DESCRIPTION:Centre for Geopolitics\nTopics: International\nDetails: https:/
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-273722@cambridge-events
-DTSTAMP:20261130T133503Z
+DTSTAMP:20261130T192011Z
 DTSTART;TZID=Europe/London:20261202T180000
 DTEND;TZID=Europe/London:20261202T193000
 SUMMARY:St Catharine's Political Economy Seminar - Professor Shailaja Fenne
@@ -258,31 +260,36 @@ DESCRIPTION:Speaker: Professor Shailaja Fennell\, Uiversity of Cambridge\nS
  or of the Centre of South Asian Studies.
 END:VEVENT
 BEGIN:VEVENT
-UID:dept-www-law-cam-ac-uk-events-private-law-seminar-series-tindall-v-tham
- es-valley@cambridge-events
-DTSTAMP:20261130T133503Z
+UID:dept-www-law-cam-ac-uk-events-private-law-seminar-series-wrong-sort-dig
+ nity@cambridge-events
+DTSTAMP:20261130T192011Z
 DTSTART;TZID=Europe/London:20261203T130000
 DTEND;TZID=Europe/London:20261203T140000
-SUMMARY:Private Law Seminar Series: 'Tindall v Thames Valley Police: the en
- d of assumption of responsibility'
+SUMMARY:Private Law Seminar Series: 'The Wrong Sort of Dignity'
 LOCATION:Faculty of Law\, David Williams Building
-URL:https://www.law.cam.ac.uk/events/private-law-seminar-series-tindall-v-t
- hames-valley-police-end-assumption-responsibility
-CATEGORIES:Law,Criminology
-DESCRIPTION:Faculty of Law\nTopics: Law\, Criminology\nDetails: https://www
- .law.cam.ac.uk/events/private-law-seminar-series-tindall-v-thames-valley-p
- olice-end-assumption-responsibility\nNo sign-up needed\nDate/time: \n\n Th
- ursday 3 December 2026 \n\n 1:00pm to 2:00pm\n\n Location: \n\n Faculty of
-  Law\, David Williams Building\n\n G24\n\n About \n\n Speaker: Professor H
- elen Scott (University of Cambridge)\n Note: Sandwiches served in G24 betw
- een 12.30pm and 1pm\; seminar to commence in the G24 at 1pm.\n This semina
- r is open to all LLM\, MCL and PhD students\, Faculty members and Faculty 
- visitors.
+URL:https://www.law.cam.ac.uk/events/private-law-seminar-series-wrong-sort-
+ dignity
+CATEGORIES:Law
+DESCRIPTION:Faculty of Law\nTopics: Law\nDetails: https://www.law.cam.ac.uk
+ /events/private-law-seminar-series-wrong-sort-dignity\nNo sign-up needed\n
+ Professor Helen Scott (University of Cambridge)\n\n Date/time: \n\n Thursd
+ ay 3 December 2026 \n\n 1:00pm to 2:00pm\n\n Location: \n\n Faculty of Law
+ \, David Williams Building\n\n G24\n\n About \n\n To appear in Boonzaier\,
+  Moshikaro\, Scott and Visser (eds)\, Looking for Trouble: Essays in Honou
+ r of Anton Fagan\n(Juta\, forthcoming)\n It has been said (mainly by Engli
+ sh professors of Roman law) that classical iniuria was unified by the conc
+ ept of contempt or disrespect: that the defendant’s intention was not me
+ rely a requirement for success in the actio iniuriarum but lay at the very
+  heart of the delict. Indeed\, some have claimed that classical iniuria ha
+ d no physical element at all\, insofar as any conduct expressive of a cont
+ emptuous mental state could attract liability under the action. Such a del
+ ict presents a puzzle for contemporary tort lawyers.\n A Hohfeldian analys
+ is of Roman iniuria suggests that the ri
 END:VEVENT
 BEGIN:VEVENT
 UID:dept-www-law-cam-ac-uk-events-ceenrg-seminars-applying-climate-ethics-p
  olicy-met@cambridge-events
-DTSTAMP:20261130T133503Z
+DTSTAMP:20261130T192011Z
 DTSTART;TZID=Europe/London:20261203T150000
 DTEND;TZID=Europe/London:20261203T160000
 SUMMARY:CEENRG Seminars: 'Applying Climate Ethics to Policy\, a Methodology
@@ -310,7 +317,7 @@ DESCRIPTION:Faculty of Law\nTopics: Law\, Policy\nDetails: https://www.law.
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-273463@cambridge-events
-DTSTAMP:20261130T133503Z
+DTSTAMP:20261130T192011Z
 DTSTART;TZID=Europe/London:20261203T171500
 DTEND;TZID=Europe/London:20261203T190000
 SUMMARY:Financing Foreign Policy: UK Government–Bank Relations During the
@@ -334,7 +341,7 @@ DESCRIPTION:Speaker: Catherine Lefevre\, Glasgow\nCore Seminar in Economic
 END:VEVENT
 BEGIN:VEVENT
 UID:elab-6ac8d6d2677c0f2331acd7cb@cambridge-events
-DTSTAMP:20261130T133503Z
+DTSTAMP:20261130T192011Z
 DTSTART;TZID=Europe/London:20261203T173000
 DTEND;TZID=Europe/London:20261203T183000
 SUMMARY:Rebuild Identity First: Failing Well with Rachel Higham
@@ -350,7 +357,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ce-from-research-to-resonance-turning-ideas-into-ventures@cambridge-eve
  nts
-DTSTAMP:20261130T133503Z
+DTSTAMP:20261130T192011Z
 DTSTART;TZID=Europe/London:20261204T093000
 DTEND;TZID=Europe/London:20261204T103000
 SUMMARY:From Research to Resonance: Turning Ideas into Ventures
@@ -364,7 +371,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:dept-www-law-cam-ac-uk-events-humanities-exploration-day-2026@cambridge
  -events
-DTSTAMP:20261130T133503Z
+DTSTAMP:20261130T192011Z
 DTSTART;TZID=Europe/London:20261204T093000
 DTEND;TZID=Europe/London:20261204T143000
 SUMMARY:Humanities Exploration Day 2026
@@ -391,7 +398,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:dept-www-law-cam-ac-uk-press-events-2026-12-lunchtime-conversation-what
  -special-@cambridge-events
-DTSTAMP:20261130T133503Z
+DTSTAMP:20261130T192011Z
 DTSTART;TZID=Europe/London:20261204T130000
 DTEND;TZID=Europe/London:20261204T140000
 SUMMARY:LCIL lunchtime conversation: 'What is Special about the Special Tri
@@ -420,7 +427,7 @@ DESCRIPTION:Faculty of Law\nTopics: Law\, International\, Criminology\nDeta
 END:VEVENT
 BEGIN:VEVENT
 UID:centre-belarus-and-the-baltic-after-2022@cambridge-events
-DTSTAMP:20261130T133503Z
+DTSTAMP:20261130T192011Z
 DTSTART;TZID=Europe/London:20261204T173000
 DTEND;TZID=Europe/London:20261204T190000
 SUMMARY:Belarus and the Baltic after 2022
@@ -431,7 +438,7 @@ DESCRIPTION:Centre for Geopolitics\nTopics: International\nDetails: https:/
 END:VEVENT
 BEGIN:VEVENT
 UID:elab-6afb0228b1f9cf292ded16a4@cambridge-events
-DTSTAMP:20261130T133503Z
+DTSTAMP:20261130T192011Z
 DTSTART;TZID=Europe/London:20261205T123000
 DTEND;TZID=Europe/London:20261205T143000
 SUMMARY:Essay Competition Prizegiving Ceremony
@@ -445,7 +452,7 @@ DESCRIPTION:King's Entrepreneurship Lab (King's E-Lab)\nTopics: Entrepreneu
 END:VEVENT
 BEGIN:VEVENT
 UID:ea-YDtcUYfkrGcFoHeventsluma@cambridge-events
-DTSTAMP:20261130T133503Z
+DTSTAMP:20261130T192011Z
 DTSTART;TZID=Europe/London:20261205T190000
 DTEND;TZID=Europe/London:20261205T223000
 SUMMARY:Pub Social
@@ -460,7 +467,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jbs-research-showcase-climate-adaptation-in-small-island-states@cambrid
  ge-events
-DTSTAMP:20261130T133503Z
+DTSTAMP:20261130T192011Z
 DTSTART;TZID=Europe/London:20261207T123000
 DTEND;TZID=Europe/London:20261207T140000
 SUMMARY:Research showcase: Climate adaptation in small island states
@@ -477,7 +484,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:centre-historys-dead-hand-grip-joseph-ledford-and-daniel-j-sargent-book
  -talk@cambridge-events
-DTSTAMP:20261130T133503Z
+DTSTAMP:20261130T192011Z
 DTSTART;TZID=Europe/London:20261210T160000
 DTEND;TZID=Europe/London:20261210T173000
 SUMMARY:‘History’s Dead-Hand Grip’: Joseph Ledford and Daniel J. Sarg
@@ -491,7 +498,7 @@ DESCRIPTION:Centre for Geopolitics\nTopics: International\nDetails: https:/
 END:VEVENT
 BEGIN:VEVENT
 UID:elab-6b087f41842ab15edaff34f1@cambridge-events
-DTSTAMP:20261130T133503Z
+DTSTAMP:20261130T192011Z
 DTSTART;TZID=Europe/London:20261210T173000
 DTEND;TZID=Europe/London:20261210T183000
 SUMMARY:Food Security and Innovation with Henry Dimbleby (Co-Founder of LEO
@@ -510,7 +517,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:dept-www-law-cam-ac-uk-press-events-2026-12-cflpp-monthly-seminar-can-t
  here-be-f@cambridge-events
-DTSTAMP:20261130T133503Z
+DTSTAMP:20261130T192011Z
 DTSTART;TZID=Europe/London:20261215T150000
 DTEND;TZID=Europe/London:20261215T160000
 SUMMARY:CFLPP Monthly Seminar: 'Can There be a Feminist General Jurispruden
@@ -536,7 +543,7 @@ DESCRIPTION:Faculty of Law\nTopics: Law\, Rights & Justice\nDetails: https:
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-274394@cambridge-events
-DTSTAMP:20261130T133503Z
+DTSTAMP:20261130T192011Z
 DTSTART;TZID=Europe/London:20270114T141500
 DTEND;TZID=Europe/London:20270114T150000
 SUMMARY:Working with Government and Policy Makers
@@ -549,7 +556,7 @@ DESCRIPTION:Speaker: Julia Gog (University of Cambridge)\nIsaac Newton Inst
 END:VEVENT
 BEGIN:VEVENT
 UID:jbs-pitch-judge-1-winter-2027@cambridge-events
-DTSTAMP:20261130T133503Z
+DTSTAMP:20261130T192011Z
 DTSTART;TZID=Europe/London:20270114T160000
 DTEND;TZID=Europe/London:20270114T173000
 SUMMARY:Pitch @ Judge #1 – Winter 2027
@@ -562,7 +569,7 @@ DESCRIPTION:Accelerate Cambridge On-campus events\nTopics: Law\, Entreprene
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-273975@cambridge-events
-DTSTAMP:20261130T133503Z
+DTSTAMP:20261130T192011Z
 DTSTART;TZID=Europe/London:20270119T140000
 DTEND;TZID=Europe/London:20270119T150000
 SUMMARY:Counterfeit Procedure: How 'Digital Arrest' Fraud Simulates the Sta
@@ -589,7 +596,7 @@ DESCRIPTION:Speaker: Shakti Avasthy\, Indian Police Service\nComputer Labor
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-273723@cambridge-events
-DTSTAMP:20261130T133503Z
+DTSTAMP:20261130T192011Z
 DTSTART;TZID=Europe/London:20270120T180000
 DTEND;TZID=Europe/London:20270120T193000
 SUMMARY:St Catharine's Political Economy Seminar -Professor Riccardo Cresce
@@ -616,7 +623,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:dept-www-law-cam-ac-uk-events-2027-mackenzie-stuart-lecture-res-interpr
  etata-pre@cambridge-events
-DTSTAMP:20261130T133503Z
+DTSTAMP:20261130T192011Z
 DTSTART;TZID=Europe/London:20270122T173000
 DTEND;TZID=Europe/London:20270122T190000
 SUMMARY:2027 Mackenzie Stuart Lecture: 'Res Interpretata: Precedent and Its
@@ -638,7 +645,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:dept-www-law-cam-ac-uk-events-legal-and-political-theology-colloquium@c
  ambridge-events
-DTSTAMP:20261130T133503Z
+DTSTAMP:20261130T192011Z
 DTSTART;TZID=Europe/London:20270123T100000
 DTEND;TZID=Europe/London:20270123T170000
 SUMMARY:Legal and Political Theology Colloquium
@@ -665,7 +672,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:dept-www-law-cam-ac-uk-events-cflcambridge-socio-legal-group-seminar-ev
  olution-p@cambridge-events
-DTSTAMP:20261130T133503Z
+DTSTAMP:20261130T192011Z
 DTSTART;TZID=Europe/London:20270125T130000
 DTEND;TZID=Europe/London:20270125T140000
 SUMMARY:CFL/Cambridge Socio-Legal Group Seminar: 'The evolution of parentho
@@ -694,7 +701,7 @@ DESCRIPTION:Faculty of Law\nTopics: Law\nDetails: https://www.law.cam.ac.uk
 END:VEVENT
 BEGIN:VEVENT
 UID:jbs-eei-the-behavioural-economics-of-social-media-bans@cambridge-events
-DTSTAMP:20261130T133503Z
+DTSTAMP:20261130T192011Z
 DTSTART;TZID=Europe/London:20270128T123000
 DTEND;TZID=Europe/London:20270128T140000
 SUMMARY:The behavioural economics of social media bans
@@ -710,7 +717,7 @@ DESCRIPTION:El-Erian Institute of Behavioural Economics and Policy events O
 END:VEVENT
 BEGIN:VEVENT
 UID:jbs-pitch-judge-2-winter-2027@cambridge-events
-DTSTAMP:20261130T133503Z
+DTSTAMP:20261130T192011Z
 DTSTART;TZID=Europe/London:20270128T160000
 DTEND;TZID=Europe/London:20270128T173000
 SUMMARY:Pitch @ Judge #2 – Winter 2027
@@ -724,7 +731,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:dept-www-law-cam-ac-uk-press-events-2027-01-cambridge-medical-law-socie
  ty-medica@cambridge-events
-DTSTAMP:20261130T133503Z
+DTSTAMP:20261130T192011Z
 DTSTART;TZID=Europe/London:20270130T090000
 DTEND;TZID=Europe/London:20270130T100000
 SUMMARY:Cambridge Medical Law Society: Medical Negligence Moot 3rd round
@@ -747,7 +754,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:dept-www-law-cam-ac-uk-events-friday-lecture-united-states-and-use-forc
  e-assault@cambridge-events
-DTSTAMP:20261130T133503Z
+DTSTAMP:20261130T192011Z
 DTSTART;TZID=Europe/London:20270205T130000
 DTEND;TZID=Europe/London:20270205T140000
 SUMMARY:Friday Lecture: 'The United States and the Use of Force: Assault on
@@ -777,7 +784,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:dept-www-law-cam-ac-uk-events-law-and-climate-crisis-seminars-change-an
  d-tort-la@cambridge-events
-DTSTAMP:20261130T133503Z
+DTSTAMP:20261130T192011Z
 DTSTART;TZID=Europe/London:20270205T160000
 DTEND;TZID=Europe/London:20270205T170000
 SUMMARY:Law and the Climate Crisis Seminars: 'Change and Tort Law'
@@ -804,7 +811,7 @@ DESCRIPTION:Faculty of Law\nHighlight: Senior figure speaking (Lord)\nTopic
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-273737@cambridge-events
-DTSTAMP:20261130T133503Z
+DTSTAMP:20261130T192011Z
 DTSTART;TZID=Europe/London:20270209T180000
 DTEND;TZID=Europe/London:20270209T193000
 SUMMARY:St Catharine's Political Economy Seminar - Professor Andrés Rodrí
@@ -832,7 +839,7 @@ DESCRIPTION:Speaker: Professor Andrés Rodríguez-Pose\, London School of E
 END:VEVENT
 BEGIN:VEVENT
 UID:jbs-pitch-judge-3-winter-2027@cambridge-events
-DTSTAMP:20261130T133503Z
+DTSTAMP:20261130T192011Z
 DTSTART;TZID=Europe/London:20270211T160000
 DTEND;TZID=Europe/London:20270211T173000
 SUMMARY:Pitch @ Judge #3 – Winter 2027
@@ -846,7 +853,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:dept-www-law-cam-ac-uk-events-law-and-climate-crisis-seminars-climate-c
  hange-and@cambridge-events
-DTSTAMP:20261130T133503Z
+DTSTAMP:20261130T192011Z
 DTSTART;TZID=Europe/London:20270212T160000
 DTEND;TZID=Europe/London:20270212T170000
 SUMMARY:Law and the Climate Crisis Seminars: 'Climate Change and Land Law'
@@ -873,7 +880,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:dept-www-law-cam-ac-uk-events-cflpp-monthly-seminar-essence-recollectio
  n-what-co@cambridge-events
-DTSTAMP:20261130T133503Z
+DTSTAMP:20261130T192011Z
 DTSTART;TZID=Europe/London:20270213T150000
 DTEND;TZID=Europe/London:20270213T170000
 SUMMARY:CFLPP Monthly Seminar: 'From Essence to Recollection: What The Conc
@@ -899,7 +906,7 @@ DESCRIPTION:Faculty of Law\nTopics: Law\nDetails: https://www.law.cam.ac.uk
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-273981@cambridge-events
-DTSTAMP:20261130T133503Z
+DTSTAMP:20261130T192011Z
 DTSTART;TZID=Europe/London:20270216T163000
 DTEND;TZID=Europe/London:20270216T180000
 SUMMARY:The Salmon Industry in Alaska and Corporate Colonialism: Two Histor
@@ -914,7 +921,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:dept-www-law-cam-ac-uk-events-law-and-climate-crisis-seminars-climate-c
  hange-and@cambridge-events
-DTSTAMP:20261130T133503Z
+DTSTAMP:20261130T192011Z
 DTSTART;TZID=Europe/London:20270219T160000
 DTEND;TZID=Europe/London:20270219T170000
 SUMMARY:Law and the Climate Crisis Seminars: 'Climate Change and AI Law'
@@ -940,7 +947,7 @@ DESCRIPTION:Faculty of Law\nTopics: Law\, Policy\nDetails: https://www.law.
 END:VEVENT
 BEGIN:VEVENT
 UID:jbs-pitch-judge-4-winter-2027@cambridge-events
-DTSTAMP:20261130T133503Z
+DTSTAMP:20261130T192011Z
 DTSTART;TZID=Europe/London:20270225T160000
 DTEND;TZID=Europe/London:20270225T173000
 SUMMARY:Pitch @ Judge #4 – Winter 2027
@@ -953,7 +960,7 @@ DESCRIPTION:Accelerate Cambridge On-campus events\nTopics: Law\, Entreprene
 END:VEVENT
 BEGIN:VEVENT
 UID:elab-6b02f9c9af04e33bd3f411ce@cambridge-events
-DTSTAMP:20261130T133503Z
+DTSTAMP:20261130T192011Z
 DTSTART;TZID=Europe/London:20270225T173000
 DTEND;TZID=Europe/London:20270225T183000
 SUMMARY:Building the Future: Technology and Innovation with Kathleen Fisher
@@ -972,7 +979,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:dept-www-law-cam-ac-uk-events-law-and-climate-crisis-seminars-climate-c
  hange-and@cambridge-events
-DTSTAMP:20261130T133503Z
+DTSTAMP:20261130T192011Z
 DTSTART;TZID=Europe/London:20270226T160000
 DTEND;TZID=Europe/London:20270226T170000
 SUMMARY:Law and the Climate Crisis Seminars: 'Climate Change and Comparativ
@@ -999,7 +1006,7 @@ DESCRIPTION:Faculty of Law\nTopics: Law\, Policy\nDetails: https://www.law.
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-274399@cambridge-events
-DTSTAMP:20261130T133503Z
+DTSTAMP:20261130T192011Z
 DTSTART;TZID=Europe/London:20270304T090000
 DTEND;TZID=Europe/London:20270304T123000
 SUMMARY:Writing Policy Impact into Funding Applications
@@ -1024,7 +1031,7 @@ DESCRIPTION:Speaker: CSaP\nCambridge Reproduction\nTopics: Policy\, Rights
 END:VEVENT
 BEGIN:VEVENT
 UID:jbs-frontier-tech-female-founders-day@cambridge-events
-DTSTAMP:20261130T133503Z
+DTSTAMP:20261130T192011Z
 DTSTART;TZID=Europe/London:20270308T084500
 DTEND;TZID=Europe/London:20270308T173000
 SUMMARY:Frontier Tech Female Founders Day
@@ -1041,7 +1048,7 @@ DESCRIPTION:Accelerate Cambridge Entrepreneurship events\nTopics: Entrepren
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-273872@cambridge-events
-DTSTAMP:20261130T133503Z
+DTSTAMP:20261130T192011Z
 DTSTART;TZID=Europe/London:20270309T160000
 DTEND;TZID=Europe/London:20270309T180000
 SUMMARY:Cold War - hot heritage? Making sense of the Cold War in the High N
@@ -1056,7 +1063,7 @@ DESCRIPTION:Speaker: Holger Nehring (History & Heritage\, University of Sti
 END:VEVENT
 BEGIN:VEVENT
 UID:jbs-pitch-judge-5-winter-2027@cambridge-events
-DTSTAMP:20261130T133503Z
+DTSTAMP:20261130T192011Z
 DTSTART;TZID=Europe/London:20270311T160000
 DTEND;TZID=Europe/London:20270311T173000
 SUMMARY:Pitch @ Judge #5 – Winter 2027
@@ -1070,7 +1077,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:dept-www-law-cam-ac-uk-events-law-and-climate-crisis-seminars-climate-c
  hange-and@cambridge-events
-DTSTAMP:20261130T133503Z
+DTSTAMP:20261130T192011Z
 DTSTART;TZID=Europe/London:20270312T160000
 DTEND;TZID=Europe/London:20270312T170000
 SUMMARY:Law and the Climate Crisis Seminars: 'Climate Change and Human Righ

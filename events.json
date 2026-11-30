@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T13:35",
+ "generated": "2026-11-30T19:20",
  "topics": [
   "Law",
   "Politics",
@@ -28,25 +28,25 @@
    "ok": true,
    "count": 2
   },
-  "Judge Business School": {
+  "Institute of Criminology": {
    "ok": true,
-   "count": 10
+   "count": 0
   },
   "POLIS (Politics & International Studies)": {
    "ok": true,
    "count": 0
   },
-  "Institute of Criminology": {
+  "Judge Business School": {
    "ok": true,
-   "count": 0
-  },
-  "Centre of Governance and Human Rights (CGHR)": {
-   "ok": true,
-   "count": 1
+   "count": 10
   },
   "Faculty of Law": {
    "ok": true,
    "count": 20
+  },
+  "Centre of Governance and Human Rights (CGHR)": {
+   "ok": true,
+   "count": 1
   },
   "Bennett": {
    "ok": true,
@@ -196,18 +196,18 @@
    "start": "2026-12-02T13:00",
    "end": "2026-12-02T14:00",
    "allDay": false,
-   "venue": "",
+   "venue": "Lecture Room 4, Department of Engineering",
    "speaker": "Tom Pravda",
    "organiser": "Calum Steer",
    "series": "Centre for Climate Repair",
-   "description": "Former Senior UK diplomat, Tom Pravda, will speak on how to navigate the often difficult terrain of communicating climate action, including climate repair. \n\n Tom Pravda is a former Senior UK Diplomat, specialising in international security. His roles included overseeing UK policies on Iran, Syria, COVID vaccines, Climate Security, and countering the Islamic State. He has consulted for a range of public and private sector clients including the UN, US Government and Oxford Analytica. He has founded and led a number of international NGOs, including the world’s largest campaigning group, Avaaz.org. He left government to set up Climate Hub, which works to improve the management of climate risk.",
+   "description": "Former UK diplomat, Tom Pravda, on how to navigate the tricky terrain of engaging governments and activists on climate repair, and the far less tricky task of engaging the general public.\n\n Tom Pravda is a former Senior UK Diplomat, specialising in international security. His roles included overseeing UK policies on Iran, Syria, COVID vaccines, Climate Security, and countering the Islamic State. He has consulted for a range of public and private sector clients including the UN, US Government and Oxford Analytica. He has founded and led a number of international NGOs, including the world’s largest campaigning group, Avaaz.org. He left government to set up Climate Hub, which works to improve the management of climate risk.",
    "url": "https://talks.cam.ac.uk/talk/index/274462/",
    "source": "talks.cam: Centre for Climate Repair",
    "sourceGroup": "talks.cam",
    "booking": null,
    "topics": [
-    "International",
-    "Policy"
+    "Politics",
+    "International"
    ],
    "alsoListed": [],
    "access": "",
@@ -348,8 +348,8 @@
    "highlightWhy": []
   },
   {
-   "id": "dept-www-law-cam-ac-uk-events-private-law-seminar-series-tindall-v-thames-valley-police-end-assumption-responsibility",
-   "title": "Private Law Seminar Series: 'Tindall v Thames Valley Police: the end of assumption of responsibility'",
+   "id": "dept-www-law-cam-ac-uk-events-private-law-seminar-series-wrong-sort-dignity",
+   "title": "Private Law Seminar Series: 'The Wrong Sort of Dignity'",
    "start": "2026-12-03T13:00",
    "end": "2026-12-03T14:00",
    "allDay": false,
@@ -357,14 +357,13 @@
    "speaker": "",
    "organiser": "Faculty of Law",
    "series": "",
-   "description": "Date/time: \n\n Thursday 3 December 2026 \n\n 1:00pm to 2:00pm\n\n Location: \n\n Faculty of Law, David Williams Building\n\n G24\n\n About \n\n Speaker: Professor Helen Scott (University of Cambridge)\n Note: Sandwiches served in G24 between 12.30pm and 1pm; seminar to commence in the G24 at 1pm.\n This seminar is open to all LLM, MCL and PhD students, Faculty members and Faculty visitors.",
-   "url": "https://www.law.cam.ac.uk/events/private-law-seminar-series-tindall-v-thames-valley-police-end-assumption-responsibility",
+   "description": "Professor Helen Scott (University of Cambridge)\n\n Date/time: \n\n Thursday 3 December 2026 \n\n 1:00pm to 2:00pm\n\n Location: \n\n Faculty of Law, David Williams Building\n\n G24\n\n About \n\n To appear in Boonzaier, Moshikaro, Scott and Visser (eds), Looking for Trouble: Essays in Honour of Anton Fagan\n(Juta, forthcoming)\n It has been said (mainly by English professors of Roman law) that classical iniuria was unified by the concept of contempt or disrespect: that the defendant’s intention was not merely a requirement for success in the actio iniuriarum but lay at the very heart of the delict. Indeed, some have claimed that classical iniuria had no physical element at all, insofar as any conduct expressive of a contemptuous mental state could attract liability under the action. Such a delict presents a puzzle for contemporary tort lawyers.\n A Hohfeldian analysis of Roman iniuria suggests that the right enjoyed by the Roman claimant was a right to respect. That right seems to be grounded in the claimant’s dignity. But which dignity? Having considered both dignity in the sense of rank and dignity in the sense of worth or value, the paper concludes that the Roman actio iniuriarum cannot be ju",
+   "url": "https://www.law.cam.ac.uk/events/private-law-seminar-series-wrong-sort-dignity",
    "source": "Faculty of Law",
    "sourceGroup": "Department",
    "booking": null,
    "topics": [
-    "Law",
-    "Criminology"
+    "Law"
    ],
    "alsoListed": [],
    "access": "open",

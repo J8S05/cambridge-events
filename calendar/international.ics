@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:talks-274454@cambridge-events
-DTSTAMP:20261130T133503Z
+DTSTAMP:20261130T192011Z
 DTSTART;TZID=Europe/London:20261201T130000
 DTEND;TZID=Europe/London:20261201T170000
 SUMMARY:Observing Empire: A systems-theoretical perspective on colonial vio
@@ -53,29 +53,31 @@ DESCRIPTION:Speaker: Dr Kosuke Sakai\nSocial systems theory at Cambridge\nT
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-274462@cambridge-events
-DTSTAMP:20261130T133503Z
+DTSTAMP:20261130T192011Z
 DTSTART;TZID=Europe/London:20261202T130000
 DTEND;TZID=Europe/London:20261202T140000
 SUMMARY:Climate Diplomacy
+LOCATION:Lecture Room 4\, Department of Engineering
 URL:https://talks.cam.ac.uk/talk/index/274462/
-CATEGORIES:International,Policy
-DESCRIPTION:Speaker: Tom Pravda\nCentre for Climate Repair\nTopics: Interna
- tional\, Policy\nDetails: https://talks.cam.ac.uk/talk/index/274462/\nForm
- er Senior UK diplomat\, Tom Pravda\, will speak on how to navigate the oft
- en difficult terrain of communicating climate action\, including climate r
- epair. \n\n Tom Pravda is a former Senior UK Diplomat\, specialising in in
- ternational security. His roles included overseeing UK policies on Iran\, 
- Syria\, COVID vaccines\, Climate Security\, and countering the Islamic Sta
- te. He has consulted for a range of public and private sector clients incl
- uding the UN\, US Government and Oxford Analytica. He has founded and led 
- a number of international NGOs\, including the world’s largest campaigni
- ng group\, Avaaz.org. He left government to set up Climate Hub\, which wor
- ks to improve the management of climate risk.
+CATEGORIES:Politics,International
+DESCRIPTION:Speaker: Tom Pravda\nCentre for Climate Repair\nTopics: Politic
+ s\, International\nDetails: https://talks.cam.ac.uk/talk/index/274462/\nFo
+ rmer UK diplomat\, Tom Pravda\, on how to navigate the tricky terrain of e
+ ngaging governments and activists on climate repair\, and the far less tri
+ cky task of engaging the general public.\n\n Tom Pravda is a former Senior
+  UK Diplomat\, specialising in international security. His roles included 
+ overseeing UK policies on Iran\, Syria\, COVID vaccines\, Climate Security
+ \, and countering the Islamic State. He has consulted for a range of publi
+ c and private sector clients including the UN\, US Government and Oxford A
+ nalytica. He has founded and led a number of international NGOs\, includin
+ g the world’s largest campaigning group\, Avaaz.org. He left government 
+ to set up Climate Hub\, which works to improve the management of climate r
+ isk.
 END:VEVENT
 BEGIN:VEVENT
 UID:centre-gender-populism-and-the-far-right-a-case-study-of-germanys-afd@c
  ambridge-events
-DTSTAMP:20261130T133503Z
+DTSTAMP:20261130T192011Z
 DTSTART;TZID=Europe/London:20261202T173000
 DTEND;TZID=Europe/London:20261202T190000
 SUMMARY:The AfD\, gender and the normalisation of right-wing extremism
@@ -88,7 +90,7 @@ DESCRIPTION:Centre for Geopolitics\nTopics: International\nDetails: https:/
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-273722@cambridge-events
-DTSTAMP:20261130T133503Z
+DTSTAMP:20261130T192011Z
 DTSTART;TZID=Europe/London:20261202T180000
 DTEND;TZID=Europe/London:20261202T193000
 SUMMARY:St Catharine's Political Economy Seminar - Professor Shailaja Fenne
@@ -114,7 +116,7 @@ DESCRIPTION:Speaker: Professor Shailaja Fennell\, Uiversity of Cambridge\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-273463@cambridge-events
-DTSTAMP:20261130T133503Z
+DTSTAMP:20261130T192011Z
 DTSTART;TZID=Europe/London:20261203T171500
 DTEND;TZID=Europe/London:20261203T190000
 SUMMARY:Financing Foreign Policy: UK Government–Bank Relations During the
@@ -139,7 +141,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:dept-www-law-cam-ac-uk-press-events-2026-12-lunchtime-conversation-what
  -special-@cambridge-events
-DTSTAMP:20261130T133503Z
+DTSTAMP:20261130T192011Z
 DTSTART;TZID=Europe/London:20261204T130000
 DTEND;TZID=Europe/London:20261204T140000
 SUMMARY:LCIL lunchtime conversation: 'What is Special about the Special Tri
@@ -168,7 +170,7 @@ DESCRIPTION:Faculty of Law\nTopics: Law\, International\, Criminology\nDeta
 END:VEVENT
 BEGIN:VEVENT
 UID:centre-belarus-and-the-baltic-after-2022@cambridge-events
-DTSTAMP:20261130T133503Z
+DTSTAMP:20261130T192011Z
 DTSTART;TZID=Europe/London:20261204T173000
 DTEND;TZID=Europe/London:20261204T190000
 SUMMARY:Belarus and the Baltic after 2022
@@ -180,7 +182,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:centre-historys-dead-hand-grip-joseph-ledford-and-daniel-j-sargent-book
  -talk@cambridge-events
-DTSTAMP:20261130T133503Z
+DTSTAMP:20261130T192011Z
 DTSTART;TZID=Europe/London:20261210T160000
 DTEND;TZID=Europe/London:20261210T173000
 SUMMARY:‘History’s Dead-Hand Grip’: Joseph Ledford and Daniel J. Sarg
@@ -194,7 +196,7 @@ DESCRIPTION:Centre for Geopolitics\nTopics: International\nDetails: https:/
 END:VEVENT
 BEGIN:VEVENT
 UID:elab-6b087f41842ab15edaff34f1@cambridge-events
-DTSTAMP:20261130T133503Z
+DTSTAMP:20261130T192011Z
 DTSTART;TZID=Europe/London:20261210T173000
 DTEND;TZID=Europe/London:20261210T183000
 SUMMARY:Food Security and Innovation with Henry Dimbleby (Co-Founder of LEO
@@ -212,7 +214,7 @@ DESCRIPTION:King's Entrepreneurship Lab (King's E-Lab)\nTopics: Politics\,
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-273975@cambridge-events
-DTSTAMP:20261130T133503Z
+DTSTAMP:20261130T192011Z
 DTSTART;TZID=Europe/London:20270119T140000
 DTEND;TZID=Europe/London:20270119T150000
 SUMMARY:Counterfeit Procedure: How 'Digital Arrest' Fraud Simulates the Sta
@@ -240,7 +242,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:dept-www-law-cam-ac-uk-events-2027-mackenzie-stuart-lecture-res-interpr
  etata-pre@cambridge-events
-DTSTAMP:20261130T133503Z
+DTSTAMP:20261130T192011Z
 DTSTART;TZID=Europe/London:20270122T173000
 DTEND;TZID=Europe/London:20270122T190000
 SUMMARY:2027 Mackenzie Stuart Lecture: 'Res Interpretata: Precedent and Its
@@ -262,7 +264,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:dept-www-law-cam-ac-uk-events-friday-lecture-united-states-and-use-forc
  e-assault@cambridge-events
-DTSTAMP:20261130T133503Z
+DTSTAMP:20261130T192011Z
 DTSTART;TZID=Europe/London:20270205T130000
 DTEND;TZID=Europe/London:20270205T140000
 SUMMARY:Friday Lecture: 'The United States and the Use of Force: Assault on
@@ -291,7 +293,7 @@ DESCRIPTION:Faculty of Law\nTopics: Law\, International\nDetails: https://w
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-273981@cambridge-events
-DTSTAMP:20261130T133503Z
+DTSTAMP:20261130T192011Z
 DTSTART;TZID=Europe/London:20270216T163000
 DTEND;TZID=Europe/London:20270216T180000
 SUMMARY:The Salmon Industry in Alaska and Corporate Colonialism: Two Histor
@@ -305,7 +307,7 @@ DESCRIPTION:Speaker: Maximilien Zahnd (Law\, University of Warwick)\nScott
 END:VEVENT
 BEGIN:VEVENT
 UID:elab-6b02f9c9af04e33bd3f411ce@cambridge-events
-DTSTAMP:20261130T133503Z
+DTSTAMP:20261130T192011Z
 DTSTART;TZID=Europe/London:20270225T173000
 DTEND;TZID=Europe/London:20270225T183000
 SUMMARY:Building the Future: Technology and Innovation with Kathleen Fisher
@@ -323,7 +325,7 @@ DESCRIPTION:King's Entrepreneurship Lab (King's E-Lab)\nHighlight: Senior f
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-273872@cambridge-events
-DTSTAMP:20261130T133503Z
+DTSTAMP:20261130T192011Z
 DTSTART;TZID=Europe/London:20270309T160000
 DTEND;TZID=Europe/London:20270309T180000
 SUMMARY:Cold War - hot heritage? Making sense of the Cold War in the High N
