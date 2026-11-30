@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T01:33",
+ "generated": "2026-11-30T07:50",
  "topics": [
   "Law",
   "Politics",
@@ -20,21 +20,21 @@
    "ok": true,
    "count": 4
   },
-  "POLIS (Politics & International Studies)": {
-   "ok": true,
-   "count": 0
-  },
-  "Institute of Criminology": {
-   "ok": true,
-   "count": 0
-  },
   "EA Cambridge": {
    "ok": true,
    "count": 1
   },
+  "POLIS (Politics & International Studies)": {
+   "ok": true,
+   "count": 0
+  },
   "Cambridge Enterprise": {
    "ok": true,
    "count": 2
+  },
+  "Institute of Criminology": {
+   "ok": true,
+   "count": 0
   },
   "Judge Business School": {
    "ok": true,
@@ -260,11 +260,11 @@
    "alsoListed": [
     {
      "source": "Faculty of Law",
-     "url": "https://www.law.cam.ac.uk/press/events/2026/12/institute-criminology-professor-andreas-von-hirsch-memorial-event"
+     "url": "https://www.law.cam.ac.uk/events/professor-andreas-von-hirsch-memorial-event"
     },
     {
      "source": "Faculty of Law",
-     "url": "https://www.law.cam.ac.uk/events/professor-andreas-von-hirsch-memorial-event"
+     "url": "https://www.law.cam.ac.uk/press/events/2026/12/institute-criminology-professor-andreas-von-hirsch-memorial-event"
     }
    ],
    "access": "register",
