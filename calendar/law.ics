@@ -27,7 +27,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:dept-www-law-cam-ac-uk-press-events-2026-12-talking-animals-law-and-phi
  losophy-e@cambridge-events
-DTSTAMP:20261130T075019Z
+DTSTAMP:20261130T133503Z
 DTSTART;TZID=Europe/London:20261201T170000
 DTEND;TZID=Europe/London:20261201T180000
 SUMMARY:Talking Animals\, Law and Philosophy event: 'Whale Legal Personhood
@@ -51,7 +51,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:dept-www-law-cam-ac-uk-events-cambridge-legal-theory-discussion-group-c
  ltdg-cons@cambridge-events
-DTSTAMP:20261130T075019Z
+DTSTAMP:20261130T133503Z
 DTSTART;TZID=Europe/London:20261201T181500
 DTEND;TZID=Europe/London:20261201T194500
 SUMMARY:Cambridge Legal Theory Discussion Group (CLTDG): 'Is Consent Fundam
@@ -79,7 +79,7 @@ DESCRIPTION:Faculty of Law\nTopics: Law\, Criminology\nDetails: https://www
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-273144@cambridge-events
-DTSTAMP:20261130T075019Z
+DTSTAMP:20261130T133503Z
 DTSTART;TZID=Europe/London:20261202T170000
 DTEND;TZID=Europe/London:20261202T190000
 SUMMARY:Institute of Criminology - Professor Andreas von Hirsch Memorial Ev
@@ -107,7 +107,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:dept-www-law-cam-ac-uk-events-private-law-seminar-series-tindall-v-tham
  es-valley@cambridge-events
-DTSTAMP:20261130T075019Z
+DTSTAMP:20261130T133503Z
 DTSTART;TZID=Europe/London:20261203T130000
 DTEND;TZID=Europe/London:20261203T140000
 SUMMARY:Private Law Seminar Series: 'Tindall v Thames Valley Police: the en
@@ -127,36 +127,38 @@ DESCRIPTION:Faculty of Law\nTopics: Law\, Criminology\nDetails: https://www
  visitors.
 END:VEVENT
 BEGIN:VEVENT
-UID:dept-www-law-cam-ac-uk-press-events-2026-12-ceenrg-seminars-applying-cl
- imate-eth@cambridge-events
-DTSTAMP:20261130T075019Z
+UID:dept-www-law-cam-ac-uk-events-ceenrg-seminars-applying-climate-ethics-p
+ olicy-met@cambridge-events
+DTSTAMP:20261130T133503Z
 DTSTART;TZID=Europe/London:20261203T150000
 DTEND;TZID=Europe/London:20261203T160000
 SUMMARY:CEENRG Seminars: 'Applying Climate Ethics to Policy\, a Methodology
  '
 LOCATION:David Attenborough Building\, Room 1.25
-URL:https://www.law.cam.ac.uk/press/events/2026/12/ceenrg-seminars-applying
- -climate-ethics-policy-methodology
+URL:https://www.law.cam.ac.uk/events/ceenrg-seminars-applying-climate-ethic
+ s-policy-methodology
 CATEGORIES:Law,Policy
 DESCRIPTION:Faculty of Law\nTopics: Law\, Policy\nDetails: https://www.law.
- cam.ac.uk/press/events/2026/12/ceenrg-seminars-applying-climate-ethics-pol
- icy-methodology\nSign-up needed: https://forms.office.com/e/K4QaYcz4mi\nDa
- te/time: \n\n Thursday 3 December 2026 \n\n 3:00pm to 4:00pm\n\n Location:
-  \n\n David Attenborough Building\, Room 1.25\n\n About \n\n Speaker: Kevi
- n Le Merle (FWO PhD Fellow\, Department of Political and Social Sciences\,
-  Ghent University\, and United Nations University Institute of Comparative
-  Regional Integration Studies (UNU-CRIS))\n The Cambridge Centre for Envir
- onment\, Energy\, and Natural Resource Governance (C-EENRG) is hosting a s
- eminar series throughout the 2026-27 academic year.\n Many seminars take 
- place as hybrid meetings (in person seminars in the DAB - David Attenborou
- gh Building  + online in Zoom) every Thursday (please check precise date 
- and time as may vary) during the term. Please refer to the Land Economy w
- ebsite for more details and online registration.
+ cam.ac.uk/events/ceenrg-seminars-applying-climate-ethics-policy-methodolog
+ y\nSign-up needed: https://forms.cloud.microsoft/e/SdgQRGpL64\nKevin Le Me
+ rle (FWO PhD Fellow\, Department of Political and Social Sciences\, Ghent 
+ University\, and United Nations University Institute of Comparative Region
+ al Integration Studies (UNU-CRIS))\n\n Date/time: \n\n Thursday 3 December
+  2026 \n\n 3:00pm to 4:00pm\n\n Location: \n\n David Attenborough Building
+ \, Room 1.25\n\n Sign up\n\n About \n\n Despite the sophistication of clim
+ ate ethics in underlining the normative nature of climate policy choices\,
+  there remains an underdevelopment of practical frameworks to guide decisi
+ on-makers grappling with complex ethical and normative questions (Voisard 
+ & Wallimann-Helmer 2024). With the aim of translating between climate ethi
+ cs and the social sciences\, I propose a mid-level principilist methodolog
+ y for applying principles from different categories of climate justice to 
+ a policy case\, across the policy process\, design\, outcome\, and impleme
+ ntation. I use the example 
 END:VEVENT
 BEGIN:VEVENT
 UID:dept-www-law-cam-ac-uk-events-humanities-exploration-day-2026@cambridge
  -events
-DTSTAMP:20261130T075019Z
+DTSTAMP:20261130T133503Z
 DTSTART;TZID=Europe/London:20261204T093000
 DTEND;TZID=Europe/London:20261204T143000
 SUMMARY:Humanities Exploration Day 2026
@@ -183,7 +185,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:dept-www-law-cam-ac-uk-press-events-2026-12-lunchtime-conversation-what
  -special-@cambridge-events
-DTSTAMP:20261130T075019Z
+DTSTAMP:20261130T133503Z
 DTSTART;TZID=Europe/London:20261204T130000
 DTEND;TZID=Europe/London:20261204T140000
 SUMMARY:LCIL lunchtime conversation: 'What is Special about the Special Tri
@@ -213,7 +215,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:dept-www-law-cam-ac-uk-press-events-2026-12-cflpp-monthly-seminar-can-t
  here-be-f@cambridge-events
-DTSTAMP:20261130T075019Z
+DTSTAMP:20261130T133503Z
 DTSTART;TZID=Europe/London:20261215T150000
 DTEND;TZID=Europe/London:20261215T160000
 SUMMARY:CFLPP Monthly Seminar: 'Can There be a Feminist General Jurispruden
@@ -238,8 +240,21 @@ DESCRIPTION:Faculty of Law\nTopics: Law\, Rights & Justice\nDetails: https:
  t such as gmail or hotmail.
 END:VEVENT
 BEGIN:VEVENT
+UID:jbs-pitch-judge-1-winter-2027@cambridge-events
+DTSTAMP:20261130T133503Z
+DTSTART;TZID=Europe/London:20270114T160000
+DTEND;TZID=Europe/London:20270114T173000
+SUMMARY:Pitch @ Judge #1 – Winter 2027
+LOCATION:Cambridge Judge Business School
+URL:https://www.jbs.cam.ac.uk/events/pitch-judge-1-winter-2027/
+CATEGORIES:Law,Entrepreneurship
+DESCRIPTION:Accelerate Cambridge On-campus events\nTopics: Law\, Entreprene
+ urship\nDetails: https://www.jbs.cam.ac.uk/events/pitch-judge-1-winter-202
+ 7/\nVentures pitching to be confirmed.
+END:VEVENT
+BEGIN:VEVENT
 UID:talks-273975@cambridge-events
-DTSTAMP:20261130T075019Z
+DTSTAMP:20261130T133503Z
 DTSTART;TZID=Europe/London:20270119T140000
 DTEND;TZID=Europe/London:20270119T150000
 SUMMARY:Counterfeit Procedure: How 'Digital Arrest' Fraud Simulates the Sta
@@ -266,7 +281,7 @@ DESCRIPTION:Speaker: Shakti Avasthy\, Indian Police Service\nComputer Labor
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-273723@cambridge-events
-DTSTAMP:20261130T075019Z
+DTSTAMP:20261130T133503Z
 DTSTART;TZID=Europe/London:20270120T180000
 DTEND;TZID=Europe/London:20270120T193000
 SUMMARY:St Catharine's Political Economy Seminar -Professor Riccardo Cresce
@@ -293,7 +308,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:dept-www-law-cam-ac-uk-events-2027-mackenzie-stuart-lecture-res-interpr
  etata-pre@cambridge-events
-DTSTAMP:20261130T075019Z
+DTSTAMP:20261130T133503Z
 DTSTART;TZID=Europe/London:20270122T173000
 DTEND;TZID=Europe/London:20270122T190000
 SUMMARY:2027 Mackenzie Stuart Lecture: 'Res Interpretata: Precedent and Its
@@ -315,7 +330,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:dept-www-law-cam-ac-uk-events-legal-and-political-theology-colloquium@c
  ambridge-events
-DTSTAMP:20261130T075019Z
+DTSTAMP:20261130T133503Z
 DTSTART;TZID=Europe/London:20270123T100000
 DTEND;TZID=Europe/London:20270123T170000
 SUMMARY:Legal and Political Theology Colloquium
@@ -342,7 +357,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:dept-www-law-cam-ac-uk-events-cflcambridge-socio-legal-group-seminar-ev
  olution-p@cambridge-events
-DTSTAMP:20261130T075019Z
+DTSTAMP:20261130T133503Z
 DTSTART;TZID=Europe/London:20270125T130000
 DTEND;TZID=Europe/London:20270125T140000
 SUMMARY:CFL/Cambridge Socio-Legal Group Seminar: 'The evolution of parentho
@@ -370,9 +385,22 @@ DESCRIPTION:Faculty of Law\nTopics: Law\nDetails: https://www.law.cam.ac.uk
  \, we wil
 END:VEVENT
 BEGIN:VEVENT
+UID:jbs-pitch-judge-2-winter-2027@cambridge-events
+DTSTAMP:20261130T133503Z
+DTSTART;TZID=Europe/London:20270128T160000
+DTEND;TZID=Europe/London:20270128T173000
+SUMMARY:Pitch @ Judge #2 – Winter 2027
+LOCATION:Cambridge Judge Business School
+URL:https://www.jbs.cam.ac.uk/events/pitch-judge-2-winter-2027/
+CATEGORIES:Law,Entrepreneurship
+DESCRIPTION:Accelerate Cambridge On-campus events\nTopics: Law\, Entreprene
+ urship\nDetails: https://www.jbs.cam.ac.uk/events/pitch-judge-2-winter-202
+ 7/\nVentures pitching to be confirmed.
+END:VEVENT
+BEGIN:VEVENT
 UID:dept-www-law-cam-ac-uk-press-events-2027-01-cambridge-medical-law-socie
  ty-medica@cambridge-events
-DTSTAMP:20261130T075019Z
+DTSTAMP:20261130T133503Z
 DTSTART;TZID=Europe/London:20270130T090000
 DTEND;TZID=Europe/London:20270130T100000
 SUMMARY:Cambridge Medical Law Society: Medical Negligence Moot 3rd round
@@ -393,9 +421,39 @@ DESCRIPTION:Faculty of Law\nTopics: Law\nDetails: https://www.law.cam.ac.uk
  idge Medical Law Society:
 END:VEVENT
 BEGIN:VEVENT
+UID:dept-www-law-cam-ac-uk-events-friday-lecture-united-states-and-use-forc
+ e-assault@cambridge-events
+DTSTAMP:20261130T133503Z
+DTSTART;TZID=Europe/London:20270205T130000
+DTEND;TZID=Europe/London:20270205T140000
+SUMMARY:Friday Lecture: 'The United States and the Use of Force: Assault on
+  the Rule of International Law'
+LOCATION:Lauterpacht Centre for International Law
+URL:https://www.law.cam.ac.uk/events/friday-lecture-united-states-and-use-f
+ orce-assault-rule-international-law
+CATEGORIES:Law,International
+DESCRIPTION:Faculty of Law\nTopics: Law\, International\nDetails: https://w
+ ww.law.cam.ac.uk/events/friday-lecture-united-states-and-use-force-assault
+ -rule-international-law\nSign-up only to join online: https://cam-ac-uk.zo
+ om.us/webinar/register/WN_JNHYHwwGQ8Oqw6rJ-VE4VA\nProfessor Janina Dill\, 
+ University of Oxford\n\n Date/time: \n\n Friday 5 February 2027 \n\n 1:00p
+ m to 2:00pm\n\n Location: \n\n Lauterpacht Centre for International Law\n\
+ n Finley Berkowitz Lecture Hall\n\n 5 Cranmer Road\, Cambridge\, CB3 9BL\n
+ \n About \n\n Register here if attending online  \n Lecture summary: Non-
+ compliance with the prohibition on the use of force is not new. Yet the U
+ nited States’ approach to the law on resort to force\, which has in 2026
+  come into sharp relief\, has precipitated a distinct crisis in internatio
+ nal law\, characterized by three features. First\, a normalization of the 
+ use of force in interstate relations. The U.S. aggression against Venezuel
+ a broke with the expectation that every major use of military force across
+  international borders requires a legal defense because permissible force 
+ is an exception. Second\, a complete co-optation of Article 51\, which the
+  United States now i
+END:VEVENT
+BEGIN:VEVENT
 UID:dept-www-law-cam-ac-uk-events-law-and-climate-crisis-seminars-change-an
  d-tort-la@cambridge-events
-DTSTAMP:20261130T075019Z
+DTSTAMP:20261130T133503Z
 DTSTART;TZID=Europe/London:20270205T160000
 DTEND;TZID=Europe/London:20270205T170000
 SUMMARY:Law and the Climate Crisis Seminars: 'Change and Tort Law'
@@ -421,9 +479,22 @@ DESCRIPTION:Faculty of Law\nHighlight: Senior figure speaking (Lord)\nTopic
  t Zero Lawyers
 END:VEVENT
 BEGIN:VEVENT
+UID:jbs-pitch-judge-3-winter-2027@cambridge-events
+DTSTAMP:20261130T133503Z
+DTSTART;TZID=Europe/London:20270211T160000
+DTEND;TZID=Europe/London:20270211T173000
+SUMMARY:Pitch @ Judge #3 – Winter 2027
+LOCATION:Cambridge Judge Business School
+URL:https://www.jbs.cam.ac.uk/events/pitch-judge-3-winter-2027/
+CATEGORIES:Law,Entrepreneurship
+DESCRIPTION:Accelerate Cambridge On-campus events\nTopics: Law\, Entreprene
+ urship\nDetails: https://www.jbs.cam.ac.uk/events/pitch-judge-3-winter-202
+ 7/\nVentures pitching to be confirmed.
+END:VEVENT
+BEGIN:VEVENT
 UID:dept-www-law-cam-ac-uk-events-law-and-climate-crisis-seminars-climate-c
  hange-and@cambridge-events
-DTSTAMP:20261130T075019Z
+DTSTAMP:20261130T133503Z
 DTSTART;TZID=Europe/London:20270212T160000
 DTEND;TZID=Europe/London:20270212T170000
 SUMMARY:Law and the Climate Crisis Seminars: 'Climate Change and Land Law'
@@ -450,7 +521,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:dept-www-law-cam-ac-uk-events-cflpp-monthly-seminar-essence-recollectio
  n-what-co@cambridge-events
-DTSTAMP:20261130T075019Z
+DTSTAMP:20261130T133503Z
 DTSTART;TZID=Europe/London:20270213T150000
 DTEND;TZID=Europe/London:20270213T170000
 SUMMARY:CFLPP Monthly Seminar: 'From Essence to Recollection: What The Conc
@@ -477,7 +548,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:dept-www-law-cam-ac-uk-events-law-and-climate-crisis-seminars-climate-c
  hange-and@cambridge-events
-DTSTAMP:20261130T075019Z
+DTSTAMP:20261130T133503Z
 DTSTART;TZID=Europe/London:20270219T160000
 DTEND;TZID=Europe/London:20270219T170000
 SUMMARY:Law and the Climate Crisis Seminars: 'Climate Change and AI Law'
@@ -502,9 +573,22 @@ DESCRIPTION:Faculty of Law\nTopics: Law\, Policy\nDetails: https://www.law.
  Law\, and the Net Zero Lawyers Alliance.\n For more i
 END:VEVENT
 BEGIN:VEVENT
+UID:jbs-pitch-judge-4-winter-2027@cambridge-events
+DTSTAMP:20261130T133503Z
+DTSTART;TZID=Europe/London:20270225T160000
+DTEND;TZID=Europe/London:20270225T173000
+SUMMARY:Pitch @ Judge #4 – Winter 2027
+LOCATION:Cambridge Judge Business School
+URL:https://www.jbs.cam.ac.uk/events/pitch-judge-4-winter-2027/
+CATEGORIES:Law,Entrepreneurship
+DESCRIPTION:Accelerate Cambridge On-campus events\nTopics: Law\, Entreprene
+ urship\nDetails: https://www.jbs.cam.ac.uk/events/pitch-judge-4-winter-202
+ 7/\nVentures pitching to be confirmed.
+END:VEVENT
+BEGIN:VEVENT
 UID:dept-www-law-cam-ac-uk-events-law-and-climate-crisis-seminars-climate-c
  hange-and@cambridge-events
-DTSTAMP:20261130T075019Z
+DTSTAMP:20261130T133503Z
 DTSTART;TZID=Europe/London:20270226T160000
 DTEND;TZID=Europe/London:20270226T170000
 SUMMARY:Law and the Climate Crisis Seminars: 'Climate Change and Comparativ
@@ -530,9 +614,22 @@ DESCRIPTION:Faculty of Law\nTopics: Law\, Policy\nDetails: https://www.law.
  imate Society\, the Lauterpacht Centre for International Law
 END:VEVENT
 BEGIN:VEVENT
+UID:jbs-pitch-judge-5-winter-2027@cambridge-events
+DTSTAMP:20261130T133503Z
+DTSTART;TZID=Europe/London:20270311T160000
+DTEND;TZID=Europe/London:20270311T173000
+SUMMARY:Pitch @ Judge #5 – Winter 2027
+LOCATION:Cambridge Judge Business School
+URL:https://www.jbs.cam.ac.uk/events/pitch-judge-5-winter-2027/
+CATEGORIES:Law,Entrepreneurship
+DESCRIPTION:Accelerate Cambridge On-campus events\nTopics: Law\, Entreprene
+ urship\nDetails: https://www.jbs.cam.ac.uk/events/pitch-judge-5-winter-202
+ 7/\nVentures pitching to be confirmed.
+END:VEVENT
+BEGIN:VEVENT
 UID:dept-www-law-cam-ac-uk-events-law-and-climate-crisis-seminars-climate-c
  hange-and@cambridge-events
-DTSTAMP:20261130T075019Z
+DTSTAMP:20261130T133503Z
 DTSTART;TZID=Europe/London:20270312T160000
 DTEND;TZID=Europe/London:20270312T170000
 SUMMARY:Law and the Climate Crisis Seminars: 'Climate Change and Human Righ

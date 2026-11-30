@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T07:50",
+ "generated": "2026-11-30T13:35",
  "topics": [
   "Law",
   "Politics",
@@ -24,29 +24,29 @@
    "ok": true,
    "count": 1
   },
-  "POLIS (Politics & International Studies)": {
-   "ok": true,
-   "count": 0
-  },
   "Cambridge Enterprise": {
    "ok": true,
    "count": 2
+  },
+  "Judge Business School": {
+   "ok": true,
+   "count": 10
+  },
+  "POLIS (Politics & International Studies)": {
+   "ok": true,
+   "count": 0
   },
   "Institute of Criminology": {
    "ok": true,
    "count": 0
   },
-  "Judge Business School": {
-   "ok": true,
-   "count": 6
-  },
-  "Faculty of Law": {
-   "ok": true,
-   "count": 19
-  },
   "Centre of Governance and Human Rights (CGHR)": {
    "ok": true,
    "count": 1
+  },
+  "Faculty of Law": {
+   "ok": true,
+   "count": 20
   },
   "Bennett": {
    "ok": true,
@@ -63,7 +63,7 @@
   },
   "talks.cam": {
    "ok": true,
-   "count": 11
+   "count": 12
   }
  },
  "events": [
@@ -88,30 +88,6 @@
    "alsoListed": [],
    "access": "register",
    "accessNote": "Fill out the form below to register!",
-   "highlight": false,
-   "highlightWhy": []
-  },
-  {
-   "id": "jbs-public-control-of-energy",
-   "title": "Public control of energy – should we start with the retail market?",
-   "start": "2026-11-30T12:30",
-   "end": "2026-11-30T13:30",
-   "allDay": false,
-   "venue": "Cambridge Judge Business School",
-   "speaker": "",
-   "organiser": "Cambridge Judge Business School",
-   "series": "Economics and Policy seminar series Energy Policy Research Group (EPRG) Energy and Environment seminars",
-   "description": "Join our Energy Policy Research Group seminar with Dr Stephen Hall.",
-   "url": "https://www.jbs.cam.ac.uk/events/public-control-of-energy/",
-   "source": "Cambridge Judge Business School",
-   "sourceGroup": "Entrepreneurship",
-   "booking": null,
-   "topics": [
-    "Policy"
-   ],
-   "alsoListed": [],
-   "access": "open",
-   "accessNote": "No registration required.",
    "highlight": false,
    "highlightWhy": []
   },
@@ -207,6 +183,31 @@
    "topics": [
     "Law",
     "Criminology"
+   ],
+   "alsoListed": [],
+   "access": "",
+   "accessNote": "",
+   "highlight": false,
+   "highlightWhy": []
+  },
+  {
+   "id": "talks-274462",
+   "title": "Climate Diplomacy",
+   "start": "2026-12-02T13:00",
+   "end": "2026-12-02T14:00",
+   "allDay": false,
+   "venue": "",
+   "speaker": "Tom Pravda",
+   "organiser": "Calum Steer",
+   "series": "Centre for Climate Repair",
+   "description": "Former Senior UK diplomat, Tom Pravda, will speak on how to navigate the often difficult terrain of communicating climate action, including climate repair. \n\n Tom Pravda is a former Senior UK Diplomat, specialising in international security. His roles included overseeing UK policies on Iran, Syria, COVID vaccines, Climate Security, and countering the Islamic State. He has consulted for a range of public and private sector clients including the UN, US Government and Oxford Analytica. He has founded and led a number of international NGOs, including the world’s largest campaigning group, Avaaz.org. He left government to set up Climate Hub, which works to improve the management of climate risk.",
+   "url": "https://talks.cam.ac.uk/talk/index/274462/",
+   "source": "talks.cam: Centre for Climate Repair",
+   "sourceGroup": "talks.cam",
+   "booking": null,
+   "topics": [
+    "International",
+    "Policy"
    ],
    "alsoListed": [],
    "access": "",
@@ -372,7 +373,7 @@
    "highlightWhy": []
   },
   {
-   "id": "dept-www-law-cam-ac-uk-press-events-2026-12-ceenrg-seminars-applying-climate-ethics-policy-methodology",
+   "id": "dept-www-law-cam-ac-uk-events-ceenrg-seminars-applying-climate-ethics-policy-methodology",
    "title": "CEENRG Seminars: 'Applying Climate Ethics to Policy, a Methodology'",
    "start": "2026-12-03T15:00",
    "end": "2026-12-03T16:00",
@@ -381,11 +382,11 @@
    "speaker": "",
    "organiser": "Faculty of Law",
    "series": "",
-   "description": "Date/time: \n\n Thursday 3 December 2026 \n\n 3:00pm to 4:00pm\n\n Location: \n\n David Attenborough Building, Room 1.25\n\n About \n\n Speaker: Kevin Le Merle (FWO PhD Fellow, Department of Political and Social Sciences, Ghent University, and United Nations University Institute of Comparative Regional Integration Studies (UNU-CRIS))\n The Cambridge Centre for Environment, Energy, and Natural Resource Governance (C-EENRG) is hosting a seminar series throughout the 2026-27 academic year.\n Many seminars take place as hybrid meetings (in person seminars in the DAB - David Attenborough Building  + online in Zoom) every Thursday (please check precise date and time as may vary) during the term. Please refer to the Land Economy website for more details and online registration.",
-   "url": "https://www.law.cam.ac.uk/press/events/2026/12/ceenrg-seminars-applying-climate-ethics-policy-methodology",
+   "description": "Kevin Le Merle (FWO PhD Fellow, Department of Political and Social Sciences, Ghent University, and United Nations University Institute of Comparative Regional Integration Studies (UNU-CRIS))\n\n Date/time: \n\n Thursday 3 December 2026 \n\n 3:00pm to 4:00pm\n\n Location: \n\n David Attenborough Building, Room 1.25\n\n Sign up\n\n About \n\n Despite the sophistication of climate ethics in underlining the normative nature of climate policy choices, there remains an underdevelopment of practical frameworks to guide decision-makers grappling with complex ethical and normative questions (Voisard & Wallimann-Helmer 2024). With the aim of translating between climate ethics and the social sciences, I propose a mid-level principilist methodology for applying principles from different categories of climate justice to a policy case, across the policy process, design, outcome, and implementation. I use the example of the EU’s Carbon Border Adjustment Mechanism to illustrate a systematic way of applying climate ethics principles for the purpose of normative policy analysis. \n The Cambridge Centre for Environment, Energy, and Natural Resource Governance (C-EENRG) is hosting a seminar series throughout the 2",
+   "url": "https://www.law.cam.ac.uk/events/ceenrg-seminars-applying-climate-ethics-policy-methodology",
    "source": "Faculty of Law",
    "sourceGroup": "Department",
-   "booking": "https://forms.office.com/e/K4QaYcz4mi",
+   "booking": "https://forms.cloud.microsoft/e/SdgQRGpL64",
    "topics": [
     "Law",
     "Policy"
@@ -717,6 +718,31 @@
    "highlightWhy": []
   },
   {
+   "id": "jbs-pitch-judge-1-winter-2027",
+   "title": "Pitch @ Judge #1 – Winter 2027",
+   "start": "2027-01-14T16:00",
+   "end": "2027-01-14T17:30",
+   "allDay": false,
+   "venue": "Cambridge Judge Business School",
+   "speaker": "",
+   "organiser": "Cambridge Judge Business School",
+   "series": "Accelerate Cambridge On-campus events",
+   "description": "Ventures pitching to be confirmed.",
+   "url": "https://www.jbs.cam.ac.uk/events/pitch-judge-1-winter-2027/",
+   "source": "Cambridge Judge Business School",
+   "sourceGroup": "Entrepreneurship",
+   "booking": null,
+   "topics": [
+    "Law",
+    "Entrepreneurship"
+   ],
+   "alsoListed": [],
+   "access": "",
+   "accessNote": "",
+   "highlight": false,
+   "highlightWhy": []
+  },
+  {
    "id": "talks-273975",
    "title": "Counterfeit Procedure: How 'Digital Arrest' Fraud Simulates the State",
    "start": "2027-01-19T14:00",
@@ -869,6 +895,31 @@
    "highlightWhy": []
   },
   {
+   "id": "jbs-pitch-judge-2-winter-2027",
+   "title": "Pitch @ Judge #2 – Winter 2027",
+   "start": "2027-01-28T16:00",
+   "end": "2027-01-28T17:30",
+   "allDay": false,
+   "venue": "Cambridge Judge Business School",
+   "speaker": "",
+   "organiser": "Cambridge Judge Business School",
+   "series": "Accelerate Cambridge On-campus events",
+   "description": "Ventures pitching to be confirmed.",
+   "url": "https://www.jbs.cam.ac.uk/events/pitch-judge-2-winter-2027/",
+   "source": "Cambridge Judge Business School",
+   "sourceGroup": "Entrepreneurship",
+   "booking": null,
+   "topics": [
+    "Law",
+    "Entrepreneurship"
+   ],
+   "alsoListed": [],
+   "access": "",
+   "accessNote": "",
+   "highlight": false,
+   "highlightWhy": []
+  },
+  {
    "id": "dept-www-law-cam-ac-uk-press-events-2027-01-cambridge-medical-law-society-medical-negligence-moot-3rd-round",
    "title": "Cambridge Medical Law Society: Medical Negligence Moot 3rd round",
    "start": "2027-01-30T09:00",
@@ -889,6 +940,31 @@
    "alsoListed": [],
    "access": "register",
    "accessNote": "Further details and the sign-up link will be released on our Instagram in mid-to-late October.",
+   "highlight": false,
+   "highlightWhy": []
+  },
+  {
+   "id": "dept-www-law-cam-ac-uk-events-friday-lecture-united-states-and-use-force-assault-rule-international-law",
+   "title": "Friday Lecture: 'The United States and the Use of Force: Assault on the Rule of International Law'",
+   "start": "2027-02-05T13:00",
+   "end": "2027-02-05T14:00",
+   "allDay": false,
+   "venue": "Lauterpacht Centre for International Law",
+   "speaker": "",
+   "organiser": "Faculty of Law",
+   "series": "",
+   "description": "Professor Janina Dill, University of Oxford\n\n Date/time: \n\n Friday 5 February 2027 \n\n 1:00pm to 2:00pm\n\n Location: \n\n Lauterpacht Centre for International Law\n\n Finley Berkowitz Lecture Hall\n\n 5 Cranmer Road, Cambridge, CB3 9BL\n\n About \n\n Register here if attending online  \n Lecture summary: Non-compliance with the prohibition on the use of force is not new. Yet the United States’ approach to the law on resort to force, which has in 2026 come into sharp relief, has precipitated a distinct crisis in international law, characterized by three features. First, a normalization of the use of force in interstate relations. The U.S. aggression against Venezuela broke with the expectation that every major use of military force across international borders requires a legal defense because permissible force is an exception. Second, a complete co-optation of Article 51, which the United States now invokes not to pre-empt or even prevent future armed attacks, but to redeem past wrongs. The justifications offered for the attack against Iran in 2026, crystalized this position, which has lurked in U.S. legal discourse for more than twenty years. Third, an assault on the ideas and institutions",
+   "url": "https://www.law.cam.ac.uk/events/friday-lecture-united-states-and-use-force-assault-rule-international-law",
+   "source": "Faculty of Law",
+   "sourceGroup": "Department",
+   "booking": "https://cam-ac-uk.zoom.us/webinar/register/WN_JNHYHwwGQ8Oqw6rJ-VE4VA",
+   "topics": [
+    "Law",
+    "International"
+   ],
+   "alsoListed": [],
+   "access": "online-register",
+   "accessNote": "Register here if attending online",
    "highlight": false,
    "highlightWhy": []
   },
@@ -936,6 +1012,31 @@
    "booking": null,
    "topics": [
     "Politics"
+   ],
+   "alsoListed": [],
+   "access": "",
+   "accessNote": "",
+   "highlight": false,
+   "highlightWhy": []
+  },
+  {
+   "id": "jbs-pitch-judge-3-winter-2027",
+   "title": "Pitch @ Judge #3 – Winter 2027",
+   "start": "2027-02-11T16:00",
+   "end": "2027-02-11T17:30",
+   "allDay": false,
+   "venue": "Cambridge Judge Business School",
+   "speaker": "",
+   "organiser": "Cambridge Judge Business School",
+   "series": "Accelerate Cambridge On-campus events",
+   "description": "Ventures pitching to be confirmed.",
+   "url": "https://www.jbs.cam.ac.uk/events/pitch-judge-3-winter-2027/",
+   "source": "Cambridge Judge Business School",
+   "sourceGroup": "Entrepreneurship",
+   "booking": null,
+   "topics": [
+    "Law",
+    "Entrepreneurship"
    ],
    "alsoListed": [],
    "access": "",
@@ -1039,6 +1140,31 @@
    "alsoListed": [],
    "access": "register",
    "accessNote": "For more information and to register see the Centre for Climate Engagement website .",
+   "highlight": false,
+   "highlightWhy": []
+  },
+  {
+   "id": "jbs-pitch-judge-4-winter-2027",
+   "title": "Pitch @ Judge #4 – Winter 2027",
+   "start": "2027-02-25T16:00",
+   "end": "2027-02-25T17:30",
+   "allDay": false,
+   "venue": "Cambridge Judge Business School",
+   "speaker": "",
+   "organiser": "Cambridge Judge Business School",
+   "series": "Accelerate Cambridge On-campus events",
+   "description": "Ventures pitching to be confirmed.",
+   "url": "https://www.jbs.cam.ac.uk/events/pitch-judge-4-winter-2027/",
+   "source": "Cambridge Judge Business School",
+   "sourceGroup": "Entrepreneurship",
+   "booking": null,
+   "topics": [
+    "Law",
+    "Entrepreneurship"
+   ],
+   "alsoListed": [],
+   "access": "",
+   "accessNote": "",
    "highlight": false,
    "highlightWhy": []
   },
@@ -1161,6 +1287,31 @@
    "topics": [
     "Politics",
     "International"
+   ],
+   "alsoListed": [],
+   "access": "",
+   "accessNote": "",
+   "highlight": false,
+   "highlightWhy": []
+  },
+  {
+   "id": "jbs-pitch-judge-5-winter-2027",
+   "title": "Pitch @ Judge #5 – Winter 2027",
+   "start": "2027-03-11T16:00",
+   "end": "2027-03-11T17:30",
+   "allDay": false,
+   "venue": "Cambridge Judge Business School",
+   "speaker": "",
+   "organiser": "Cambridge Judge Business School",
+   "series": "Accelerate Cambridge On-campus events",
+   "description": "Ventures pitching to be confirmed.",
+   "url": "https://www.jbs.cam.ac.uk/events/pitch-judge-5-winter-2027/",
+   "source": "Cambridge Judge Business School",
+   "sourceGroup": "Entrepreneurship",
+   "booking": null,
+   "topics": [
+    "Law",
+    "Entrepreneurship"
    ],
    "alsoListed": [],
    "access": "",
