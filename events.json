@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T14:19",
+ "generated": "2026-12-01T20:16",
  "topics": [
   "Law",
   "Politics",
@@ -16,13 +16,17 @@
    "ok": true,
    "count": 0
   },
-  "EA Cambridge": {
+  "Institute of Criminology": {
    "ok": true,
-   "count": 1
+   "count": 0
   },
   "POLIS (Politics & International Studies)": {
    "ok": true,
    "count": 0
+  },
+  "Cambridge Enterprise": {
+   "ok": true,
+   "count": 1
   },
   "Faculty of Law": {
    "ok": true,
@@ -32,11 +36,7 @@
    "ok": true,
    "count": 9
   },
-  "Institute of Criminology": {
-   "ok": true,
-   "count": 0
-  },
-  "Cambridge Enterprise": {
+  "EA Cambridge": {
    "ok": true,
    "count": 1
   },
@@ -52,14 +52,14 @@
    "ok": true,
    "count": 0
   },
-  "Centre for Geopolitics": {
-   "ok": true,
-   "count": 3
-  },
   "Eventbrite": {
    "ok": true,
    "count": 0,
    "note": "HTTP 405"
+  },
+  "Centre for Geopolitics": {
+   "ok": true,
+   "count": 4
   },
   "talks.cam": {
    "ok": true,
@@ -456,6 +456,30 @@
    "alsoListed": [],
    "access": "register",
    "accessNote": "Attendance at E-Lab events is strictly ticketed.",
+   "highlight": false,
+   "highlightWhy": []
+  },
+  {
+   "id": "centre-book-presentation-global-taiwan",
+   "title": "Global Taiwan: From Pax Americana to US–China strategic competition",
+   "start": "2026-12-15T12:00",
+   "end": "2026-12-15T13:00",
+   "allDay": false,
+   "venue": "",
+   "speaker": "",
+   "organiser": "Centre for Geopolitics",
+   "series": "",
+   "description": "",
+   "url": "https://www.cfg.cam.ac.uk/events/book-presentation-global-taiwan/",
+   "source": "Centre for Geopolitics",
+   "sourceGroup": "Research centre",
+   "booking": null,
+   "topics": [
+    "International"
+   ],
+   "alsoListed": [],
+   "access": "",
+   "accessNote": "",
    "highlight": false,
    "highlightWhy": []
   },
