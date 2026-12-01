@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T02:01",
+ "generated": "2026-12-01T08:39",
  "topics": [
   "Law",
   "Politics",
@@ -20,25 +20,25 @@
    "ok": true,
    "count": 4
   },
-  "POLIS (Politics & International Studies)": {
-   "ok": true,
-   "count": 0
-  },
-  "Cambridge Enterprise": {
-   "ok": true,
-   "count": 2
-  },
   "Judge Business School": {
    "ok": true,
    "count": 10
   },
-  "Institute of Criminology": {
-   "ok": true,
-   "count": 0
-  },
   "EA Cambridge": {
    "ok": true,
    "count": 1
+  },
+  "Cambridge Enterprise": {
+   "ok": true,
+   "count": 1
+  },
+  "POLIS (Politics & International Studies)": {
+   "ok": true,
+   "count": 0
+  },
+  "Institute of Criminology": {
+   "ok": true,
+   "count": 0
   },
   "Faculty of Law": {
    "ok": true,
@@ -48,18 +48,17 @@
    "ok": true,
    "count": 1
   },
-  "Bennett": {
-   "ok": true,
-   "count": 0
-  },
   "Centre for Geopolitics": {
    "ok": true,
    "count": 3
   },
+  "Bennett": {
+   "ok": true,
+   "count": 0
+  },
   "Eventbrite": {
    "ok": true,
-   "count": 0,
-   "note": "HTTP 405"
+   "count": 9
   },
   "talks.cam": {
    "ok": true,
@@ -67,30 +66,6 @@
   }
  },
  "events": [
-  {
-   "id": "ce-commercialisation-101-online-essentials",
-   "title": "Commercialisation 101: Online Essentials",
-   "start": "2026-11-30T09:30",
-   "end": null,
-   "allDay": false,
-   "venue": "",
-   "speaker": "",
-   "organiser": "Cambridge Enterprise",
-   "series": "",
-   "description": "",
-   "url": "https://www.enterprise.cam.ac.uk/events/commercialisation-101-online-essentials/",
-   "source": "Cambridge Enterprise",
-   "sourceGroup": "Entrepreneurship",
-   "booking": null,
-   "topics": [
-    "Entrepreneurship"
-   ],
-   "alsoListed": [],
-   "access": "register",
-   "accessNote": "Fill out the form below to register!",
-   "highlight": false,
-   "highlightWhy": []
-  },
   {
    "id": "jbs-retail-capital-in-venture-capital",
    "title": "Retail capital as a stepping stone in venture capital: theory and empirics",
@@ -289,10 +264,15 @@
    "sourceGroup": "Research centre",
    "booking": "https://ctrp-cghr-martin-breaugh.eventbrite.co.uk",
    "topics": [
-    "Rights & Justice",
-    "Politics"
+    "Politics",
+    "Rights & Justice"
    ],
-   "alsoListed": [],
+   "alsoListed": [
+    {
+     "source": "Eventbrite: Centre of Governance and Human Rights (CGHR)",
+     "url": "https://www.eventbrite.co.uk/e/towards-a-living-critique-of-domination-tickets-1999763914701"
+    }
+   ],
    "access": "register",
    "accessNote": "",
    "highlight": false,
@@ -308,16 +288,22 @@
    "speaker": "",
    "organiser": "Centre for Geopolitics",
    "series": "",
-   "description": "",
+   "description": "This event will explore and investigate the link between questions of gender and populist right-wing extremism.",
    "url": "https://www.cfg.cam.ac.uk/events/gender-populism-and-the-far-right-a-case-study-of-germanys-afd/",
    "source": "Centre for Geopolitics",
    "sourceGroup": "Research centre",
-   "booking": null,
+   "booking": "https://www.eventbrite.co.uk/e/the-afd-gender-and-the-normalisation-of-right-wing-extremism-tickets-2005285109744",
    "topics": [
+    "Politics",
     "International"
    ],
-   "alsoListed": [],
-   "access": "",
+   "alsoListed": [
+    {
+     "source": "Eventbrite: Centre for Geopolitics",
+     "url": "https://www.eventbrite.co.uk/e/the-afd-gender-and-the-normalisation-of-right-wing-extremism-tickets-2005285109744"
+    }
+   ],
+   "access": "register",
    "accessNote": "",
    "highlight": false,
    "highlightWhy": []
@@ -530,16 +516,21 @@
    "speaker": "",
    "organiser": "Centre for Geopolitics",
    "series": "",
-   "description": "",
+   "description": "This event will discuss the challenges for the Baltics and the relationship with Belarus after the start of the full scale war in Ukraine.",
    "url": "https://www.cfg.cam.ac.uk/events/belarus-and-the-baltic-after-2022/",
    "source": "Centre for Geopolitics",
    "sourceGroup": "Research centre",
-   "booking": null,
+   "booking": "https://www.eventbrite.co.uk/e/belarus-and-the-baltic-after-2022-tickets-2004279471854",
    "topics": [
     "International"
    ],
-   "alsoListed": [],
-   "access": "",
+   "alsoListed": [
+    {
+     "source": "Eventbrite: Centre for Geopolitics",
+     "url": "https://www.eventbrite.co.uk/e/belarus-and-the-baltic-after-2022-tickets-2004279471854"
+    }
+   ],
+   "access": "register",
    "accessNote": "",
    "highlight": false,
    "highlightWhy": []
@@ -626,16 +617,21 @@
    "speaker": "",
    "organiser": "Centre for Geopolitics",
    "series": "",
-   "description": "",
+   "description": "Book talk: Ledford and Sargent on History’s Dead-Hand Grip and how policymakers use – and misuse – the ‘lessons’ of the past.",
    "url": "https://www.cfg.cam.ac.uk/events/historys-dead-hand-grip-joseph-ledford-and-daniel-j-sargent-book-talk/",
    "source": "Centre for Geopolitics",
    "sourceGroup": "Research centre",
-   "booking": null,
+   "booking": "https://www.eventbrite.co.uk/e/historys-dead-hand-grip-joseph-ledford-and-daniel-j-sargent-book-talk-tickets-2004581569436",
    "topics": [
     "International"
    ],
-   "alsoListed": [],
-   "access": "",
+   "alsoListed": [
+    {
+     "source": "Eventbrite: Centre for Geopolitics",
+     "url": "https://www.eventbrite.co.uk/e/historys-dead-hand-grip-joseph-ledford-and-daniel-j-sargent-book-talk-tickets-2004581569436"
+    }
+   ],
+   "access": "register",
    "accessNote": "",
    "highlight": false,
    "highlightWhy": []
@@ -688,6 +684,52 @@
    "alsoListed": [],
    "access": "",
    "accessNote": "",
+   "highlight": false,
+   "highlightWhy": []
+  },
+  {
+   "id": "eb-2004057497924",
+   "title": "Christmas Luminaria 2026",
+   "start": "2026-12-15T17:30",
+   "end": "2026-12-15T18:30",
+   "allDay": false,
+   "venue": "St Catharine's College, Trumpington Street, Cambridge, CB2 1RL",
+   "speaker": "",
+   "organiser": "St Catharine's College Girls' Choir",
+   "series": "",
+   "description": "Experience the wonder and mystery of Christmas at this unique event, in the splendid surroundings of St Catharine's College Main Court.",
+   "url": "https://www.eventbrite.co.uk/e/christmas-luminaria-2026-tickets-2004057497924",
+   "source": "Eventbrite: St Catharine's College Girls' Choir",
+   "sourceGroup": "Eventbrite",
+   "booking": "https://www.eventbrite.co.uk/e/christmas-luminaria-2026-tickets-2004057497924",
+   "topics": [
+    "Law"
+   ],
+   "alsoListed": [],
+   "access": "register",
+   "highlight": false,
+   "highlightWhy": []
+  },
+  {
+   "id": "eb-2003675707980",
+   "title": "Cambridge AI Academy: Build your own AI Agents",
+   "start": "2026-12-23T18:00",
+   "end": "2026-12-23T20:00",
+   "allDay": false,
+   "venue": "Hills Road Sixth Form College, Hills Road, Cambridge, CB2 8PE",
+   "speaker": "",
+   "organiser": "Marianna & Rifat",
+   "series": "",
+   "description": "Build your own AI agents over a coffee. Bring your laptop, work on projects and share ideas with consultants and entrepreneurs in Cambridge.",
+   "url": "https://www.eventbrite.co.uk/e/cambridge-ai-academy-build-your-own-ai-agents-tickets-2003675707980",
+   "source": "Eventbrite: Marianna & Rifat",
+   "sourceGroup": "Eventbrite",
+   "booking": "https://www.eventbrite.co.uk/e/cambridge-ai-academy-build-your-own-ai-agents-tickets-2003675707980",
+   "topics": [
+    "Entrepreneurship"
+   ],
+   "alsoListed": [],
+   "access": "register",
    "highlight": false,
    "highlightWhy": []
   },
@@ -793,6 +835,29 @@
    "highlightWhy": []
   },
   {
+   "id": "eb-2003211686078",
+   "title": "It's not drought, it's pillage",
+   "start": "2027-01-20T18:30",
+   "end": "2027-01-20T20:30",
+   "allDay": false,
+   "venue": "German Lutheran Church, 4 Shaftesbury Road, Cambridge, CB2 8BW",
+   "speaker": "",
+   "organiser": "Friends of the Cam",
+   "series": "",
+   "description": "What we can learn from exploring the links between environmental damage caused by Big Tech and water protest movements in Latin America.",
+   "url": "https://www.eventbrite.co.uk/e/its-not-drought-its-pillage-tickets-2003211686078",
+   "source": "Eventbrite: Friends of the Cam",
+   "sourceGroup": "Eventbrite",
+   "booking": "https://www.eventbrite.co.uk/e/its-not-drought-its-pillage-tickets-2003211686078",
+   "topics": [
+    "Politics"
+   ],
+   "alsoListed": [],
+   "access": "register",
+   "highlight": false,
+   "highlightWhy": []
+  },
+  {
    "id": "dept-www-law-cam-ac-uk-events-2027-mackenzie-stuart-lecture-res-interpretata-precedent-and-its-authority-case-law-court",
    "title": "2027 Mackenzie Stuart Lecture: 'Res Interpretata: Precedent and Its Authority in the Case Law of the Court of Justice of the European Union'",
    "start": "2027-01-22T17:30",
@@ -818,6 +883,33 @@
    "highlight": true,
    "highlightWhy": [
     "Senior figure speaking (President Koen)"
+   ]
+  },
+  {
+   "id": "eb-2004774391171",
+   "title": "Mackenzie Stuart Lecture 2027",
+   "start": "2027-01-22T17:30",
+   "end": "2027-01-22T18:30",
+   "allDay": false,
+   "venue": "Faculty of Law, 10 W Rd, South Cambridgeshire, CB3 9DZ",
+   "speaker": "",
+   "organiser": "Centre for European Legal Studies",
+   "series": "",
+   "description": "CELS hosts an annual public lecture in honour of Lord Mackenzie-Stuart, the first British Judge to be President of the Court of Justice.",
+   "url": "https://www.eventbrite.co.uk/e/mackenzie-stuart-lecture-2027-tickets-2004774391171",
+   "source": "Eventbrite: Centre for European Legal Studies",
+   "sourceGroup": "Eventbrite",
+   "booking": "https://www.eventbrite.co.uk/e/mackenzie-stuart-lecture-2027-tickets-2004774391171",
+   "topics": [
+    "Law",
+    "Rights & Justice"
+   ],
+   "alsoListed": [],
+   "access": "register",
+   "highlight": true,
+   "highlightWhy": [
+    "Named public lecture",
+    "Senior figure speaking (Lord)"
    ]
   },
   {
@@ -866,6 +958,29 @@
    "alsoListed": [],
    "access": "online-register",
    "accessNote": "To attend online you must register via Zoom .",
+   "highlight": false,
+   "highlightWhy": []
+  },
+  {
+   "id": "eb-2005295974240",
+   "title": "Invent Your Entrepreneurial Self, at Innovate Cambridge",
+   "start": "2027-01-25T17:00",
+   "end": "2027-01-25T19:00",
+   "allDay": false,
+   "venue": "The Glasshouse, Innovate Cambridge, 100 Hills Road, Cambridge, CB2 1LQ",
+   "speaker": "",
+   "organiser": "Katy Tuncer",
+   "series": "",
+   "description": "Tips and stories from Katy Tuncer and Cambridge entrepreneurs as she introduces HUMANUP – the real founder's journey, told as a story.",
+   "url": "https://www.eventbrite.co.uk/e/invent-your-entrepreneurial-self-at-innovate-cambridge-tickets-2005295974240",
+   "source": "Eventbrite: Katy Tuncer",
+   "sourceGroup": "Eventbrite",
+   "booking": "https://www.eventbrite.co.uk/e/invent-your-entrepreneurial-self-at-innovate-cambridge-tickets-2005295974240",
+   "topics": [
+    "Entrepreneurship"
+   ],
+   "alsoListed": [],
+   "access": "register",
    "highlight": false,
    "highlightWhy": []
   },

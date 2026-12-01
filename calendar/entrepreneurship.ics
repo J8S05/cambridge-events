@@ -25,21 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ce-commercialisation-101-online-essentials@cambridge-events
-DTSTAMP:20261201T020144Z
-DTSTART;TZID=Europe/London:20261130T093000
-DTEND;TZID=Europe/London:20261130T103000
-SUMMARY:Commercialisation 101: Online Essentials
-URL:https://www.enterprise.cam.ac.uk/events/commercialisation-101-online-es
- sentials/
-CATEGORIES:Entrepreneurship
-DESCRIPTION:Cambridge Enterprise\nTopics: Entrepreneurship\nDetails: https:
- //www.enterprise.cam.ac.uk/events/commercialisation-101-online-essentials/
- \nSign-up needed
-END:VEVENT
-BEGIN:VEVENT
 UID:jbs-retail-capital-in-venture-capital@cambridge-events
-DTSTAMP:20261201T020144Z
+DTSTAMP:20261201T083917Z
 DTSTART;TZID=Europe/London:20261201T111500
 DTEND;TZID=Europe/London:20261201T123000
 SUMMARY:Retail capital as a stepping stone in venture capital: theory and e
@@ -54,7 +41,7 @@ DESCRIPTION:Finance Seminar Series On-campus events Research seminars\nTopi
 END:VEVENT
 BEGIN:VEVENT
 UID:elab-6ac8d6d2677c0f2331acd7cb@cambridge-events
-DTSTAMP:20261201T020144Z
+DTSTAMP:20261201T083917Z
 DTSTART;TZID=Europe/London:20261203T173000
 DTEND;TZID=Europe/London:20261203T183000
 SUMMARY:Rebuild Identity First: Failing Well with Rachel Higham
@@ -70,7 +57,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ce-from-research-to-resonance-turning-ideas-into-ventures@cambridge-eve
  nts
-DTSTAMP:20261201T020144Z
+DTSTAMP:20261201T083917Z
 DTSTART;TZID=Europe/London:20261204T093000
 DTEND;TZID=Europe/London:20261204T103000
 SUMMARY:From Research to Resonance: Turning Ideas into Ventures
@@ -83,7 +70,7 @@ DESCRIPTION:Cambridge Enterprise\nTopics: Entrepreneurship\nDetails: https:
 END:VEVENT
 BEGIN:VEVENT
 UID:elab-6afb0228b1f9cf292ded16a4@cambridge-events
-DTSTAMP:20261201T020144Z
+DTSTAMP:20261201T083917Z
 DTSTART;TZID=Europe/London:20261205T123000
 DTEND;TZID=Europe/London:20261205T143000
 SUMMARY:Essay Competition Prizegiving Ceremony
@@ -97,7 +84,7 @@ DESCRIPTION:King's Entrepreneurship Lab (King's E-Lab)\nTopics: Entrepreneu
 END:VEVENT
 BEGIN:VEVENT
 UID:elab-6b087f41842ab15edaff34f1@cambridge-events
-DTSTAMP:20261201T020144Z
+DTSTAMP:20261201T083917Z
 DTSTART;TZID=Europe/London:20261210T173000
 DTEND;TZID=Europe/London:20261210T183000
 SUMMARY:Food Security and Innovation with Henry Dimbleby (Co-Founder of LEO
@@ -114,8 +101,25 @@ DESCRIPTION:King's Entrepreneurship Lab (King's E-Lab)\nTopics: Politics\,
   the National Food Strategy\, and now as an investor.
 END:VEVENT
 BEGIN:VEVENT
+UID:eb-2003675707980@cambridge-events
+DTSTAMP:20261201T083917Z
+DTSTART;TZID=Europe/London:20261223T180000
+DTEND;TZID=Europe/London:20261223T200000
+SUMMARY:Cambridge AI Academy: Build your own AI Agents
+LOCATION:Hills Road Sixth Form College\, Hills Road\, Cambridge\, CB2 8PE
+URL:https://www.eventbrite.co.uk/e/cambridge-ai-academy-build-your-own-ai-a
+ gents-tickets-2003675707980
+CATEGORIES:Entrepreneurship
+DESCRIPTION:Marianna & Rifat\nTopics: Entrepreneurship\nDetails: https://ww
+ w.eventbrite.co.uk/e/cambridge-ai-academy-build-your-own-ai-agents-tickets
+ -2003675707980\nSign-up needed: https://www.eventbrite.co.uk/e/cambridge-a
+ i-academy-build-your-own-ai-agents-tickets-2003675707980\nBuild your own A
+ I agents over a coffee. Bring your laptop\, work on projects and share ide
+ as with consultants and entrepreneurs in Cambridge.
+END:VEVENT
+BEGIN:VEVENT
 UID:jbs-pitch-judge-1-winter-2027@cambridge-events
-DTSTAMP:20261201T020144Z
+DTSTAMP:20261201T083917Z
 DTSTART;TZID=Europe/London:20270114T160000
 DTEND;TZID=Europe/London:20270114T173000
 SUMMARY:Pitch @ Judge #1 – Winter 2027
@@ -127,8 +131,26 @@ DESCRIPTION:Accelerate Cambridge On-campus events\nTopics: Law\, Entreprene
  7/\nVentures pitching to be confirmed.
 END:VEVENT
 BEGIN:VEVENT
+UID:eb-2005295974240@cambridge-events
+DTSTAMP:20261201T083917Z
+DTSTART;TZID=Europe/London:20270125T170000
+DTEND;TZID=Europe/London:20270125T190000
+SUMMARY:Invent Your Entrepreneurial Self\, at Innovate Cambridge
+LOCATION:The Glasshouse\, Innovate Cambridge\, 100 Hills Road\, Cambridge\,
+  CB2 1LQ
+URL:https://www.eventbrite.co.uk/e/invent-your-entrepreneurial-self-at-inno
+ vate-cambridge-tickets-2005295974240
+CATEGORIES:Entrepreneurship
+DESCRIPTION:Katy Tuncer\nTopics: Entrepreneurship\nDetails: https://www.eve
+ ntbrite.co.uk/e/invent-your-entrepreneurial-self-at-innovate-cambridge-tic
+ kets-2005295974240\nSign-up needed: https://www.eventbrite.co.uk/e/invent-
+ your-entrepreneurial-self-at-innovate-cambridge-tickets-2005295974240\nTip
+ s and stories from Katy Tuncer and Cambridge entrepreneurs as she introduc
+ es HUMANUP – the real founder's journey\, told as a story.
+END:VEVENT
+BEGIN:VEVENT
 UID:jbs-pitch-judge-2-winter-2027@cambridge-events
-DTSTAMP:20261201T020144Z
+DTSTAMP:20261201T083917Z
 DTSTART;TZID=Europe/London:20270128T160000
 DTEND;TZID=Europe/London:20270128T173000
 SUMMARY:Pitch @ Judge #2 – Winter 2027
@@ -141,7 +163,7 @@ DESCRIPTION:Accelerate Cambridge On-campus events\nTopics: Law\, Entreprene
 END:VEVENT
 BEGIN:VEVENT
 UID:jbs-pitch-judge-3-winter-2027@cambridge-events
-DTSTAMP:20261201T020144Z
+DTSTAMP:20261201T083917Z
 DTSTART;TZID=Europe/London:20270211T160000
 DTEND;TZID=Europe/London:20270211T173000
 SUMMARY:Pitch @ Judge #3 – Winter 2027
@@ -154,7 +176,7 @@ DESCRIPTION:Accelerate Cambridge On-campus events\nTopics: Law\, Entreprene
 END:VEVENT
 BEGIN:VEVENT
 UID:jbs-pitch-judge-4-winter-2027@cambridge-events
-DTSTAMP:20261201T020144Z
+DTSTAMP:20261201T083917Z
 DTSTART;TZID=Europe/London:20270225T160000
 DTEND;TZID=Europe/London:20270225T173000
 SUMMARY:Pitch @ Judge #4 – Winter 2027
@@ -167,7 +189,7 @@ DESCRIPTION:Accelerate Cambridge On-campus events\nTopics: Law\, Entreprene
 END:VEVENT
 BEGIN:VEVENT
 UID:elab-6b02f9c9af04e33bd3f411ce@cambridge-events
-DTSTAMP:20261201T020144Z
+DTSTAMP:20261201T083917Z
 DTSTART;TZID=Europe/London:20270225T173000
 DTEND;TZID=Europe/London:20270225T183000
 SUMMARY:Building the Future: Technology and Innovation with Kathleen Fisher
@@ -185,7 +207,7 @@ DESCRIPTION:King's Entrepreneurship Lab (King's E-Lab)\nHighlight: Senior f
 END:VEVENT
 BEGIN:VEVENT
 UID:jbs-frontier-tech-female-founders-day@cambridge-events
-DTSTAMP:20261201T020144Z
+DTSTAMP:20261201T083917Z
 DTSTART;TZID=Europe/London:20270308T084500
 DTEND;TZID=Europe/London:20270308T173000
 SUMMARY:Frontier Tech Female Founders Day
@@ -202,7 +224,7 @@ DESCRIPTION:Accelerate Cambridge Entrepreneurship events\nTopics: Entrepren
 END:VEVENT
 BEGIN:VEVENT
 UID:jbs-pitch-judge-5-winter-2027@cambridge-events
-DTSTAMP:20261201T020144Z
+DTSTAMP:20261201T083917Z
 DTSTART;TZID=Europe/London:20270311T160000
 DTEND;TZID=Europe/London:20270311T173000
 SUMMARY:Pitch @ Judge #5 – Winter 2027
