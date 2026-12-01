@@ -25,37 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:dept-www-law-cam-ac-uk-events-cambridge-legal-theory-discussion-group-c
- ltdg-cons@cambridge-events
-DTSTAMP:20261201T083917Z
-DTSTART;TZID=Europe/London:20261201T181500
-DTEND;TZID=Europe/London:20261201T194500
-SUMMARY:Cambridge Legal Theory Discussion Group (CLTDG): 'Is Consent Fundam
- entally Irrelevant to Sex Crimes?'
-LOCATION:Faculty of Law\, David Williams Building
-URL:https://www.law.cam.ac.uk/events/cambridge-legal-theory-discussion-grou
- p-cltdg-consent-fundamentally-irrelevant-sex-crimes
-CATEGORIES:Law,Criminology
-DESCRIPTION:Faculty of Law\nTopics: Law\, Criminology\nDetails: https://www
- .law.cam.ac.uk/events/cambridge-legal-theory-discussion-group-cltdg-consen
- t-fundamentally-irrelevant-sex-crimes\nAdam Kolber (Brooklyn Law School)\n
- \n Date/time: \n\n Tuesday 1 December 2026 \n\n 6:15pm to 7:45pm\n\n Locat
- ion: \n\n Faculty of Law\, David Williams Building\n\n G24\n\n About \n\n 
- Abstract : Consent has famously been described as moral magic because of i
- ts purported power to transform otherwise wrongful sexual contact into per
- missible conduct. On this “transformative” view\, a person’s consent
-  changes what others may permissibly do\, at least sometimes allowing sex 
- to occur even when it’s expected to make the consenter significantly wor
- se off. I defend an alternative. Under the “evidential” view\, consent
-  is a proxy for a person’s welfare. It is our best indicator of how sexu
- al contact is likely to affect that person’s welfare. Nothing about the 
- evidential view diminishes consent’s importance to the law\, but it chan
- ges our understanding of what the law should be doing and may recommend ad
- justments at the
-END:VEVENT
-BEGIN:VEVENT
 UID:talks-273144@cambridge-events
-DTSTAMP:20261201T083917Z
+DTSTAMP:20261201T141953Z
 DTSTART;TZID=Europe/London:20261202T170000
 DTEND;TZID=Europe/London:20261202T190000
 SUMMARY:Institute of Criminology - Professor Andreas von Hirsch Memorial Ev
@@ -63,51 +34,21 @@ SUMMARY:Institute of Criminology - Professor Andreas von Hirsch Memorial Ev
 LOCATION:Institute of Criminology\, Sidgwick Site\, Cambridge CB3 9DA and o
  nline
 URL:https://talks.cam.ac.uk/talk/index/273144/
-CATEGORIES:Law,Criminology
+CATEGORIES:Criminology
 DESCRIPTION:Speaker: Institute of Criminology\nInstitute of Criminology\nTo
- pics: Law\, Criminology\nDetails: https://talks.cam.ac.uk/talk/index/27314
- 4/\nSign-up needed\nThis event is part of the Institute of Criminology's P
- ublic Guest Seminar Series for Michaelmas Term 2026. A drinks reception fo
- llows the talk. These events are free and everyone is welcome. Please regi
- ster to attend either in-person or online by clicking the link at the bott
- om of this page. \n About In Memoriam Andreas von Hirsch (1934-2026) \n Th
- e Institute of Criminology is indebted to Andreas von Hirsch in many and p
- rofound ways. We will mention just three. First\, because he was a valued 
- member of the Institute for many years\; second because he was an extraord
- inarily generous benefactor\; and third because he was a towering intellec
- tual figure in his own right. He was a pioneering force in taking seriousl
- y the connections between criminology and related fields – and both crim
- inology and those other fields are much enriched by the interdisciplinary 
- relationships his work contributed so d
-END:VEVENT
-BEGIN:VEVENT
-UID:dept-www-law-cam-ac-uk-press-events-2026-12-lunchtime-conversation-what
- -special-@cambridge-events
-DTSTAMP:20261201T083917Z
-DTSTART;TZID=Europe/London:20261204T130000
-DTEND;TZID=Europe/London:20261204T140000
-SUMMARY:LCIL lunchtime conversation: 'What is Special about the Special Tri
- bunal for the Crime of Aggression against Ukraine?'
-LOCATION:Lauterpacht Centre for International Law
-URL:https://www.law.cam.ac.uk/press/events/2026/12/lunchtime-conversation-w
- hat-special-about-special-tribunal-crime-aggression-against-ukraine
-CATEGORIES:Law,International,Criminology
-DESCRIPTION:Faculty of Law\nTopics: Law\, International\, Criminology\nDeta
- ils: https://www.law.cam.ac.uk/press/events/2026/12/lunchtime-conversation
- -what-special-about-special-tribunal-crime-aggression-against-ukraine\nSig
- n-up only to join online: https://cam-ac-uk.zoom.us/webinar/register/WN_63
- c_m3-CQVuG0bm6uCOPfw\nDate/time: \n\n Friday 4 December 2026 \n\n 1:00pm t
- o 2:00pm\n\n Location: \n\n Lauterpacht Centre for International Law\n\n B
- erkowitz/Finley Lecture Hall\n\n About \n\n Register here if attending onl
- ine   At a time when some international courts and tribunals are under at
- tack\, defunded or otherwise obstructed\, a new one is being created: the 
- Special Tribunal for the Crime of Aggression against Ukraine. Ukrainian le
- gal scholar Dr Gaiane Nuridzhanian \, in conversation with LCIL Fellow Pro
- fessor Sarah Nouwen\, will explore what is special about the tribunal: why
-  is it needed\, what is its legal nature\, what are its prospects and the 
- role in the development of international law? \n There is a sandwich lunc
- h at 12.30 pm in the Old Library at the Centre. All lecture attendees welc
- ome.\n The Friday Lunchtime Lecture series is kindly supported by Cambridg
- e University Press & Assessment .
+ pics: Criminology\nDetails: https://talks.cam.ac.uk/talk/index/273144/\nSi
+ gn-up needed\nThis event is part of the Institute of Criminology's Public 
+ Guest Seminar Series for Michaelmas Term 2026. A drinks reception follows 
+ the talk. These events are free and everyone is welcome. Please register t
+ o attend either in-person or online by clicking the link at the bottom of 
+ this page. \n About In Memoriam Andreas von Hirsch (1934-2026) \n The Inst
+ itute of Criminology is indebted to Andreas von Hirsch in many and profoun
+ d ways. We will mention just three. First\, because he was a valued member
+  of the Institute for many years\; second because he was an extraordinaril
+ y generous benefactor\; and third because he was a towering intellectual f
+ igure in his own right. He was a pioneering force in taking seriously the 
+ connections between criminology and related fields – and both criminolog
+ y and those other fields are much enriched by the interdisciplinary relati
+ onships his work contributed so d
 END:VEVENT
 END:VCALENDAR

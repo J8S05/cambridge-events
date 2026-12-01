@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T08:39",
+ "generated": "2026-12-01T14:19",
  "topics": [
   "Law",
   "Politics",
@@ -16,19 +16,7 @@
    "ok": true,
    "count": 0
   },
-  "King's E-Lab": {
-   "ok": true,
-   "count": 4
-  },
-  "Judge Business School": {
-   "ok": true,
-   "count": 10
-  },
   "EA Cambridge": {
-   "ok": true,
-   "count": 1
-  },
-  "Cambridge Enterprise": {
    "ok": true,
    "count": 1
   },
@@ -36,29 +24,42 @@
    "ok": true,
    "count": 0
   },
+  "Faculty of Law": {
+   "ok": true,
+   "count": 0
+  },
+  "Judge Business School": {
+   "ok": true,
+   "count": 9
+  },
   "Institute of Criminology": {
    "ok": true,
    "count": 0
   },
-  "Faculty of Law": {
+  "Cambridge Enterprise": {
    "ok": true,
-   "count": 20
+   "count": 1
+  },
+  "King's E-Lab": {
+   "ok": true,
+   "count": 4
   },
   "Centre of Governance and Human Rights (CGHR)": {
    "ok": true,
    "count": 1
   },
-  "Centre for Geopolitics": {
-   "ok": true,
-   "count": 3
-  },
   "Bennett": {
    "ok": true,
    "count": 0
   },
+  "Centre for Geopolitics": {
+   "ok": true,
+   "count": 3
+  },
   "Eventbrite": {
    "ok": true,
-   "count": 9
+   "count": 0,
+   "note": "HTTP 405"
   },
   "talks.cam": {
    "ok": true,
@@ -66,30 +67,6 @@
   }
  },
  "events": [
-  {
-   "id": "jbs-retail-capital-in-venture-capital",
-   "title": "Retail capital as a stepping stone in venture capital: theory and empirics",
-   "start": "2026-12-01T11:15",
-   "end": "2026-12-01T12:30",
-   "allDay": false,
-   "venue": "Cambridge Judge Business School",
-   "speaker": "",
-   "organiser": "Cambridge Judge Business School",
-   "series": "Finance Seminar Series On-campus events Research seminars",
-   "description": "Join our Finance seminar with Ran Xing, Assistant Professor of Finance at City University of New York.",
-   "url": "https://www.jbs.cam.ac.uk/events/retail-capital-in-venture-capital/",
-   "source": "Cambridge Judge Business School",
-   "sourceGroup": "Entrepreneurship",
-   "booking": null,
-   "topics": [
-    "Entrepreneurship"
-   ],
-   "alsoListed": [],
-   "access": "open",
-   "accessNote": "No registration required.",
-   "highlight": false,
-   "highlightWhy": []
-  },
   {
    "id": "talks-274454",
    "title": "Observing Empire: A systems-theoretical perspective on colonial violence and world society",
@@ -108,56 +85,6 @@
    "topics": [
     "Politics",
     "International"
-   ],
-   "alsoListed": [],
-   "access": "",
-   "accessNote": "",
-   "highlight": false,
-   "highlightWhy": []
-  },
-  {
-   "id": "dept-www-law-cam-ac-uk-press-events-2026-12-talking-animals-law-and-philosophy-event-whale-legal-personhood-insights-posthuman-theory-and",
-   "title": "Talking Animals, Law and Philosophy event: 'Whale Legal Personhood: Insights from Posthuman Theory and Nonhuman Animal Communication Technologies (NACTs)'",
-   "start": "2026-12-01T17:00",
-   "end": "2026-12-01T18:00",
-   "allDay": false,
-   "venue": "Online webinar",
-   "speaker": "",
-   "organiser": "Faculty of Law",
-   "series": "",
-   "description": "Date/time: \n\n Tuesday 1 December 2026 \n\n 5:00pm to 6:00pm\n\n Location: \n\n Online webinar\n\n About \n\n Please join us for our next event in the Talking Animals, Law & Philosophy series.\n Speaker: Emily Jones (Newcastle Law School)\n All events take place on Zoom from 5-6.30pm (UK time). They are free and open to all. For more information about the Talking Animals series and to register for the events, visit the Cambridge Centre for Animal Rights Law website .",
-   "url": "https://www.law.cam.ac.uk/press/events/2026/12/talking-animals-law-and-philosophy-event-whale-legal-personhood-insights-posthuman-theory-and",
-   "source": "Faculty of Law",
-   "sourceGroup": "Department",
-   "booking": null,
-   "topics": [
-    "Law",
-    "Political Thought"
-   ],
-   "alsoListed": [],
-   "access": "register",
-   "accessNote": "For more information about the Talking Animals series and to register for the events, visit the Cambridge Centre for Animal Rights Law website .",
-   "highlight": false,
-   "highlightWhy": []
-  },
-  {
-   "id": "dept-www-law-cam-ac-uk-events-cambridge-legal-theory-discussion-group-cltdg-consent-fundamentally-irrelevant-sex-crimes",
-   "title": "Cambridge Legal Theory Discussion Group (CLTDG): 'Is Consent Fundamentally Irrelevant to Sex Crimes?'",
-   "start": "2026-12-01T18:15",
-   "end": "2026-12-01T19:45",
-   "allDay": false,
-   "venue": "Faculty of Law, David Williams Building",
-   "speaker": "",
-   "organiser": "Faculty of Law",
-   "series": "",
-   "description": "Adam Kolber (Brooklyn Law School)\n\n Date/time: \n\n Tuesday 1 December 2026 \n\n 6:15pm to 7:45pm\n\n Location: \n\n Faculty of Law, David Williams Building\n\n G24\n\n About \n\n Abstract : Consent has famously been described as moral magic because of its purported power to transform otherwise wrongful sexual contact into permissible conduct. On this “transformative” view, a person’s consent changes what others may permissibly do, at least sometimes allowing sex to occur even when it’s expected to make the consenter significantly worse off. I defend an alternative. Under the “evidential” view, consent is a proxy for a person’s welfare. It is our best indicator of how sexual contact is likely to affect that person’s welfare. Nothing about the evidential view diminishes consent’s importance to the law, but it changes our understanding of what the law should be doing and may recommend adjustments at the law’s borders. I argue that the evidential view is superior for three principal reasons.  \n First, the transformative view struggles to distinguish a never-discovered genital touching from a never-discovered touch on the shoulder.  \n Second, even if it could make the distinction, the violation",
-   "url": "https://www.law.cam.ac.uk/events/cambridge-legal-theory-discussion-group-cltdg-consent-fundamentally-irrelevant-sex-crimes",
-   "source": "Faculty of Law",
-   "sourceGroup": "Department",
-   "booking": null,
-   "topics": [
-    "Law",
-    "Criminology"
    ],
    "alsoListed": [],
    "access": "",
@@ -230,19 +157,9 @@
    "sourceGroup": "talks.cam",
    "booking": null,
    "topics": [
-    "Law",
     "Criminology"
    ],
-   "alsoListed": [
-    {
-     "source": "Faculty of Law",
-     "url": "https://www.law.cam.ac.uk/events/professor-andreas-von-hirsch-memorial-event"
-    },
-    {
-     "source": "Faculty of Law",
-     "url": "https://www.law.cam.ac.uk/press/events/2026/12/institute-criminology-professor-andreas-von-hirsch-memorial-event"
-    }
-   ],
+   "alsoListed": [],
    "access": "register",
    "accessNote": "Please register to attend either in-person or online by clicking the link at the bottom of this page.",
    "highlight": false,
@@ -264,15 +181,10 @@
    "sourceGroup": "Research centre",
    "booking": "https://ctrp-cghr-martin-breaugh.eventbrite.co.uk",
    "topics": [
-    "Politics",
-    "Rights & Justice"
+    "Rights & Justice",
+    "Politics"
    ],
-   "alsoListed": [
-    {
-     "source": "Eventbrite: Centre of Governance and Human Rights (CGHR)",
-     "url": "https://www.eventbrite.co.uk/e/towards-a-living-critique-of-domination-tickets-1999763914701"
-    }
-   ],
+   "alsoListed": [],
    "access": "register",
    "accessNote": "",
    "highlight": false,
@@ -288,22 +200,16 @@
    "speaker": "",
    "organiser": "Centre for Geopolitics",
    "series": "",
-   "description": "This event will explore and investigate the link between questions of gender and populist right-wing extremism.",
+   "description": "",
    "url": "https://www.cfg.cam.ac.uk/events/gender-populism-and-the-far-right-a-case-study-of-germanys-afd/",
    "source": "Centre for Geopolitics",
    "sourceGroup": "Research centre",
-   "booking": "https://www.eventbrite.co.uk/e/the-afd-gender-and-the-normalisation-of-right-wing-extremism-tickets-2005285109744",
+   "booking": null,
    "topics": [
-    "Politics",
     "International"
    ],
-   "alsoListed": [
-    {
-     "source": "Eventbrite: Centre for Geopolitics",
-     "url": "https://www.eventbrite.co.uk/e/the-afd-gender-and-the-normalisation-of-right-wing-extremism-tickets-2005285109744"
-    }
-   ],
-   "access": "register",
+   "alsoListed": [],
+   "access": "",
    "accessNote": "",
    "highlight": false,
    "highlightWhy": []
@@ -329,55 +235,6 @@
    ],
    "alsoListed": [],
    "access": "",
-   "accessNote": "",
-   "highlight": false,
-   "highlightWhy": []
-  },
-  {
-   "id": "dept-www-law-cam-ac-uk-events-private-law-seminar-series-wrong-sort-dignity",
-   "title": "Private Law Seminar Series: 'The Wrong Sort of Dignity'",
-   "start": "2026-12-03T13:00",
-   "end": "2026-12-03T14:00",
-   "allDay": false,
-   "venue": "Faculty of Law, David Williams Building",
-   "speaker": "",
-   "organiser": "Faculty of Law",
-   "series": "",
-   "description": "Professor Helen Scott (University of Cambridge)\n\n Date/time: \n\n Thursday 3 December 2026 \n\n 1:00pm to 2:00pm\n\n Location: \n\n Faculty of Law, David Williams Building\n\n G24\n\n About \n\n To appear in Boonzaier, Moshikaro, Scott and Visser (eds), Looking for Trouble: Essays in Honour of Anton Fagan\n(Juta, forthcoming)\n It has been said (mainly by English professors of Roman law) that classical iniuria was unified by the concept of contempt or disrespect: that the defendant’s intention was not merely a requirement for success in the actio iniuriarum but lay at the very heart of the delict. Indeed, some have claimed that classical iniuria had no physical element at all, insofar as any conduct expressive of a contemptuous mental state could attract liability under the action. Such a delict presents a puzzle for contemporary tort lawyers.\n A Hohfeldian analysis of Roman iniuria suggests that the right enjoyed by the Roman claimant was a right to respect. That right seems to be grounded in the claimant’s dignity. But which dignity? Having considered both dignity in the sense of rank and dignity in the sense of worth or value, the paper concludes that the Roman actio iniuriarum cannot be ju",
-   "url": "https://www.law.cam.ac.uk/events/private-law-seminar-series-wrong-sort-dignity",
-   "source": "Faculty of Law",
-   "sourceGroup": "Department",
-   "booking": null,
-   "topics": [
-    "Law"
-   ],
-   "alsoListed": [],
-   "access": "open",
-   "accessNote": "This seminar is open to all LLM, MCL and PhD students, Faculty members and Faculty visitors.",
-   "highlight": false,
-   "highlightWhy": []
-  },
-  {
-   "id": "dept-www-law-cam-ac-uk-events-ceenrg-seminars-applying-climate-ethics-policy-methodology",
-   "title": "CEENRG Seminars: 'Applying Climate Ethics to Policy, a Methodology'",
-   "start": "2026-12-03T15:00",
-   "end": "2026-12-03T16:00",
-   "allDay": false,
-   "venue": "David Attenborough Building, Room 1.25",
-   "speaker": "",
-   "organiser": "Faculty of Law",
-   "series": "",
-   "description": "Kevin Le Merle (FWO PhD Fellow, Department of Political and Social Sciences, Ghent University, and United Nations University Institute of Comparative Regional Integration Studies (UNU-CRIS))\n\n Date/time: \n\n Thursday 3 December 2026 \n\n 3:00pm to 4:00pm\n\n Location: \n\n David Attenborough Building, Room 1.25\n\n Sign up\n\n About \n\n Despite the sophistication of climate ethics in underlining the normative nature of climate policy choices, there remains an underdevelopment of practical frameworks to guide decision-makers grappling with complex ethical and normative questions (Voisard & Wallimann-Helmer 2024). With the aim of translating between climate ethics and the social sciences, I propose a mid-level principilist methodology for applying principles from different categories of climate justice to a policy case, across the policy process, design, outcome, and implementation. I use the example of the EU’s Carbon Border Adjustment Mechanism to illustrate a systematic way of applying climate ethics principles for the purpose of normative policy analysis. \n The Cambridge Centre for Environment, Energy, and Natural Resource Governance (C-EENRG) is hosting a seminar series throughout the 2",
-   "url": "https://www.law.cam.ac.uk/events/ceenrg-seminars-applying-climate-ethics-policy-methodology",
-   "source": "Faculty of Law",
-   "sourceGroup": "Department",
-   "booking": "https://forms.cloud.microsoft/e/SdgQRGpL64",
-   "topics": [
-    "Law",
-    "Policy"
-   ],
-   "alsoListed": [],
-   "access": "register",
    "accessNote": "",
    "highlight": false,
    "highlightWhy": []
@@ -457,56 +314,6 @@
    "highlightWhy": []
   },
   {
-   "id": "dept-www-law-cam-ac-uk-events-humanities-exploration-day-2026",
-   "title": "Humanities Exploration Day 2026",
-   "start": "2026-12-04T09:30",
-   "end": "2026-12-04T14:30",
-   "allDay": false,
-   "venue": "Faculty of Law, David Williams Building",
-   "speaker": "",
-   "organiser": "Faculty of Law",
-   "series": "",
-   "description": "Date/time: \n\n Friday 4 December 2026 \n\n 9:30am to 2:30pm\n\n Location: \n\n Faculty of Law, David Williams Building\n\n Open map \n\n Sign up\n\n About \n\n The University of Cambridge is hosting a Humanities Exploration Day for Year 12 students on the 4th December 2026 here in Cambridge. The aim is to give students the opportunity to experience university-level teaching in a range of humanities subjects, to enrich their current studies and to help them decide which subject might be the best choice for them going forward.\n Who is the day for?  Year 12 students who may be interested in pursuing a subject like Law, English, History, Classics, Archaeology, or Languages at a selective university, but would like more help deciding which is the right subject for them.\n We also welcome applications from school groups of higher attaining year 11 students who are planning to study Arts and Humanities A-levels. \n There is no minimum or maximum group size for school groups, but places are limited and we cannot guarantee we will be able to accommodate all applicants. Each student will need to be registered separately. Please contact us at  humanitiesdays@csah.cam.ac.uk  \n Priority will be given to UK",
-   "url": "https://www.law.cam.ac.uk/events/humanities-exploration-day-2026",
-   "source": "Faculty of Law",
-   "sourceGroup": "Department",
-   "booking": "https://www.tickettailor.com/events/facultyofclassicsuniversityofcambridge/2444714",
-   "topics": [
-    "Law"
-   ],
-   "alsoListed": [],
-   "access": "register",
-   "accessNote": "There is no minimum or maximum group size for school groups, but places are limited and we cannot guarantee we will be able to accommodate all applicants.",
-   "highlight": false,
-   "highlightWhy": []
-  },
-  {
-   "id": "dept-www-law-cam-ac-uk-press-events-2026-12-lunchtime-conversation-what-special-about-special-tribunal-crime-aggression-against-ukraine",
-   "title": "LCIL lunchtime conversation: 'What is Special about the Special Tribunal for the Crime of Aggression against Ukraine?'",
-   "start": "2026-12-04T13:00",
-   "end": "2026-12-04T14:00",
-   "allDay": false,
-   "venue": "Lauterpacht Centre for International Law",
-   "speaker": "",
-   "organiser": "Faculty of Law",
-   "series": "",
-   "description": "Date/time: \n\n Friday 4 December 2026 \n\n 1:00pm to 2:00pm\n\n Location: \n\n Lauterpacht Centre for International Law\n\n Berkowitz/Finley Lecture Hall\n\n About \n\n Register here if attending online   At a time when some international courts and tribunals are under attack, defunded or otherwise obstructed, a new one is being created: the Special Tribunal for the Crime of Aggression against Ukraine. Ukrainian legal scholar Dr Gaiane Nuridzhanian , in conversation with LCIL Fellow Professor Sarah Nouwen, will explore what is special about the tribunal: why is it needed, what is its legal nature, what are its prospects and the role in the development of international law? \n There is a sandwich lunch at 12.30 pm in the Old Library at the Centre. All lecture attendees welcome.\n The Friday Lunchtime Lecture series is kindly supported by Cambridge University Press & Assessment .",
-   "url": "https://www.law.cam.ac.uk/press/events/2026/12/lunchtime-conversation-what-special-about-special-tribunal-crime-aggression-against-ukraine",
-   "source": "Faculty of Law",
-   "sourceGroup": "Department",
-   "booking": "https://cam-ac-uk.zoom.us/webinar/register/WN_63c_m3-CQVuG0bm6uCOPfw",
-   "topics": [
-    "Law",
-    "International",
-    "Criminology"
-   ],
-   "alsoListed": [],
-   "access": "online-register",
-   "accessNote": "Register here if attending online At a time when some international courts and tribunals are under attack, defunded or otherwise obstructed, a new one is being created: the Special",
-   "highlight": false,
-   "highlightWhy": []
-  },
-  {
    "id": "centre-belarus-and-the-baltic-after-2022",
    "title": "Belarus and the Baltic after 2022",
    "start": "2026-12-04T17:30",
@@ -516,21 +323,16 @@
    "speaker": "",
    "organiser": "Centre for Geopolitics",
    "series": "",
-   "description": "This event will discuss the challenges for the Baltics and the relationship with Belarus after the start of the full scale war in Ukraine.",
+   "description": "",
    "url": "https://www.cfg.cam.ac.uk/events/belarus-and-the-baltic-after-2022/",
    "source": "Centre for Geopolitics",
    "sourceGroup": "Research centre",
-   "booking": "https://www.eventbrite.co.uk/e/belarus-and-the-baltic-after-2022-tickets-2004279471854",
+   "booking": null,
    "topics": [
     "International"
    ],
-   "alsoListed": [
-    {
-     "source": "Eventbrite: Centre for Geopolitics",
-     "url": "https://www.eventbrite.co.uk/e/belarus-and-the-baltic-after-2022-tickets-2004279471854"
-    }
-   ],
-   "access": "register",
+   "alsoListed": [],
+   "access": "",
    "accessNote": "",
    "highlight": false,
    "highlightWhy": []
@@ -617,21 +419,16 @@
    "speaker": "",
    "organiser": "Centre for Geopolitics",
    "series": "",
-   "description": "Book talk: Ledford and Sargent on History’s Dead-Hand Grip and how policymakers use – and misuse – the ‘lessons’ of the past.",
+   "description": "",
    "url": "https://www.cfg.cam.ac.uk/events/historys-dead-hand-grip-joseph-ledford-and-daniel-j-sargent-book-talk/",
    "source": "Centre for Geopolitics",
    "sourceGroup": "Research centre",
-   "booking": "https://www.eventbrite.co.uk/e/historys-dead-hand-grip-joseph-ledford-and-daniel-j-sargent-book-talk-tickets-2004581569436",
+   "booking": null,
    "topics": [
     "International"
    ],
-   "alsoListed": [
-    {
-     "source": "Eventbrite: Centre for Geopolitics",
-     "url": "https://www.eventbrite.co.uk/e/historys-dead-hand-grip-joseph-ledford-and-daniel-j-sargent-book-talk-tickets-2004581569436"
-    }
-   ],
-   "access": "register",
+   "alsoListed": [],
+   "access": "",
    "accessNote": "",
    "highlight": false,
    "highlightWhy": []
@@ -659,77 +456,6 @@
    "alsoListed": [],
    "access": "register",
    "accessNote": "Attendance at E-Lab events is strictly ticketed.",
-   "highlight": false,
-   "highlightWhy": []
-  },
-  {
-   "id": "dept-www-law-cam-ac-uk-press-events-2026-12-cflpp-monthly-seminar-can-there-be-feminist-general-jurisprudence",
-   "title": "CFLPP Monthly Seminar: 'Can There be a Feminist General Jurisprudence?'",
-   "start": "2026-12-15T15:00",
-   "end": "2026-12-15T16:00",
-   "allDay": false,
-   "venue": "Online webinar",
-   "speaker": "",
-   "organiser": "Faculty of Law",
-   "series": "",
-   "description": "Date/time: \n\n Tuesday 15 December 2026 \n\n 3:00pm to 4:00pm\n\n Location: \n\n Online webinar\n\n About \n\n The Cambridge Forum for Legal & Political Philosophy will host its third 2026 Michaelmas Term monthly seminar on Tuesday, December 15th, at 3:00pm, through Zoom. The seminar will be chaired by Ira Chadha-Sridhar, who is currently an Assistant Professor in the Warwick University Law School. The title of her talk is \"Can There be a Feminist General Legal Jurisprudence?\"\n Anyone interested in legal or political philosophy is welcome to attend the seminar. If you would like to receive the Zoom invitation, you should please write to Professor Matthew Kramer ( mhk11@cam.ac.uk ). Please write from an institutional email account rather than from a generic account such as gmail or hotmail.",
-   "url": "https://www.law.cam.ac.uk/press/events/2026/12/cflpp-monthly-seminar-can-there-be-feminist-general-jurisprudence",
-   "source": "Faculty of Law",
-   "sourceGroup": "Department",
-   "booking": null,
-   "topics": [
-    "Law",
-    "Rights & Justice"
-   ],
-   "alsoListed": [],
-   "access": "",
-   "accessNote": "",
-   "highlight": false,
-   "highlightWhy": []
-  },
-  {
-   "id": "eb-2004057497924",
-   "title": "Christmas Luminaria 2026",
-   "start": "2026-12-15T17:30",
-   "end": "2026-12-15T18:30",
-   "allDay": false,
-   "venue": "St Catharine's College, Trumpington Street, Cambridge, CB2 1RL",
-   "speaker": "",
-   "organiser": "St Catharine's College Girls' Choir",
-   "series": "",
-   "description": "Experience the wonder and mystery of Christmas at this unique event, in the splendid surroundings of St Catharine's College Main Court.",
-   "url": "https://www.eventbrite.co.uk/e/christmas-luminaria-2026-tickets-2004057497924",
-   "source": "Eventbrite: St Catharine's College Girls' Choir",
-   "sourceGroup": "Eventbrite",
-   "booking": "https://www.eventbrite.co.uk/e/christmas-luminaria-2026-tickets-2004057497924",
-   "topics": [
-    "Law"
-   ],
-   "alsoListed": [],
-   "access": "register",
-   "highlight": false,
-   "highlightWhy": []
-  },
-  {
-   "id": "eb-2003675707980",
-   "title": "Cambridge AI Academy: Build your own AI Agents",
-   "start": "2026-12-23T18:00",
-   "end": "2026-12-23T20:00",
-   "allDay": false,
-   "venue": "Hills Road Sixth Form College, Hills Road, Cambridge, CB2 8PE",
-   "speaker": "",
-   "organiser": "Marianna & Rifat",
-   "series": "",
-   "description": "Build your own AI agents over a coffee. Bring your laptop, work on projects and share ideas with consultants and entrepreneurs in Cambridge.",
-   "url": "https://www.eventbrite.co.uk/e/cambridge-ai-academy-build-your-own-ai-agents-tickets-2003675707980",
-   "source": "Eventbrite: Marianna & Rifat",
-   "sourceGroup": "Eventbrite",
-   "booking": "https://www.eventbrite.co.uk/e/cambridge-ai-academy-build-your-own-ai-agents-tickets-2003675707980",
-   "topics": [
-    "Entrepreneurship"
-   ],
-   "alsoListed": [],
-   "access": "register",
    "highlight": false,
    "highlightWhy": []
   },
@@ -835,156 +561,6 @@
    "highlightWhy": []
   },
   {
-   "id": "eb-2003211686078",
-   "title": "It's not drought, it's pillage",
-   "start": "2027-01-20T18:30",
-   "end": "2027-01-20T20:30",
-   "allDay": false,
-   "venue": "German Lutheran Church, 4 Shaftesbury Road, Cambridge, CB2 8BW",
-   "speaker": "",
-   "organiser": "Friends of the Cam",
-   "series": "",
-   "description": "What we can learn from exploring the links between environmental damage caused by Big Tech and water protest movements in Latin America.",
-   "url": "https://www.eventbrite.co.uk/e/its-not-drought-its-pillage-tickets-2003211686078",
-   "source": "Eventbrite: Friends of the Cam",
-   "sourceGroup": "Eventbrite",
-   "booking": "https://www.eventbrite.co.uk/e/its-not-drought-its-pillage-tickets-2003211686078",
-   "topics": [
-    "Politics"
-   ],
-   "alsoListed": [],
-   "access": "register",
-   "highlight": false,
-   "highlightWhy": []
-  },
-  {
-   "id": "dept-www-law-cam-ac-uk-events-2027-mackenzie-stuart-lecture-res-interpretata-precedent-and-its-authority-case-law-court",
-   "title": "2027 Mackenzie Stuart Lecture: 'Res Interpretata: Precedent and Its Authority in the Case Law of the Court of Justice of the European Union'",
-   "start": "2027-01-22T17:30",
-   "end": "2027-01-22T19:00",
-   "allDay": false,
-   "venue": "Faculty of Law, David Williams Building",
-   "speaker": "",
-   "organiser": "Faculty of Law",
-   "series": "",
-   "description": "Date/time: \n\n Friday 22 January 2027 \n\n 5:30pm to 7:00pm\n\n Location: \n\n Faculty of Law, David Williams Building\n\n Open map \n\n Sign up\n\n About \n\n Speaker: President Koen Lenaerts, Court of Justice of the European Union",
-   "url": "https://www.law.cam.ac.uk/events/2027-mackenzie-stuart-lecture-res-interpretata-precedent-and-its-authority-case-law-court",
-   "source": "Faculty of Law",
-   "sourceGroup": "Department",
-   "booking": "https://www.eventbrite.co.uk/e/mackenzie-stuart-lecture-2027-tickets-2004774391171?aff=oddtdtcreator",
-   "topics": [
-    "Law",
-    "International",
-    "Rights & Justice"
-   ],
-   "alsoListed": [],
-   "access": "register",
-   "accessNote": "",
-   "highlight": true,
-   "highlightWhy": [
-    "Senior figure speaking (President Koen)"
-   ]
-  },
-  {
-   "id": "eb-2004774391171",
-   "title": "Mackenzie Stuart Lecture 2027",
-   "start": "2027-01-22T17:30",
-   "end": "2027-01-22T18:30",
-   "allDay": false,
-   "venue": "Faculty of Law, 10 W Rd, South Cambridgeshire, CB3 9DZ",
-   "speaker": "",
-   "organiser": "Centre for European Legal Studies",
-   "series": "",
-   "description": "CELS hosts an annual public lecture in honour of Lord Mackenzie-Stuart, the first British Judge to be President of the Court of Justice.",
-   "url": "https://www.eventbrite.co.uk/e/mackenzie-stuart-lecture-2027-tickets-2004774391171",
-   "source": "Eventbrite: Centre for European Legal Studies",
-   "sourceGroup": "Eventbrite",
-   "booking": "https://www.eventbrite.co.uk/e/mackenzie-stuart-lecture-2027-tickets-2004774391171",
-   "topics": [
-    "Law",
-    "Rights & Justice"
-   ],
-   "alsoListed": [],
-   "access": "register",
-   "highlight": true,
-   "highlightWhy": [
-    "Named public lecture",
-    "Senior figure speaking (Lord)"
-   ]
-  },
-  {
-   "id": "dept-www-law-cam-ac-uk-events-legal-and-political-theology-colloquium",
-   "title": "Legal and Political Theology Colloquium",
-   "start": "2027-01-23T10:00",
-   "end": "2027-01-23T17:00",
-   "allDay": false,
-   "venue": "Jesus College",
-   "speaker": "",
-   "organiser": "Faculty of Law",
-   "series": "",
-   "description": "Date/time: \n\n Saturday 23 January 2027 \n\n 10:00am to 5:00pm\n\n Location: \n\n Jesus College\n\n Webb Library\n\n This colloquium explores key theological concepts that continue to exert deep philosophical influence on legal thought: good and evil, justice and mercy, faith and reason.\n\n About \n\n Keynote speaker Professor Paul Kahn, Robert W. Winner Professor of Law and the Humanities, Yale University. Arthur Goodhart Visiting Professor in Legal Science, University of Cambridge.\n With presentations by Professor Lars Vinx (Cambridge) Professor Valentin Jeutner (Lund) Dr Nick McBride (Cambridge) Dr Giordana Campagna (Cambridge) Dr Anna Lukina (LSE) Dr Joshua Neoh (ANU) Registration is free. To register, please email: Francis H.J. Lim - hanjun.lim@anu.edu.au\n Any inquiries may be directed to the convenors: Raffael Fasel - rnf22@cam.ac.uk and Joshua Neoh - joshua.neoh@anu.edu.au",
-   "url": "https://www.law.cam.ac.uk/events/legal-and-political-theology-colloquium",
-   "source": "Faculty of Law",
-   "sourceGroup": "Department",
-   "booking": null,
-   "topics": [
-    "Law",
-    "Politics"
-   ],
-   "alsoListed": [],
-   "access": "register",
-   "accessNote": "With presentations by Professor Lars Vinx (Cambridge) Professor Valentin Jeutner (Lund) Dr Nick McBride (Cambridge) Dr Giordana Campagna (Cambridge) Dr Anna Lukina (LSE) Dr Joshua ",
-   "highlight": false,
-   "highlightWhy": []
-  },
-  {
-   "id": "dept-www-law-cam-ac-uk-events-cflcambridge-socio-legal-group-seminar-evolution-parenthood-brazil-single-parent-stigma",
-   "title": "CFL/Cambridge Socio-Legal Group Seminar: 'The evolution of parenthood in Brazil: from the single-parent stigma to multiple parenthood'",
-   "start": "2027-01-25T13:00",
-   "end": "2027-01-25T14:00",
-   "allDay": false,
-   "venue": "Faculty of Law, David Williams Building",
-   "speaker": "",
-   "organiser": "Faculty of Law",
-   "series": "",
-   "description": "Date/time: \n\n Monday 25 January 2027 \n\n 1:00pm to 2:00pm\n\n Location: \n\n Faculty of Law, David Williams Building\n\n G24\n\n About \n\n Speaker: Professor João Costa-Neto (University of Brasília)\n Abstract: Brazilian family law has undergone a remarkable transformation: from a system built around marriage, biological descent and exclusive parenthood to one increasingly willing to recognise families as they are actually lived. This talk will trace that evolution, focusing on the rise of socioaffective parenthood and the idea that being a parent may result not only from biology, but also from care, responsibility and the social reality of family life. It then explores the most striking consequence of that shift: multiple parenthood, under which biological and socioaffective parents may coexist with equal legal status. Drawing on constitutional change, legal scholarship and recent case law, we will understand how Brazil moved from debating who the “real” parent is to accepting that, in some families, there may be more than one.\n This event is a hybrid event. If you are in Cambridge, please do join us in the Faculty. To attend online you must register via Zoom .\n Register to attend remote",
-   "url": "https://www.law.cam.ac.uk/events/cflcambridge-socio-legal-group-seminar-evolution-parenthood-brazil-single-parent-stigma",
-   "source": "Faculty of Law",
-   "sourceGroup": "Department",
-   "booking": "https://us02web.zoom.us/webinar/register/WN_DSc1d-YWQsWZRVUM8s5EKg",
-   "topics": [
-    "Law"
-   ],
-   "alsoListed": [],
-   "access": "online-register",
-   "accessNote": "To attend online you must register via Zoom .",
-   "highlight": false,
-   "highlightWhy": []
-  },
-  {
-   "id": "eb-2005295974240",
-   "title": "Invent Your Entrepreneurial Self, at Innovate Cambridge",
-   "start": "2027-01-25T17:00",
-   "end": "2027-01-25T19:00",
-   "allDay": false,
-   "venue": "The Glasshouse, Innovate Cambridge, 100 Hills Road, Cambridge, CB2 1LQ",
-   "speaker": "",
-   "organiser": "Katy Tuncer",
-   "series": "",
-   "description": "Tips and stories from Katy Tuncer and Cambridge entrepreneurs as she introduces HUMANUP – the real founder's journey, told as a story.",
-   "url": "https://www.eventbrite.co.uk/e/invent-your-entrepreneurial-self-at-innovate-cambridge-tickets-2005295974240",
-   "source": "Eventbrite: Katy Tuncer",
-   "sourceGroup": "Eventbrite",
-   "booking": "https://www.eventbrite.co.uk/e/invent-your-entrepreneurial-self-at-innovate-cambridge-tickets-2005295974240",
-   "topics": [
-    "Entrepreneurship"
-   ],
-   "alsoListed": [],
-   "access": "register",
-   "highlight": false,
-   "highlightWhy": []
-  },
-  {
    "id": "jbs-eei-the-behavioural-economics-of-social-media-bans",
    "title": "The behavioural economics of social media bans",
    "start": "2027-01-28T12:30",
@@ -1032,82 +608,6 @@
    "accessNote": "",
    "highlight": false,
    "highlightWhy": []
-  },
-  {
-   "id": "dept-www-law-cam-ac-uk-press-events-2027-01-cambridge-medical-law-society-medical-negligence-moot-3rd-round",
-   "title": "Cambridge Medical Law Society: Medical Negligence Moot 3rd round",
-   "start": "2027-01-30T09:00",
-   "end": "2027-01-30T10:00",
-   "allDay": false,
-   "venue": "TBC",
-   "speaker": "",
-   "organiser": "Faculty of Law",
-   "series": "",
-   "description": "Date/time: \n\n Saturday 30 January 2027 \n\n 9:00am to 10:00am\n\n Location: \n\n TBC\n\n About \n\n Medical Negligence Moot (1st round: 7th November, 2nd round: 28th November, 3rd round: 30th January, times and location TBC)\n Put your advocacy skills to the test in our medical negligence moot. Participants will have the chance to grapple with a realistic medical law problem, develop oral advocacy skills and receive feedback across multiple rounds.\n Further details and the sign-up link will be released on our Instagram in mid-to-late October.\n Cambridge Medical Law Society:",
-   "url": "https://www.law.cam.ac.uk/press/events/2027/01/cambridge-medical-law-society-medical-negligence-moot-3rd-round",
-   "source": "Faculty of Law",
-   "sourceGroup": "Department",
-   "booking": null,
-   "topics": [
-    "Law"
-   ],
-   "alsoListed": [],
-   "access": "register",
-   "accessNote": "Further details and the sign-up link will be released on our Instagram in mid-to-late October.",
-   "highlight": false,
-   "highlightWhy": []
-  },
-  {
-   "id": "dept-www-law-cam-ac-uk-events-friday-lecture-united-states-and-use-force-assault-rule-international-law",
-   "title": "Friday Lecture: 'The United States and the Use of Force: Assault on the Rule of International Law'",
-   "start": "2027-02-05T13:00",
-   "end": "2027-02-05T14:00",
-   "allDay": false,
-   "venue": "Lauterpacht Centre for International Law",
-   "speaker": "",
-   "organiser": "Faculty of Law",
-   "series": "",
-   "description": "Professor Janina Dill, University of Oxford\n\n Date/time: \n\n Friday 5 February 2027 \n\n 1:00pm to 2:00pm\n\n Location: \n\n Lauterpacht Centre for International Law\n\n Finley Berkowitz Lecture Hall\n\n 5 Cranmer Road, Cambridge, CB3 9BL\n\n About \n\n Register here if attending online  \n Lecture summary: Non-compliance with the prohibition on the use of force is not new. Yet the United States’ approach to the law on resort to force, which has in 2026 come into sharp relief, has precipitated a distinct crisis in international law, characterized by three features. First, a normalization of the use of force in interstate relations. The U.S. aggression against Venezuela broke with the expectation that every major use of military force across international borders requires a legal defense because permissible force is an exception. Second, a complete co-optation of Article 51, which the United States now invokes not to pre-empt or even prevent future armed attacks, but to redeem past wrongs. The justifications offered for the attack against Iran in 2026, crystalized this position, which has lurked in U.S. legal discourse for more than twenty years. Third, an assault on the ideas and institutions",
-   "url": "https://www.law.cam.ac.uk/events/friday-lecture-united-states-and-use-force-assault-rule-international-law",
-   "source": "Faculty of Law",
-   "sourceGroup": "Department",
-   "booking": "https://cam-ac-uk.zoom.us/webinar/register/WN_JNHYHwwGQ8Oqw6rJ-VE4VA",
-   "topics": [
-    "Law",
-    "International"
-   ],
-   "alsoListed": [],
-   "access": "online-register",
-   "accessNote": "Register here if attending online",
-   "highlight": false,
-   "highlightWhy": []
-  },
-  {
-   "id": "dept-www-law-cam-ac-uk-events-law-and-climate-crisis-seminars-change-and-tort-law",
-   "title": "Law and the Climate Crisis Seminars: 'Change and Tort Law'",
-   "start": "2027-02-05T16:00",
-   "end": "2027-02-05T17:00",
-   "allDay": false,
-   "venue": "David Attenborough Building",
-   "speaker": "",
-   "organiser": "Faculty of Law",
-   "series": "",
-   "description": "Date/time: \n\n Friday 5 February 2027 \n\n 4:00pm to 5:00pm\n\n Location: \n\n David Attenborough Building\n\n About \n\n Speaker: Lord Philip Sales (United Kingdom Supreme Court)\n The Cambridge Seminar Series on Law and the Climate Crisis explores the vital role of legal systems in tackling one of the most pressing issues of our time.\n This series brings together top experts in law and climate action to discuss how climate change interacts with specific areas of law, setting out both how legal fields are being impacted by climate change and how the law can help drive climate action.\n The Cambridge Seminar Series on Law and the Climate Crisis is co-hosted by the Centre for Climate Engagement at Hughes Hall, Cambridge Zero, the Centre for Environment, Energy and Natural Resource Governance (CEENRG), the Cambridge Climate Society, the Lauterpacht Centre for International Law, and the Net Zero Lawyers Alliance.\n For more information and to register see the Centre for Climate Engagement website .",
-   "url": "https://www.law.cam.ac.uk/events/law-and-climate-crisis-seminars-change-and-tort-law",
-   "source": "Faculty of Law",
-   "sourceGroup": "Department",
-   "booking": null,
-   "topics": [
-    "Law",
-    "Policy"
-   ],
-   "alsoListed": [],
-   "access": "register",
-   "accessNote": "For more information and to register see the Centre for Climate Engagement website .",
-   "highlight": true,
-   "highlightWhy": [
-    "Senior figure speaking (Lord)"
-   ]
   },
   {
    "id": "talks-273737",
@@ -1159,55 +659,6 @@
    "highlightWhy": []
   },
   {
-   "id": "dept-www-law-cam-ac-uk-events-law-and-climate-crisis-seminars-climate-change-and-land-law",
-   "title": "Law and the Climate Crisis Seminars: 'Climate Change and Land Law'",
-   "start": "2027-02-12T16:00",
-   "end": "2027-02-12T17:00",
-   "allDay": false,
-   "venue": "David Attenborough Building",
-   "speaker": "",
-   "organiser": "Faculty of Law",
-   "series": "",
-   "description": "Date/time: \n\n Friday 12 February 2027 \n\n 4:00pm to 5:00pm\n\n Location: \n\n David Attenborough Building\n\n About \n\n Speaker: Dr Rhiannon Ogden-Jones (University of Cambridge)\n The Cambridge Seminar Series on Law and the Climate Crisis explores the vital role of legal systems in tackling one of the most pressing issues of our time.\n This series brings together top experts in law and climate action to discuss how climate change interacts with specific areas of law, setting out both how legal fields are being impacted by climate change and how the law can help drive climate action.\n The Cambridge Seminar Series on Law and the Climate Crisis is co-hosted by the Centre for Climate Engagement at Hughes Hall, Cambridge Zero, the Centre for Environment, Energy and Natural Resource Governance (CEENRG), the Cambridge Climate Society, the Lauterpacht Centre for International Law, and the Net Zero Lawyers Alliance.\n For more information and to register see the Centre for Climate Engagement website .",
-   "url": "https://www.law.cam.ac.uk/events/law-and-climate-crisis-seminars-climate-change-and-land-law",
-   "source": "Faculty of Law",
-   "sourceGroup": "Department",
-   "booking": null,
-   "topics": [
-    "Law",
-    "Policy"
-   ],
-   "alsoListed": [],
-   "access": "register",
-   "accessNote": "For more information and to register see the Centre for Climate Engagement website .",
-   "highlight": false,
-   "highlightWhy": []
-  },
-  {
-   "id": "dept-www-law-cam-ac-uk-events-cflpp-monthly-seminar-essence-recollection-what-concept-law-could-have-been",
-   "title": "CFLPP Monthly Seminar: 'From Essence to Recollection: What The Concept of Law Could Have Been'",
-   "start": "2027-02-13T15:00",
-   "end": "2027-02-13T17:00",
-   "allDay": false,
-   "venue": "Online (Zoom)",
-   "speaker": "",
-   "organiser": "Faculty of Law",
-   "series": "",
-   "description": "Date/time: \n\n Saturday 13 February 2027 \n\n 3:00pm to 5:00pm\n\n Location: \n\n Online (Zoom)\n\n About \n\n The first Lent Term 2027 session of the CFLPP's monthly seminar will take place on Monday, January 18th, at 3:00pm through Zoom. The seminar will be chaired by Dr Claude Liu, who is a postdoctoral research fellow at Churchill College. The title of his talk is \"From Essence to Recollection: What The Concept of Law Could Have Been.\"\n Anyone interested in legal or political philosophy is welcome to attend the seminar. If you would like to receive the Zoom invitation, you should please write to Professor Matthew Kramer ( mhk11@cam.ac.uk ). Please write from an institutional email account rather than from a generic account such as gmail or hotmail.\n\n Contact \n\n Matthew Kramer\n\n Phone: mhk11@cam.ac.uk",
-   "url": "https://www.law.cam.ac.uk/events/cflpp-monthly-seminar-essence-recollection-what-concept-law-could-have-been",
-   "source": "Faculty of Law",
-   "sourceGroup": "Department",
-   "booking": null,
-   "topics": [
-    "Law"
-   ],
-   "alsoListed": [],
-   "access": "",
-   "accessNote": "",
-   "highlight": false,
-   "highlightWhy": []
-  },
-  {
    "id": "talks-273981",
    "title": "The Salmon Industry in Alaska and Corporate Colonialism: Two Historical Case Studies",
    "start": "2027-02-16T16:30",
@@ -1229,31 +680,6 @@
    "alsoListed": [],
    "access": "",
    "accessNote": "",
-   "highlight": false,
-   "highlightWhy": []
-  },
-  {
-   "id": "dept-www-law-cam-ac-uk-events-law-and-climate-crisis-seminars-climate-change-and-ai-law",
-   "title": "Law and the Climate Crisis Seminars: 'Climate Change and AI Law'",
-   "start": "2027-02-19T16:00",
-   "end": "2027-02-19T17:00",
-   "allDay": false,
-   "venue": "David Attenborough Building",
-   "speaker": "",
-   "organiser": "Faculty of Law",
-   "series": "",
-   "description": "Date/time: \n\n Friday 19 February 2027 \n\n 4:00pm to 5:00pm\n\n Location: \n\n David Attenborough Building\n\n About \n\n Speaker: Giulia Trojano (Hausfeld)\n The Cambridge Seminar Series on Law and the Climate Crisis explores the vital role of legal systems in tackling one of the most pressing issues of our time.\n This series brings together top experts in law and climate action to discuss how climate change interacts with specific areas of law, setting out both how legal fields are being impacted by climate change and how the law can help drive climate action.\n The Cambridge Seminar Series on Law and the Climate Crisis is co-hosted by the Centre for Climate Engagement at Hughes Hall, Cambridge Zero, the Centre for Environment, Energy and Natural Resource Governance (CEENRG), the Cambridge Climate Society, the Lauterpacht Centre for International Law, and the Net Zero Lawyers Alliance.\n For more information and to register see the Centre for Climate Engagement website .",
-   "url": "https://www.law.cam.ac.uk/events/law-and-climate-crisis-seminars-climate-change-and-ai-law",
-   "source": "Faculty of Law",
-   "sourceGroup": "Department",
-   "booking": null,
-   "topics": [
-    "Law",
-    "Policy"
-   ],
-   "alsoListed": [],
-   "access": "register",
-   "accessNote": "For more information and to register see the Centre for Climate Engagement website .",
    "highlight": false,
    "highlightWhy": []
   },
@@ -1308,31 +734,6 @@
    "highlightWhy": [
     "Senior figure speaking (CEO)"
    ]
-  },
-  {
-   "id": "dept-www-law-cam-ac-uk-events-law-and-climate-crisis-seminars-climate-change-and-comparative-law",
-   "title": "Law and the Climate Crisis Seminars: 'Climate Change and Comparative Law'",
-   "start": "2027-02-26T16:00",
-   "end": "2027-02-26T17:00",
-   "allDay": false,
-   "venue": "David Attenborough Building",
-   "speaker": "",
-   "organiser": "Faculty of Law",
-   "series": "",
-   "description": "Date/time: \n\n Friday 26 February 2027 \n\n 4:00pm to 5:00pm\n\n Location: \n\n David Attenborough Building\n\n About \n\n Speaker: Dr Ivano Alogna (British Institute for International and Comparative Law)\n The Cambridge Seminar Series on Law and the Climate Crisis explores the vital role of legal systems in tackling one of the most pressing issues of our time.\n This series brings together top experts in law and climate action to discuss how climate change interacts with specific areas of law, setting out both how legal fields are being impacted by climate change and how the law can help drive climate action.\n The Cambridge Seminar Series on Law and the Climate Crisis is co-hosted by the Centre for Climate Engagement at Hughes Hall, Cambridge Zero, the Centre for Environment, Energy and Natural Resource Governance (CEENRG), the Cambridge Climate Society, the Lauterpacht Centre for International Law, and the Net Zero Lawyers Alliance.\n For more information and to register see the Centre for Climate Engagement website .",
-   "url": "https://www.law.cam.ac.uk/events/law-and-climate-crisis-seminars-climate-change-and-comparative-law",
-   "source": "Faculty of Law",
-   "sourceGroup": "Department",
-   "booking": null,
-   "topics": [
-    "Law",
-    "Policy"
-   ],
-   "alsoListed": [],
-   "access": "register",
-   "accessNote": "For more information and to register see the Centre for Climate Engagement website .",
-   "highlight": false,
-   "highlightWhy": []
   },
   {
    "id": "talks-274399",
@@ -1430,32 +831,6 @@
    "alsoListed": [],
    "access": "",
    "accessNote": "",
-   "highlight": false,
-   "highlightWhy": []
-  },
-  {
-   "id": "dept-www-law-cam-ac-uk-events-law-and-climate-crisis-seminars-climate-change-and-human-rights-law",
-   "title": "Law and the Climate Crisis Seminars: 'Climate Change and Human Rights Law'",
-   "start": "2027-03-12T16:00",
-   "end": "2027-03-12T17:00",
-   "allDay": false,
-   "venue": "David Attenborough Building",
-   "speaker": "",
-   "organiser": "Faculty of Law",
-   "series": "",
-   "description": "Date/time: \n\n Friday 12 March 2027 \n\n 4:00pm to 5:00pm\n\n Location: \n\n David Attenborough Building\n\n About \n\n Speaker: Professor Annalisa Savaresi (University of Eastern Finland and University of Stirling)\n The Cambridge Seminar Series on Law and the Climate Crisis explores the vital role of legal systems in tackling one of the most pressing issues of our time.\n This series brings together top experts in law and climate action to discuss how climate change interacts with specific areas of law, setting out both how legal fields are being impacted by climate change and how the law can help drive climate action.\n The Cambridge Seminar Series on Law and the Climate Crisis is co-hosted by the Centre for Climate Engagement at Hughes Hall, Cambridge Zero, the Centre for Environment, Energy and Natural Resource Governance (CEENRG), the Cambridge Climate Society, the Lauterpacht Centre for International Law, and the Net Zero Lawyers Alliance.\n For more information and to register see the Centre for Climate Engagement website .",
-   "url": "https://www.law.cam.ac.uk/events/law-and-climate-crisis-seminars-climate-change-and-human-rights-law",
-   "source": "Faculty of Law",
-   "sourceGroup": "Department",
-   "booking": null,
-   "topics": [
-    "Law",
-    "Policy",
-    "Rights & Justice"
-   ],
-   "alsoListed": [],
-   "access": "register",
-   "accessNote": "For more information and to register see the Centre for Climate Engagement website .",
    "highlight": false,
    "highlightWhy": []
   }

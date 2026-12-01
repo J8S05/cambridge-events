@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:jbs-the-value-of-codifying-organisational-knowledge@cambridge-events
-DTSTAMP:20261201T083917Z
+DTSTAMP:20261201T141953Z
 DTSTART;TZID=Europe/London:20261202T150000
 DTEND;TZID=Europe/London:20261202T160000
 SUMMARY:The value of codifying organisational knowledge
@@ -41,37 +41,8 @@ DESCRIPTION:Economics and Policy seminar series On-campus events Research s
  niversity of Navarra.
 END:VEVENT
 BEGIN:VEVENT
-UID:dept-www-law-cam-ac-uk-events-ceenrg-seminars-applying-climate-ethics-p
- olicy-met@cambridge-events
-DTSTAMP:20261201T083917Z
-DTSTART;TZID=Europe/London:20261203T150000
-DTEND;TZID=Europe/London:20261203T160000
-SUMMARY:CEENRG Seminars: 'Applying Climate Ethics to Policy\, a Methodology
- '
-LOCATION:David Attenborough Building\, Room 1.25
-URL:https://www.law.cam.ac.uk/events/ceenrg-seminars-applying-climate-ethic
- s-policy-methodology
-CATEGORIES:Law,Policy
-DESCRIPTION:Faculty of Law\nTopics: Law\, Policy\nDetails: https://www.law.
- cam.ac.uk/events/ceenrg-seminars-applying-climate-ethics-policy-methodolog
- y\nSign-up needed: https://forms.cloud.microsoft/e/SdgQRGpL64\nKevin Le Me
- rle (FWO PhD Fellow\, Department of Political and Social Sciences\, Ghent 
- University\, and United Nations University Institute of Comparative Region
- al Integration Studies (UNU-CRIS))\n\n Date/time: \n\n Thursday 3 December
-  2026 \n\n 3:00pm to 4:00pm\n\n Location: \n\n David Attenborough Building
- \, Room 1.25\n\n Sign up\n\n About \n\n Despite the sophistication of clim
- ate ethics in underlining the normative nature of climate policy choices\,
-  there remains an underdevelopment of practical frameworks to guide decisi
- on-makers grappling with complex ethical and normative questions (Voisard 
- & Wallimann-Helmer 2024). With the aim of translating between climate ethi
- cs and the social sciences\, I propose a mid-level principilist methodolog
- y for applying principles from different categories of climate justice to 
- a policy case\, across the policy process\, design\, outcome\, and impleme
- ntation. I use the example 
-END:VEVENT
-BEGIN:VEVENT
 UID:talks-273463@cambridge-events
-DTSTAMP:20261201T083917Z
+DTSTAMP:20261201T141953Z
 DTSTART;TZID=Europe/London:20261203T171500
 DTEND;TZID=Europe/London:20261203T190000
 SUMMARY:Financing Foreign Policy: UK Government–Bank Relations During the
@@ -96,7 +67,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jbs-research-showcase-climate-adaptation-in-small-island-states@cambrid
  ge-events
-DTSTAMP:20261201T083917Z
+DTSTAMP:20261201T141953Z
 DTSTART;TZID=Europe/London:20261207T123000
 DTEND;TZID=Europe/London:20261207T140000
 SUMMARY:Research showcase: Climate adaptation in small island states
@@ -112,7 +83,7 @@ DESCRIPTION:Energy Policy Research Group (EPRG) Energy and Environment semi
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-274394@cambridge-events
-DTSTAMP:20261201T083917Z
+DTSTAMP:20261201T141953Z
 DTSTART;TZID=Europe/London:20270114T141500
 DTEND;TZID=Europe/London:20270114T150000
 SUMMARY:Working with Government and Policy Makers
@@ -125,7 +96,7 @@ DESCRIPTION:Speaker: Julia Gog (University of Cambridge)\nIsaac Newton Inst
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-273723@cambridge-events
-DTSTAMP:20261201T083917Z
+DTSTAMP:20261201T141953Z
 DTSTART;TZID=Europe/London:20270120T180000
 DTEND;TZID=Europe/London:20270120T193000
 SUMMARY:St Catharine's Political Economy Seminar -Professor Riccardo Cresce
@@ -151,7 +122,7 @@ DESCRIPTION:Speaker: Professor Riccardo Crescenzi \, London School of Econo
 END:VEVENT
 BEGIN:VEVENT
 UID:jbs-eei-the-behavioural-economics-of-social-media-bans@cambridge-events
-DTSTAMP:20261201T083917Z
+DTSTAMP:20261201T141953Z
 DTSTART;TZID=Europe/London:20270128T123000
 DTEND;TZID=Europe/London:20270128T140000
 SUMMARY:The behavioural economics of social media bans
@@ -166,118 +137,8 @@ DESCRIPTION:El-Erian Institute of Behavioural Economics and Policy events O
  nd preferences with Professor Cass R Sunstein\, Harvard University.
 END:VEVENT
 BEGIN:VEVENT
-UID:dept-www-law-cam-ac-uk-events-law-and-climate-crisis-seminars-change-an
- d-tort-la@cambridge-events
-DTSTAMP:20261201T083917Z
-DTSTART;TZID=Europe/London:20270205T160000
-DTEND;TZID=Europe/London:20270205T170000
-SUMMARY:Law and the Climate Crisis Seminars: 'Change and Tort Law'
-LOCATION:David Attenborough Building
-URL:https://www.law.cam.ac.uk/events/law-and-climate-crisis-seminars-change
- -and-tort-law
-CATEGORIES:Law,Policy
-DESCRIPTION:Faculty of Law\nHighlight: Senior figure speaking (Lord)\nTopic
- s: Law\, Policy\nDetails: https://www.law.cam.ac.uk/events/law-and-climate
- -crisis-seminars-change-and-tort-law\nSign-up needed\nDate/time: \n\n Frid
- ay 5 February 2027 \n\n 4:00pm to 5:00pm\n\n Location: \n\n David Attenbor
- ough Building\n\n About \n\n Speaker: Lord Philip Sales (United Kingdom Su
- preme Court)\n The Cambridge Seminar Series on Law and the Climate Crisis 
- explores the vital role of legal systems in tackling one of the most press
- ing issues of our time.\n This series brings together top experts in law a
- nd climate action to discuss how climate change interacts with specific ar
- eas of law\, setting out both how legal fields are being impacted by clima
- te change and how the law can help drive climate action.\n The Cambridge S
- eminar Series on Law and the Climate Crisis is co-hosted by the Centre for
-  Climate Engagement at Hughes Hall\, Cambridge Zero\, the Centre for Envir
- onment\, Energy and Natural Resource Governance (CEENRG)\, the Cambridge C
- limate Society\, the Lauterpacht Centre for International Law\, and the Ne
- t Zero Lawyers
-END:VEVENT
-BEGIN:VEVENT
-UID:dept-www-law-cam-ac-uk-events-law-and-climate-crisis-seminars-climate-c
- hange-and@cambridge-events
-DTSTAMP:20261201T083917Z
-DTSTART;TZID=Europe/London:20270212T160000
-DTEND;TZID=Europe/London:20270212T170000
-SUMMARY:Law and the Climate Crisis Seminars: 'Climate Change and Land Law'
-LOCATION:David Attenborough Building
-URL:https://www.law.cam.ac.uk/events/law-and-climate-crisis-seminars-climat
- e-change-and-land-law
-CATEGORIES:Law,Policy
-DESCRIPTION:Faculty of Law\nTopics: Law\, Policy\nDetails: https://www.law.
- cam.ac.uk/events/law-and-climate-crisis-seminars-climate-change-and-land-l
- aw\nSign-up needed\nDate/time: \n\n Friday 12 February 2027 \n\n 4:00pm to
-  5:00pm\n\n Location: \n\n David Attenborough Building\n\n About \n\n Spea
- ker: Dr Rhiannon Ogden-Jones (University of Cambridge)\n The Cambridge Sem
- inar Series on Law and the Climate Crisis explores the vital role of legal
-  systems in tackling one of the most pressing issues of our time.\n This s
- eries brings together top experts in law and climate action to discuss how
-  climate change interacts with specific areas of law\, setting out both ho
- w legal fields are being impacted by climate change and how the law can he
- lp drive climate action.\n The Cambridge Seminar Series on Law and the Cli
- mate Crisis is co-hosted by the Centre for Climate Engagement at Hughes Ha
- ll\, Cambridge Zero\, the Centre for Environment\, Energy and Natural Reso
- urce Governance (CEENRG)\, the Cambridge Climate Society\, the Lauterpacht
-  Centre for International Law\, and the Net Zero Lawye
-END:VEVENT
-BEGIN:VEVENT
-UID:dept-www-law-cam-ac-uk-events-law-and-climate-crisis-seminars-climate-c
- hange-and@cambridge-events
-DTSTAMP:20261201T083917Z
-DTSTART;TZID=Europe/London:20270219T160000
-DTEND;TZID=Europe/London:20270219T170000
-SUMMARY:Law and the Climate Crisis Seminars: 'Climate Change and AI Law'
-LOCATION:David Attenborough Building
-URL:https://www.law.cam.ac.uk/events/law-and-climate-crisis-seminars-climat
- e-change-and-ai-law
-CATEGORIES:Law,Policy
-DESCRIPTION:Faculty of Law\nTopics: Law\, Policy\nDetails: https://www.law.
- cam.ac.uk/events/law-and-climate-crisis-seminars-climate-change-and-ai-law
- \nSign-up needed\nDate/time: \n\n Friday 19 February 2027 \n\n 4:00pm to 5
- :00pm\n\n Location: \n\n David Attenborough Building\n\n About \n\n Speake
- r: Giulia Trojano (Hausfeld)\n The Cambridge Seminar Series on Law and the
-  Climate Crisis explores the vital role of legal systems in tackling one o
- f the most pressing issues of our time.\n This series brings together top 
- experts in law and climate action to discuss how climate change interacts 
- with specific areas of law\, setting out both how legal fields are being i
- mpacted by climate change and how the law can help drive climate action.\n
-  The Cambridge Seminar Series on Law and the Climate Crisis is co-hosted b
- y the Centre for Climate Engagement at Hughes Hall\, Cambridge Zero\, the 
- Centre for Environment\, Energy and Natural Resource Governance (CEENRG)\,
-  the Cambridge Climate Society\, the Lauterpacht Centre for International 
- Law\, and the Net Zero Lawyers Alliance.\n For more i
-END:VEVENT
-BEGIN:VEVENT
-UID:dept-www-law-cam-ac-uk-events-law-and-climate-crisis-seminars-climate-c
- hange-and@cambridge-events
-DTSTAMP:20261201T083917Z
-DTSTART;TZID=Europe/London:20270226T160000
-DTEND;TZID=Europe/London:20270226T170000
-SUMMARY:Law and the Climate Crisis Seminars: 'Climate Change and Comparativ
- e Law'
-LOCATION:David Attenborough Building
-URL:https://www.law.cam.ac.uk/events/law-and-climate-crisis-seminars-climat
- e-change-and-comparative-law
-CATEGORIES:Law,Policy
-DESCRIPTION:Faculty of Law\nTopics: Law\, Policy\nDetails: https://www.law.
- cam.ac.uk/events/law-and-climate-crisis-seminars-climate-change-and-compar
- ative-law\nSign-up needed\nDate/time: \n\n Friday 26 February 2027 \n\n 4:
- 00pm to 5:00pm\n\n Location: \n\n David Attenborough Building\n\n About \n
- \n Speaker: Dr Ivano Alogna (British Institute for International and Compa
- rative Law)\n The Cambridge Seminar Series on Law and the Climate Crisis e
- xplores the vital role of legal systems in tackling one of the most pressi
- ng issues of our time.\n This series brings together top experts in law an
- d climate action to discuss how climate change interacts with specific are
- as of law\, setting out both how legal fields are being impacted by climat
- e change and how the law can help drive climate action.\n The Cambridge Se
- minar Series on Law and the Climate Crisis is co-hosted by the Centre for 
- Climate Engagement at Hughes Hall\, Cambridge Zero\, the Centre for Enviro
- nment\, Energy and Natural Resource Governance (CEENRG)\, the Cambridge Cl
- imate Society\, the Lauterpacht Centre for International Law
-END:VEVENT
-BEGIN:VEVENT
 UID:talks-274399@cambridge-events
-DTSTAMP:20261201T083917Z
+DTSTAMP:20261201T141953Z
 DTSTART;TZID=Europe/London:20270304T090000
 DTEND;TZID=Europe/London:20270304T123000
 SUMMARY:Writing Policy Impact into Funding Applications
@@ -299,34 +160,5 @@ DESCRIPTION:Speaker: CSaP\nCambridge Reproduction\nTopics: Policy\, Rights
  agement\, learn how research can contribute to policy development\, and ga
  in tools for incorporating policy impact into project design from the outs
  et.\n The wor
-END:VEVENT
-BEGIN:VEVENT
-UID:dept-www-law-cam-ac-uk-events-law-and-climate-crisis-seminars-climate-c
- hange-and@cambridge-events
-DTSTAMP:20261201T083917Z
-DTSTART;TZID=Europe/London:20270312T160000
-DTEND;TZID=Europe/London:20270312T170000
-SUMMARY:Law and the Climate Crisis Seminars: 'Climate Change and Human Righ
- ts Law'
-LOCATION:David Attenborough Building
-URL:https://www.law.cam.ac.uk/events/law-and-climate-crisis-seminars-climat
- e-change-and-human-rights-law
-CATEGORIES:Law,Policy,Rights & Justice
-DESCRIPTION:Faculty of Law\nTopics: Law\, Policy\, Rights & Justice\nDetail
- s: https://www.law.cam.ac.uk/events/law-and-climate-crisis-seminars-climat
- e-change-and-human-rights-law\nSign-up needed\nDate/time: \n\n Friday 12 M
- arch 2027 \n\n 4:00pm to 5:00pm\n\n Location: \n\n David Attenborough Buil
- ding\n\n About \n\n Speaker: Professor Annalisa Savaresi (University of Ea
- stern Finland and University of Stirling)\n The Cambridge Seminar Series o
- n Law and the Climate Crisis explores the vital role of legal systems in t
- ackling one of the most pressing issues of our time.\n This series brings 
- together top experts in law and climate action to discuss how climate chan
- ge interacts with specific areas of law\, setting out both how legal field
- s are being impacted by climate change and how the law can help drive clim
- ate action.\n The Cambridge Seminar Series on Law and the Climate Crisis i
- s co-hosted by the Centre for Climate Engagement at Hughes Hall\, Cambridg
- e Zero\, the Centre for Environment\, Energy and Natural Resource Governan
- ce (CEENRG)\, the Cambridge Climate Society\, the Lauterpacht Centre for I
- nterna
 END:VEVENT
 END:VCALENDAR

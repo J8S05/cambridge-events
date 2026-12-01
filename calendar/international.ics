@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:talks-274454@cambridge-events
-DTSTAMP:20261201T083917Z
+DTSTAMP:20261201T141953Z
 DTSTART;TZID=Europe/London:20261201T130000
 DTEND;TZID=Europe/London:20261201T170000
 SUMMARY:Observing Empire: A systems-theoretical perspective on colonial vio
@@ -53,7 +53,7 @@ DESCRIPTION:Speaker: Dr Kosuke Sakai\nSocial systems theory at Cambridge\nT
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-274462@cambridge-events
-DTSTAMP:20261201T083917Z
+DTSTAMP:20261201T141953Z
 DTSTART;TZID=Europe/London:20261202T130000
 DTEND;TZID=Europe/London:20261202T140000
 SUMMARY:Climate Diplomacy
@@ -77,23 +77,20 @@ END:VEVENT
 BEGIN:VEVENT
 UID:centre-gender-populism-and-the-far-right-a-case-study-of-germanys-afd@c
  ambridge-events
-DTSTAMP:20261201T083917Z
+DTSTAMP:20261201T141953Z
 DTSTART;TZID=Europe/London:20261202T173000
 DTEND;TZID=Europe/London:20261202T190000
 SUMMARY:The AfD\, gender and the normalisation of right-wing extremism
 URL:https://www.cfg.cam.ac.uk/events/gender-populism-and-the-far-right-a-ca
  se-study-of-germanys-afd/
-CATEGORIES:Politics,International
-DESCRIPTION:Centre for Geopolitics\nTopics: Politics\, International\nDetai
- ls: https://www.cfg.cam.ac.uk/events/gender-populism-and-the-far-right-a-c
- ase-study-of-germanys-afd/\nSign-up needed: https://www.eventbrite.co.uk/e
- /the-afd-gender-and-the-normalisation-of-right-wing-extremism-tickets-2005
- 285109744\nThis event will explore and investigate the link between questi
- ons of gender and populist right-wing extremism.
+CATEGORIES:International
+DESCRIPTION:Centre for Geopolitics\nTopics: International\nDetails: https:/
+ /www.cfg.cam.ac.uk/events/gender-populism-and-the-far-right-a-case-study-o
+ f-germanys-afd/
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-273722@cambridge-events
-DTSTAMP:20261201T083917Z
+DTSTAMP:20261201T141953Z
 DTSTART;TZID=Europe/London:20261202T180000
 DTEND;TZID=Europe/London:20261202T193000
 SUMMARY:St Catharine's Political Economy Seminar - Professor Shailaja Fenne
@@ -119,7 +116,7 @@ DESCRIPTION:Speaker: Professor Shailaja Fennell\, Uiversity of Cambridge\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-273463@cambridge-events
-DTSTAMP:20261201T083917Z
+DTSTAMP:20261201T141953Z
 DTSTART;TZID=Europe/London:20261203T171500
 DTEND;TZID=Europe/London:20261203T190000
 SUMMARY:Financing Foreign Policy: UK Government–Bank Relations During the
@@ -142,54 +139,20 @@ DESCRIPTION:Speaker: Catherine Lefevre\, Glasgow\nCore Seminar in Economic
  n the region.
 END:VEVENT
 BEGIN:VEVENT
-UID:dept-www-law-cam-ac-uk-press-events-2026-12-lunchtime-conversation-what
- -special-@cambridge-events
-DTSTAMP:20261201T083917Z
-DTSTART;TZID=Europe/London:20261204T130000
-DTEND;TZID=Europe/London:20261204T140000
-SUMMARY:LCIL lunchtime conversation: 'What is Special about the Special Tri
- bunal for the Crime of Aggression against Ukraine?'
-LOCATION:Lauterpacht Centre for International Law
-URL:https://www.law.cam.ac.uk/press/events/2026/12/lunchtime-conversation-w
- hat-special-about-special-tribunal-crime-aggression-against-ukraine
-CATEGORIES:Law,International,Criminology
-DESCRIPTION:Faculty of Law\nTopics: Law\, International\, Criminology\nDeta
- ils: https://www.law.cam.ac.uk/press/events/2026/12/lunchtime-conversation
- -what-special-about-special-tribunal-crime-aggression-against-ukraine\nSig
- n-up only to join online: https://cam-ac-uk.zoom.us/webinar/register/WN_63
- c_m3-CQVuG0bm6uCOPfw\nDate/time: \n\n Friday 4 December 2026 \n\n 1:00pm t
- o 2:00pm\n\n Location: \n\n Lauterpacht Centre for International Law\n\n B
- erkowitz/Finley Lecture Hall\n\n About \n\n Register here if attending onl
- ine   At a time when some international courts and tribunals are under at
- tack\, defunded or otherwise obstructed\, a new one is being created: the 
- Special Tribunal for the Crime of Aggression against Ukraine. Ukrainian le
- gal scholar Dr Gaiane Nuridzhanian \, in conversation with LCIL Fellow Pro
- fessor Sarah Nouwen\, will explore what is special about the tribunal: why
-  is it needed\, what is its legal nature\, what are its prospects and the 
- role in the development of international law? \n There is a sandwich lunc
- h at 12.30 pm in the Old Library at the Centre. All lecture attendees welc
- ome.\n The Friday Lunchtime Lecture series is kindly supported by Cambridg
- e University Press & Assessment .
-END:VEVENT
-BEGIN:VEVENT
 UID:centre-belarus-and-the-baltic-after-2022@cambridge-events
-DTSTAMP:20261201T083917Z
+DTSTAMP:20261201T141953Z
 DTSTART;TZID=Europe/London:20261204T173000
 DTEND;TZID=Europe/London:20261204T190000
 SUMMARY:Belarus and the Baltic after 2022
 URL:https://www.cfg.cam.ac.uk/events/belarus-and-the-baltic-after-2022/
 CATEGORIES:International
 DESCRIPTION:Centre for Geopolitics\nTopics: International\nDetails: https:/
- /www.cfg.cam.ac.uk/events/belarus-and-the-baltic-after-2022/\nSign-up need
- ed: https://www.eventbrite.co.uk/e/belarus-and-the-baltic-after-2022-ticke
- ts-2004279471854\nThis event will discuss the challenges for the Baltics a
- nd the relationship with Belarus after the start of the full scale war in 
- Ukraine.
+ /www.cfg.cam.ac.uk/events/belarus-and-the-baltic-after-2022/
 END:VEVENT
 BEGIN:VEVENT
 UID:centre-historys-dead-hand-grip-joseph-ledford-and-daniel-j-sargent-book
  -talk@cambridge-events
-DTSTAMP:20261201T083917Z
+DTSTAMP:20261201T141953Z
 DTSTART;TZID=Europe/London:20261210T160000
 DTEND;TZID=Europe/London:20261210T173000
 SUMMARY:‘History’s Dead-Hand Grip’: Joseph Ledford and Daniel J. Sarg
@@ -199,15 +162,11 @@ URL:https://www.cfg.cam.ac.uk/events/historys-dead-hand-grip-joseph-ledford
 CATEGORIES:International
 DESCRIPTION:Centre for Geopolitics\nTopics: International\nDetails: https:/
  /www.cfg.cam.ac.uk/events/historys-dead-hand-grip-joseph-ledford-and-danie
- l-j-sargent-book-talk/\nSign-up needed: https://www.eventbrite.co.uk/e/his
- torys-dead-hand-grip-joseph-ledford-and-daniel-j-sargent-book-talk-tickets
- -2004581569436\nBook talk: Ledford and Sargent on History’s Dead-Hand Gr
- ip and how policymakers use – and misuse – the ‘lessons’ of the pa
- st.
+ l-j-sargent-book-talk/
 END:VEVENT
 BEGIN:VEVENT
 UID:elab-6b087f41842ab15edaff34f1@cambridge-events
-DTSTAMP:20261201T083917Z
+DTSTAMP:20261201T141953Z
 DTSTART;TZID=Europe/London:20261210T173000
 DTEND;TZID=Europe/London:20261210T183000
 SUMMARY:Food Security and Innovation with Henry Dimbleby (Co-Founder of LEO
@@ -225,7 +184,7 @@ DESCRIPTION:King's Entrepreneurship Lab (King's E-Lab)\nTopics: Politics\,
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-273975@cambridge-events
-DTSTAMP:20261201T083917Z
+DTSTAMP:20261201T141953Z
 DTSTART;TZID=Europe/London:20270119T140000
 DTEND;TZID=Europe/London:20270119T150000
 SUMMARY:Counterfeit Procedure: How 'Digital Arrest' Fraud Simulates the Sta
@@ -251,60 +210,8 @@ DESCRIPTION:Speaker: Shakti Avasthy\, Indian Police Service\nComputer Labor
  erifying. Drawing on one case reconstructed from the 
 END:VEVENT
 BEGIN:VEVENT
-UID:dept-www-law-cam-ac-uk-events-2027-mackenzie-stuart-lecture-res-interpr
- etata-pre@cambridge-events
-DTSTAMP:20261201T083917Z
-DTSTART;TZID=Europe/London:20270122T173000
-DTEND;TZID=Europe/London:20270122T190000
-SUMMARY:2027 Mackenzie Stuart Lecture: 'Res Interpretata: Precedent and Its
-  Authority in the Case Law of the Court of Justice of the European Union'
-LOCATION:Faculty of Law\, David Williams Building
-URL:https://www.law.cam.ac.uk/events/2027-mackenzie-stuart-lecture-res-inte
- rpretata-precedent-and-its-authority-case-law-court
-CATEGORIES:Law,International,Rights & Justice
-DESCRIPTION:Faculty of Law\nHighlight: Senior figure speaking (President Ko
- en)\nTopics: Law\, International\, Rights & Justice\nDetails: https://www.
- law.cam.ac.uk/events/2027-mackenzie-stuart-lecture-res-interpretata-preced
- ent-and-its-authority-case-law-court\nSign-up needed: https://www.eventbri
- te.co.uk/e/mackenzie-stuart-lecture-2027-tickets-2004774391171?aff=oddtdtc
- reator\nDate/time: \n\n Friday 22 January 2027 \n\n 5:30pm to 7:00pm\n\n L
- ocation: \n\n Faculty of Law\, David Williams Building\n\n Open map \n\n S
- ign up\n\n About \n\n Speaker: President Koen Lenaerts\, Court of Justice 
- of the European Union
-END:VEVENT
-BEGIN:VEVENT
-UID:dept-www-law-cam-ac-uk-events-friday-lecture-united-states-and-use-forc
- e-assault@cambridge-events
-DTSTAMP:20261201T083917Z
-DTSTART;TZID=Europe/London:20270205T130000
-DTEND;TZID=Europe/London:20270205T140000
-SUMMARY:Friday Lecture: 'The United States and the Use of Force: Assault on
-  the Rule of International Law'
-LOCATION:Lauterpacht Centre for International Law
-URL:https://www.law.cam.ac.uk/events/friday-lecture-united-states-and-use-f
- orce-assault-rule-international-law
-CATEGORIES:Law,International
-DESCRIPTION:Faculty of Law\nTopics: Law\, International\nDetails: https://w
- ww.law.cam.ac.uk/events/friday-lecture-united-states-and-use-force-assault
- -rule-international-law\nSign-up only to join online: https://cam-ac-uk.zo
- om.us/webinar/register/WN_JNHYHwwGQ8Oqw6rJ-VE4VA\nProfessor Janina Dill\, 
- University of Oxford\n\n Date/time: \n\n Friday 5 February 2027 \n\n 1:00p
- m to 2:00pm\n\n Location: \n\n Lauterpacht Centre for International Law\n\
- n Finley Berkowitz Lecture Hall\n\n 5 Cranmer Road\, Cambridge\, CB3 9BL\n
- \n About \n\n Register here if attending online  \n Lecture summary: Non-
- compliance with the prohibition on the use of force is not new. Yet the U
- nited States’ approach to the law on resort to force\, which has in 2026
-  come into sharp relief\, has precipitated a distinct crisis in internatio
- nal law\, characterized by three features. First\, a normalization of the 
- use of force in interstate relations. The U.S. aggression against Venezuel
- a broke with the expectation that every major use of military force across
-  international borders requires a legal defense because permissible force 
- is an exception. Second\, a complete co-optation of Article 51\, which the
-  United States now i
-END:VEVENT
-BEGIN:VEVENT
 UID:talks-273981@cambridge-events
-DTSTAMP:20261201T083917Z
+DTSTAMP:20261201T141953Z
 DTSTART;TZID=Europe/London:20270216T163000
 DTEND;TZID=Europe/London:20270216T180000
 SUMMARY:The Salmon Industry in Alaska and Corporate Colonialism: Two Histor
@@ -318,7 +225,7 @@ DESCRIPTION:Speaker: Maximilien Zahnd (Law\, University of Warwick)\nScott
 END:VEVENT
 BEGIN:VEVENT
 UID:elab-6b02f9c9af04e33bd3f411ce@cambridge-events
-DTSTAMP:20261201T083917Z
+DTSTAMP:20261201T141953Z
 DTSTART;TZID=Europe/London:20270225T173000
 DTEND;TZID=Europe/London:20270225T183000
 SUMMARY:Building the Future: Technology and Innovation with Kathleen Fisher
@@ -336,7 +243,7 @@ DESCRIPTION:King's Entrepreneurship Lab (King's E-Lab)\nHighlight: Senior f
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-273872@cambridge-events
-DTSTAMP:20261201T083917Z
+DTSTAMP:20261201T141953Z
 DTSTART;TZID=Europe/London:20270309T160000
 DTEND;TZID=Europe/London:20270309T180000
 SUMMARY:Cold War - hot heritage? Making sense of the Cold War in the High N
