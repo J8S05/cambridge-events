@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T08:40",
+ "generated": "2026-12-02T14:26",
  "topics": [
   "Law",
   "Politics",
@@ -16,17 +16,21 @@
    "ok": true,
    "count": 0
   },
-  "EA Cambridge": {
-   "ok": true,
-   "count": 1
-  },
   "King's E-Lab": {
    "ok": true,
    "count": 4
   },
-  "Cambridge Enterprise": {
+  "Judge Business School": {
+   "ok": true,
+   "count": 9
+  },
+  "EA Cambridge": {
    "ok": true,
    "count": 1
+  },
+  "Faculty of Law": {
+   "ok": true,
+   "count": 0
   },
   "Institute of Criminology": {
    "ok": true,
@@ -36,25 +40,21 @@
    "ok": true,
    "count": 0
   },
-  "Faculty of Law": {
+  "Cambridge Enterprise": {
    "ok": true,
-   "count": 0
-  },
-  "Judge Business School": {
-   "ok": true,
-   "count": 9
+   "count": 1
   },
   "Centre of Governance and Human Rights (CGHR)": {
    "ok": true,
    "count": 1
   },
-  "Bennett": {
-   "ok": true,
-   "count": 0
-  },
   "Centre for Geopolitics": {
    "ok": true,
    "count": 4
+  },
+  "Bennett": {
+   "ok": true,
+   "count": 0
   },
   "Eventbrite": {
    "ok": true,
@@ -309,7 +309,7 @@
    ],
    "alsoListed": [],
    "access": "register",
-   "accessNote": "To register please email – ba-ecrnadmin@crassh.",
+   "accessNote": "To register please email – ahss@enterprise.",
    "highlight": false,
    "highlightWhy": []
   },
