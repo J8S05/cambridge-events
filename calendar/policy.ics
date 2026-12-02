@@ -25,24 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:jbs-the-value-of-codifying-organisational-knowledge@cambridge-events
-DTSTAMP:20261202T142607Z
-DTSTART;TZID=Europe/London:20261202T150000
-DTEND;TZID=Europe/London:20261202T160000
-SUMMARY:The value of codifying organisational knowledge
-LOCATION:Cambridge Judge Business School
-URL:https://www.jbs.cam.ac.uk/events/the-value-of-codifying-organisational-
- knowledge/
-CATEGORIES:Policy
-DESCRIPTION:Economics and Policy seminar series On-campus events Research s
- eminars\nTopics: Policy\nDetails: https://www.jbs.cam.ac.uk/events/the-val
- ue-of-codifying-organisational-knowledge/\nNo sign-up needed\nJoin our Eco
- nomics and Policy seminar with Eduard Talamàs of IESE Business School\, U
- niversity of Navarra.
-END:VEVENT
-BEGIN:VEVENT
 UID:talks-273463@cambridge-events
-DTSTAMP:20261202T142607Z
+DTSTAMP:20261202T200731Z
 DTSTART;TZID=Europe/London:20261203T171500
 DTEND;TZID=Europe/London:20261203T190000
 SUMMARY:Financing Foreign Policy: UK Government–Bank Relations During the
@@ -67,7 +51,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jbs-research-showcase-climate-adaptation-in-small-island-states@cambrid
  ge-events
-DTSTAMP:20261202T142607Z
+DTSTAMP:20261202T200731Z
 DTSTART;TZID=Europe/London:20261207T123000
 DTEND;TZID=Europe/London:20261207T140000
 SUMMARY:Research showcase: Climate adaptation in small island states
@@ -83,7 +67,7 @@ DESCRIPTION:Energy Policy Research Group (EPRG) Energy and Environment semi
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-274394@cambridge-events
-DTSTAMP:20261202T142607Z
+DTSTAMP:20261202T200731Z
 DTSTART;TZID=Europe/London:20270114T141500
 DTEND;TZID=Europe/London:20270114T150000
 SUMMARY:Working with Government and Policy Makers
@@ -96,7 +80,7 @@ DESCRIPTION:Speaker: Julia Gog (University of Cambridge)\nIsaac Newton Inst
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-273723@cambridge-events
-DTSTAMP:20261202T142607Z
+DTSTAMP:20261202T200731Z
 DTSTART;TZID=Europe/London:20270120T180000
 DTEND;TZID=Europe/London:20270120T193000
 SUMMARY:St Catharine's Political Economy Seminar -Professor Riccardo Cresce
@@ -122,7 +106,7 @@ DESCRIPTION:Speaker: Professor Riccardo Crescenzi \, London School of Econo
 END:VEVENT
 BEGIN:VEVENT
 UID:jbs-eei-the-behavioural-economics-of-social-media-bans@cambridge-events
-DTSTAMP:20261202T142607Z
+DTSTAMP:20261202T200731Z
 DTSTART;TZID=Europe/London:20270128T123000
 DTEND;TZID=Europe/London:20270128T140000
 SUMMARY:The behavioural economics of social media bans
@@ -138,7 +122,7 @@ DESCRIPTION:El-Erian Institute of Behavioural Economics and Policy events O
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-274399@cambridge-events
-DTSTAMP:20261202T142607Z
+DTSTAMP:20261202T200731Z
 DTSTART;TZID=Europe/London:20270304T090000
 DTEND;TZID=Europe/London:20270304T123000
 SUMMARY:Writing Policy Impact into Funding Applications

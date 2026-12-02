@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T14:26",
+ "generated": "2026-12-02T20:07",
  "topics": [
   "Law",
   "Politics",
@@ -16,15 +16,15 @@
    "ok": true,
    "count": 0
   },
-  "King's E-Lab": {
-   "ok": true,
-   "count": 4
-  },
-  "Judge Business School": {
-   "ok": true,
-   "count": 9
-  },
   "EA Cambridge": {
+   "ok": true,
+   "count": 1
+  },
+  "Institute of Criminology": {
+   "ok": true,
+   "count": 0
+  },
+  "Cambridge Enterprise": {
    "ok": true,
    "count": 1
   },
@@ -32,17 +32,17 @@
    "ok": true,
    "count": 0
   },
-  "Institute of Criminology": {
-   "ok": true,
-   "count": 0
-  },
   "POLIS (Politics & International Studies)": {
    "ok": true,
    "count": 0
   },
-  "Cambridge Enterprise": {
+  "Judge Business School": {
    "ok": true,
-   "count": 1
+   "count": 8
+  },
+  "King's E-Lab": {
+   "ok": true,
+   "count": 4
   },
   "Centre of Governance and Human Rights (CGHR)": {
    "ok": true,
@@ -114,30 +114,6 @@
    "alsoListed": [],
    "access": "",
    "accessNote": "",
-   "highlight": false,
-   "highlightWhy": []
-  },
-  {
-   "id": "jbs-the-value-of-codifying-organisational-knowledge",
-   "title": "The value of codifying organisational knowledge",
-   "start": "2026-12-02T15:00",
-   "end": "2026-12-02T16:00",
-   "allDay": false,
-   "venue": "Cambridge Judge Business School",
-   "speaker": "",
-   "organiser": "Cambridge Judge Business School",
-   "series": "Economics and Policy seminar series On-campus events Research seminars",
-   "description": "Join our Economics and Policy seminar with Eduard Talamàs of IESE Business School, University of Navarra.",
-   "url": "https://www.jbs.cam.ac.uk/events/the-value-of-codifying-organisational-knowledge/",
-   "source": "Cambridge Judge Business School",
-   "sourceGroup": "Entrepreneurship",
-   "booking": null,
-   "topics": [
-    "Policy"
-   ],
-   "alsoListed": [],
-   "access": "open",
-   "accessNote": "No registration required.",
    "highlight": false,
    "highlightWhy": []
   },
