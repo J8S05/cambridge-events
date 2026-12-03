@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:talks-273463@cambridge-events
-DTSTAMP:20261203T084556Z
+DTSTAMP:20261203T143218Z
 DTSTART;TZID=Europe/London:20261203T171500
 DTEND;TZID=Europe/London:20261203T190000
 SUMMARY:Financing Foreign Policy: UK Government–Bank Relations During the
@@ -51,7 +51,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jbs-research-showcase-climate-adaptation-in-small-island-states@cambrid
  ge-events
-DTSTAMP:20261203T084556Z
+DTSTAMP:20261203T143218Z
 DTSTART;TZID=Europe/London:20261207T123000
 DTEND;TZID=Europe/London:20261207T140000
 SUMMARY:Research showcase: Climate adaptation in small island states
@@ -67,7 +67,7 @@ DESCRIPTION:Energy Policy Research Group (EPRG) Energy and Environment semi
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-274394@cambridge-events
-DTSTAMP:20261203T084556Z
+DTSTAMP:20261203T143218Z
 DTSTART;TZID=Europe/London:20270114T141500
 DTEND;TZID=Europe/London:20270114T150000
 SUMMARY:Working with Government and Policy Makers
@@ -80,7 +80,7 @@ DESCRIPTION:Speaker: Julia Gog (University of Cambridge)\nIsaac Newton Inst
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-273723@cambridge-events
-DTSTAMP:20261203T084556Z
+DTSTAMP:20261203T143218Z
 DTSTART;TZID=Europe/London:20270120T180000
 DTEND;TZID=Europe/London:20270120T193000
 SUMMARY:St Catharine's Political Economy Seminar -Professor Riccardo Cresce
@@ -106,7 +106,7 @@ DESCRIPTION:Speaker: Professor Riccardo Crescenzi \, London School of Econo
 END:VEVENT
 BEGIN:VEVENT
 UID:jbs-eei-the-behavioural-economics-of-social-media-bans@cambridge-events
-DTSTAMP:20261203T084556Z
+DTSTAMP:20261203T143218Z
 DTSTART;TZID=Europe/London:20270128T123000
 DTEND;TZID=Europe/London:20270128T140000
 SUMMARY:The behavioural economics of social media bans
@@ -121,8 +121,25 @@ DESCRIPTION:El-Erian Institute of Behavioural Economics and Policy events O
  nd preferences with Professor Cass R Sunstein\, Harvard University.
 END:VEVENT
 BEGIN:VEVENT
+UID:jbs-storytelling-and-behavioural-change-in-the-age-of-ai@cambridge-even
+ ts
+DTSTAMP:20261203T143218Z
+DTSTART;TZID=Europe/London:20270225T164500
+DTEND;TZID=Europe/London:20270225T180000
+SUMMARY:Storytelling and behavioural change in the age of AI
+LOCATION:Cambridge Judge Business School
+URL:https://www.jbs.cam.ac.uk/events/storytelling-and-behavioural-change-in
+ -the-age-of-ai/
+CATEGORIES:Policy
+DESCRIPTION:El-Erian Institute of Behavioural Economics and Policy events O
+ n-campus events\nTopics: Policy\nDetails: https://www.jbs.cam.ac.uk/events
+ /storytelling-and-behavioural-change-in-the-age-of-ai/\nNo sign-up needed\
+ nJoin Pascal Wiscour-Conter to review storytelling\, trust and behavioural
+  change in a shifting\, AI-driven world.
+END:VEVENT
+BEGIN:VEVENT
 UID:talks-274399@cambridge-events
-DTSTAMP:20261203T084556Z
+DTSTAMP:20261203T143218Z
 DTSTART;TZID=Europe/London:20270304T090000
 DTEND;TZID=Europe/London:20270304T123000
 SUMMARY:Writing Policy Impact into Funding Applications

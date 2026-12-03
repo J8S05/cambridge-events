@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T08:45",
+ "generated": "2026-12-03T14:32",
  "topics": [
   "Law",
   "Politics",
@@ -16,15 +16,15 @@
    "ok": true,
    "count": 0
   },
+  "King's E-Lab": {
+   "ok": true,
+   "count": 4
+  },
+  "Judge Business School": {
+   "ok": true,
+   "count": 9
+  },
   "EA Cambridge": {
-   "ok": true,
-   "count": 1
-  },
-  "Institute of Criminology": {
-   "ok": true,
-   "count": 0
-  },
-  "Cambridge Enterprise": {
    "ok": true,
    "count": 1
   },
@@ -36,13 +36,13 @@
    "ok": true,
    "count": 0
   },
-  "Judge Business School": {
+  "Cambridge Enterprise": {
    "ok": true,
-   "count": 8
+   "count": 1
   },
-  "King's E-Lab": {
+  "Institute of Criminology": {
    "ok": true,
-   "count": 4
+   "count": 0
   },
   "Centre of Governance and Human Rights (CGHR)": {
    "ok": true,
@@ -374,7 +374,7 @@
    "url": "https://www.kingselab.org/all-events/henry-dimbleby",
    "source": "King's E-Lab",
    "sourceGroup": "Entrepreneurship",
-   "booking": null,
+   "booking": "https://www.eventbrite.co.uk/e/2005863418481?aff=oddtdtcreator",
    "topics": [
     "Politics",
     "International",
@@ -382,7 +382,7 @@
    ],
    "alsoListed": [],
    "access": "register",
-   "accessNote": "Attendance at E-Lab events is strictly ticketed.",
+   "accessNote": "TICKETS: Register here !",
    "highlight": false,
    "highlightWhy": []
   },
@@ -656,6 +656,30 @@
    "alsoListed": [],
    "access": "",
    "accessNote": "",
+   "highlight": false,
+   "highlightWhy": []
+  },
+  {
+   "id": "jbs-storytelling-and-behavioural-change-in-the-age-of-ai",
+   "title": "Storytelling and behavioural change in the age of AI",
+   "start": "2027-02-25T16:45",
+   "end": "2027-02-25T18:00",
+   "allDay": false,
+   "venue": "Cambridge Judge Business School",
+   "speaker": "",
+   "organiser": "Cambridge Judge Business School",
+   "series": "El-Erian Institute of Behavioural Economics and Policy events On-campus events",
+   "description": "Join Pascal Wiscour-Conter to review storytelling, trust and behavioural change in a shifting, AI-driven world.",
+   "url": "https://www.jbs.cam.ac.uk/events/storytelling-and-behavioural-change-in-the-age-of-ai/",
+   "source": "Cambridge Judge Business School",
+   "sourceGroup": "Entrepreneurship",
+   "booking": null,
+   "topics": [
+    "Policy"
+   ],
+   "alsoListed": [],
+   "access": "open",
+   "accessNote": "No registration required.",
    "highlight": false,
    "highlightWhy": []
   },
