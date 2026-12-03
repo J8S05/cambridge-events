@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T14:32",
+ "generated": "2026-12-03T20:09",
  "topics": [
   "Law",
   "Politics",
@@ -16,25 +16,9 @@
    "ok": true,
    "count": 0
   },
-  "King's E-Lab": {
-   "ok": true,
-   "count": 4
-  },
-  "Judge Business School": {
-   "ok": true,
-   "count": 9
-  },
   "EA Cambridge": {
    "ok": true,
    "count": 1
-  },
-  "Faculty of Law": {
-   "ok": true,
-   "count": 0
-  },
-  "POLIS (Politics & International Studies)": {
-   "ok": true,
-   "count": 0
   },
   "Cambridge Enterprise": {
    "ok": true,
@@ -44,6 +28,26 @@
    "ok": true,
    "count": 0
   },
+  "King's E-Lab": {
+   "ok": true,
+   "count": 3
+  },
+  "POLIS (Politics & International Studies)": {
+   "ok": true,
+   "count": 0
+  },
+  "Judge Business School": {
+   "ok": true,
+   "count": 9
+  },
+  "Faculty of Law": {
+   "ok": true,
+   "count": 0
+  },
+  "Centre for Geopolitics": {
+   "ok": true,
+   "count": 3
+  },
   "Centre of Governance and Human Rights (CGHR)": {
    "ok": true,
    "count": 1
@@ -51,10 +55,6 @@
   "Bennett": {
    "ok": true,
    "count": 0
-  },
-  "Centre for Geopolitics": {
-   "ok": true,
-   "count": 3
   },
   "Eventbrite": {
    "ok": true,
@@ -189,30 +189,6 @@
    "alsoListed": [],
    "access": "",
    "accessNote": "",
-   "highlight": false,
-   "highlightWhy": []
-  },
-  {
-   "id": "elab-6ac8d6d2677c0f2331acd7cb",
-   "title": "Rebuild Identity First: Failing Well with Rachel Higham",
-   "start": "2026-12-03T17:30",
-   "end": "2026-12-03T18:30",
-   "allDay": false,
-   "venue": "King's College, King's Parade",
-   "speaker": "",
-   "organiser": "King's Entrepreneurship Lab (King's E-Lab)",
-   "series": "",
-   "description": "Former FTSE 100 CTO Rachel Higham joins us for a fireside chat on failure, resilience and what you need in place before a crisis hits.",
-   "url": "https://www.kingselab.org/all-events/rachel-higham",
-   "source": "King's E-Lab",
-   "sourceGroup": "Entrepreneurship",
-   "booking": "https://www.eventbrite.co.uk/e/2003209136452?aff=oddtdtcreator",
-   "topics": [
-    "Entrepreneurship"
-   ],
-   "alsoListed": [],
-   "access": "register",
-   "accessNote": "TICKETS: Register here",
    "highlight": false,
    "highlightWhy": []
   },
@@ -603,7 +579,12 @@
     "Law",
     "Entrepreneurship"
    ],
-   "alsoListed": [],
+   "alsoListed": [
+    {
+     "source": "Cambridge Judge Business School",
+     "url": "https://www.jbs.cam.ac.uk/events/pitch-judge-3-winter-2027/"
+    }
+   ],
    "access": "",
    "accessNote": "",
    "highlight": false,
@@ -777,31 +758,6 @@
    "topics": [
     "Politics",
     "International"
-   ],
-   "alsoListed": [],
-   "access": "",
-   "accessNote": "",
-   "highlight": false,
-   "highlightWhy": []
-  },
-  {
-   "id": "jbs-pitch-judge-5-winter-2027",
-   "title": "Pitch @ Judge #5 – Winter 2027",
-   "start": "2027-03-11T16:00",
-   "end": "2027-03-11T17:30",
-   "allDay": false,
-   "venue": "Cambridge Judge Business School",
-   "speaker": "",
-   "organiser": "Cambridge Judge Business School",
-   "series": "Accelerate Cambridge On-campus events",
-   "description": "Ventures pitching to be confirmed.",
-   "url": "https://www.jbs.cam.ac.uk/events/pitch-judge-5-winter-2027/",
-   "source": "Cambridge Judge Business School",
-   "sourceGroup": "Entrepreneurship",
-   "booking": null,
-   "topics": [
-    "Law",
-    "Entrepreneurship"
    ],
    "alsoListed": [],
    "access": "",
