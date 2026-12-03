@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T02:50",
+ "generated": "2026-12-03T08:45",
  "topics": [
   "Law",
   "Politics",
@@ -16,15 +16,11 @@
    "ok": true,
    "count": 0
   },
-  "Judge Business School": {
+  "EA Cambridge": {
    "ok": true,
-   "count": 8
+   "count": 1
   },
-  "POLIS (Politics & International Studies)": {
-   "ok": true,
-   "count": 0
-  },
-  "Faculty of Law": {
+  "Institute of Criminology": {
    "ok": true,
    "count": 0
   },
@@ -32,17 +28,21 @@
    "ok": true,
    "count": 1
   },
-  "EA Cambridge": {
+  "Faculty of Law": {
    "ok": true,
-   "count": 1
+   "count": 0
+  },
+  "POLIS (Politics & International Studies)": {
+   "ok": true,
+   "count": 0
+  },
+  "Judge Business School": {
+   "ok": true,
+   "count": 8
   },
   "King's E-Lab": {
    "ok": true,
    "count": 4
-  },
-  "Institute of Criminology": {
-   "ok": true,
-   "count": 0
   },
   "Centre of Governance and Human Rights (CGHR)": {
    "ok": true,
@@ -63,10 +63,35 @@
   },
   "talks.cam": {
    "ok": true,
-   "count": 4
+   "count": 11
   }
  },
  "events": [
+  {
+   "id": "talks-274462",
+   "title": "Climate Diplomacy",
+   "start": "2026-12-02T13:00",
+   "end": "2026-12-02T14:00",
+   "allDay": false,
+   "venue": "Lecture Room 4, Department of Engineering",
+   "speaker": "Tom Pravda",
+   "organiser": "Calum Steer",
+   "series": "Centre for Climate Repair",
+   "description": "Former UK diplomat, Tom Pravda, on how to navigate the tricky terrain of engaging governments and activists on climate repair, and the far less tricky task of engaging the general public.\n\n Tom Pravda is a former Senior UK Diplomat, specialising in international security. His roles included overseeing UK policies on Iran, Syria, COVID vaccines, Climate Security, and countering the Islamic State. He has consulted for a range of public and private sector clients including the UN, US Government and Oxford Analytica. He has founded and led a number of international NGOs, including the world’s largest campaigning group, Avaaz.org. He left government to set up Climate Hub, which works to improve the management of climate risk.",
+   "url": "https://talks.cam.ac.uk/talk/index/274462/",
+   "source": "talks.cam: Centre for Climate Repair",
+   "sourceGroup": "talks.cam",
+   "booking": null,
+   "topics": [
+    "Politics",
+    "International"
+   ],
+   "alsoListed": [],
+   "access": "",
+   "accessNote": "",
+   "highlight": false,
+   "highlightWhy": []
+  },
   {
    "id": "talks-273144",
    "title": "Institute of Criminology - Professor Andreas von Hirsch Memorial Event",
@@ -112,6 +137,31 @@
    ],
    "alsoListed": [],
    "access": "register",
+   "accessNote": "",
+   "highlight": false,
+   "highlightWhy": []
+  },
+  {
+   "id": "talks-273722",
+   "title": "St Catharine's Political Economy Seminar - Professor Shailaja Fennell - Revisiting Economic Security: an investigation of concepts and measures for the present day",
+   "start": "2026-12-02T18:00",
+   "end": "2026-12-02T19:30",
+   "allDay": false,
+   "venue": "The Ramsden Room, St Catharine's College",
+   "speaker": "Professor Shailaja Fennell, Uiversity of Cambridge",
+   "organiser": "Philippa Millerchip",
+   "series": "St Catharine's Political Economy Seminar Series",
+   "description": "Speaker: Professor Shailaja Fennell\n Talk Title: Revisiting Economic Security: an investigation of concepts and measures for the present day\n Time: 18:00 -19:30 \n Location: Ramsden room, St Catharine's College \n The seminar series is supported by the Cambridge Political Economy Society and the Economics and Policy Group at the Cambridge Judge Business School. \n\n Speaker Overview: \n Shailaja Fennell is Professor of Economic Security and Resilience in the Department of Land Economy. She obtained her B.A, M. A. and M.Phil. in Economics from Delhi University, before coming to the University of Cambridge to obtain another M.Phil. and then her PhD. in Economics at the Faculty of Economics. She is a fellow of Jesus College, and also Director of the Centre of South Asian Studies.",
+   "url": "https://talks.cam.ac.uk/talk/index/273722/",
+   "source": "talks.cam: St Catharine's Political Economy Seminar Series",
+   "sourceGroup": "talks.cam",
+   "booking": null,
+   "topics": [
+    "Politics",
+    "International"
+   ],
+   "alsoListed": [],
+   "access": "",
    "accessNote": "",
    "highlight": false,
    "highlightWhy": []
@@ -361,6 +411,31 @@
    "highlightWhy": []
   },
   {
+   "id": "talks-274394",
+   "title": "Working with Government and Policy Makers",
+   "start": "2027-01-14T14:15",
+   "end": "2027-01-14T15:00",
+   "allDay": false,
+   "venue": "Seminar Room 1, Newton Institute",
+   "speaker": "Julia Gog (University of Cambridge)",
+   "organiser": "Robert Barczyk",
+   "series": "Isaac Newton Institute Seminar Series",
+   "description": "",
+   "url": "https://talks.cam.ac.uk/talk/index/274394/",
+   "source": "talks.cam: Isaac Newton Institute Seminar Series",
+   "sourceGroup": "talks.cam",
+   "booking": null,
+   "topics": [
+    "Politics",
+    "Policy"
+   ],
+   "alsoListed": [],
+   "access": "",
+   "accessNote": "",
+   "highlight": false,
+   "highlightWhy": []
+  },
+  {
    "id": "jbs-pitch-judge-1-winter-2027",
    "title": "Pitch @ Judge #1 – Winter 2027",
    "start": "2027-01-14T16:00",
@@ -378,6 +453,57 @@
    "topics": [
     "Law",
     "Entrepreneurship"
+   ],
+   "alsoListed": [],
+   "access": "",
+   "accessNote": "",
+   "highlight": false,
+   "highlightWhy": []
+  },
+  {
+   "id": "talks-273975",
+   "title": "Counterfeit Procedure: How 'Digital Arrest' Fraud Simulates the State",
+   "start": "2027-01-19T14:00",
+   "end": "2027-01-19T15:00",
+   "allDay": false,
+   "venue": "Webinar & Lecture Theatre 2, Computer Laboratory, William Gates Building",
+   "speaker": "Shakti Avasthy, Indian Police Service",
+   "organiser": "Alexandre Pauwels",
+   "series": "Computer Laboratory Security Seminar",
+   "description": "In the fraud known in India as 'digital arrest', victims are told by people posing as officers of several state agencies that they are under investigation, shown forged orders of the country's highest court, held under continuous video 'custody' for days, and instructed to move their savings into a 'supervised' account for verification. Recorded complaints rose from about 40,000 in 2022 to over 120,000 in 2024. This talk argues that the offence is not impersonation but institutional simulation: what the operators reproduce is not a person but the procedural form by which a state proceeds against a citizen - inter-agency referral, documentary authority, staged adjudication, custody - closely enough that compliance follows from recognising the procedure rather than believing any individual. Victims who verify are captured by the act of verifying. Drawing on one case reconstructed from the investigative record of a police commissionerate in India's National Capital Region, and six comparator cases from the public record, the talk sets out the architecture, the inversion of the burden of proof that makes it durable, and why the single most effective state intervention observed was not an arrest campaign but a public statement of a procedure the state never uses. It closes on the uncomfortable corollary: because the fraud borrows real authority rather than inventing it, its power rises with the capability of the state it imitates.\n Shakti Mohan Avasthy is an officer of the Indian ",
+   "url": "https://talks.cam.ac.uk/talk/index/273975/",
+   "source": "talks.cam: Computer Laboratory Security Seminar",
+   "sourceGroup": "talks.cam",
+   "booking": null,
+   "topics": [
+    "Law",
+    "International"
+   ],
+   "alsoListed": [],
+   "access": "",
+   "accessNote": "",
+   "highlight": false,
+   "highlightWhy": []
+  },
+  {
+   "id": "talks-273723",
+   "title": "St Catharine's Political Economy Seminar -Professor Riccardo Crescenzi - Title tbc",
+   "start": "2027-01-20T18:00",
+   "end": "2027-01-20T19:30",
+   "allDay": false,
+   "venue": "The Ramsden Room, St Catharine's College",
+   "speaker": "Professor Riccardo Crescenzi , London School of Economics",
+   "organiser": "Philippa Millerchip",
+   "series": "St Catharine's Political Economy Seminar Series",
+   "description": "Speaker: -Professor Riccardo Crescenzi \n Talk Title: tbc\n Time: 18:00 -19:30 \n Location: Ramsden room, St Catharine's College \n The seminar series is supported by the Cambridge Political Economy Society and the Economics and Policy Group at the Cambridge Judge Business School. \n\n Talk Overview: tbc\n\n Speaker Overview: \n Riccardo Crescenzi is a Professor of Economic Geography at the London School of Economics and Political Science (LSE), UK. He has been a European Research Council (ERC) grant holder, leading a major five-year research project on foreign direct investment (FDI), global value chains (GVCs) and their territorial impacts across the globe. He is currently the LSE Principal Investigator of a large collaborative research project funded by Horizon Europe and UK Research and Innovation (UKRI) on inequalities in the era of global megatrends.",
+   "url": "https://talks.cam.ac.uk/talk/index/273723/",
+   "source": "talks.cam: St Catharine's Political Economy Seminar Series",
+   "sourceGroup": "talks.cam",
+   "booking": null,
+   "topics": [
+    "Law",
+    "Politics",
+    "Policy"
    ],
    "alsoListed": [],
    "access": "",
@@ -427,6 +553,30 @@
    "topics": [
     "Law",
     "Entrepreneurship"
+   ],
+   "alsoListed": [],
+   "access": "",
+   "accessNote": "",
+   "highlight": false,
+   "highlightWhy": []
+  },
+  {
+   "id": "talks-273737",
+   "title": "St Catharine's Political Economy Seminar - Professor Andrés Rodríguez-Pose  -The two geographies of artificial intelligence: AI invention, AI use and regional economic performance in Europe- title tbc",
+   "start": "2027-02-09T18:00",
+   "end": "2027-02-09T19:30",
+   "allDay": false,
+   "venue": "The Ramsden Room, St Catharine's College",
+   "speaker": "Professor Andrés Rodríguez-Pose, London School of Economics",
+   "organiser": "Philippa Millerchip",
+   "series": "St Catharine's Political Economy Seminar Series",
+   "description": "Speaker: Professor Andrés Rodríguez-Pose\n Talk Title: The two geographies of artificial intelligence: AI invention, AI use and regional economic performance in Europe\n Time: 18:00 -19:30 \n Location: Ramsden room, St Catharine's College \n The seminar series is supported by the Cambridge Political Economy Society and the Economics and Policy Group at the Cambridge Judge Business School. \n\n Talk Overview: :\n Artificial intelligence (AI) is expected to raise economic performance. Much less is known about where in Europe its economic returns land. This article distinguishes between AI invention —the creation of new AI technologies— and AI use —their deployment in production— and asks which of the two is associated with regional economic performance. AI invention is measured through AI patent applications and AI use through AI labor demand, the number of AI-skill mentions per 1,000 online job advertisements, drawn from Cedefop’s Skills-OVATE data and validated against firm-level adoption. Because hiring and growth are jointly determined, regional AI labor demand is instrumented with a shift-share prediction based on pre-period industrial structure and national trends in AI hiring by sector. Estimates for 191 European NUTS-2 regions over 2022–2024 reveal a clear asymmetry. Regions with higher AI labor demand grew faster in GDP per capita and labor productivity, with no detectable change in employment. AI patenting shows no association with growth. The two geographies barely overlap:",
+   "url": "https://talks.cam.ac.uk/talk/index/273737/",
+   "source": "talks.cam: St Catharine's Political Economy Seminar Series",
+   "sourceGroup": "talks.cam",
+   "booking": null,
+   "topics": [
+    "Politics"
    ],
    "alsoListed": [],
    "access": "",
@@ -535,6 +685,31 @@
    "highlightWhy": [
     "Senior figure speaking (CEO)"
    ]
+  },
+  {
+   "id": "talks-274399",
+   "title": "Writing Policy Impact into Funding Applications",
+   "start": "2027-03-04T09:00",
+   "end": "2027-03-04T12:30",
+   "allDay": false,
+   "venue": "West Hub, JJ Thomson Ave, Cambridge CB3 0US",
+   "speaker": "CSaP",
+   "organiser": "Tamsin Smyth",
+   "series": "Cambridge Reproduction",
+   "description": "A workshop from CSaP and Cambridge Reproduction\n Join the Centre for Science and Policy (CSaP) and Cambridge Reproduction's Policy and Reproductive Justice Theme for an interactive workshop exploring how researchers can identify, develop and communicate the policy relevance of their work.\n Funders increasingly expect researchers to demonstrate how their research may inform policy, influence practice, or contribute to societal outcomes. This workshop will help participants understand what policy impact looks like in practice and how to effectively articulate policy pathways and outcomes within funding applications.\n Through practical examples, case studies and interactive discussion, participants will explore approaches to policy engagement, learn how research can contribute to policy development, and gain tools for incorporating policy impact into project design from the outset.\n The workshop will cover: \n Understanding policy impact and why it matters to funders\n Identifying relevant policy audiences, stakeholders and opportunities for engagement\n Developing realistic and credible pathways to policy outcomes\n Articulating policy relevance and impact effectively in grant applications\n Learning from examples of successful policy engagement in reproductive research and beyond\n The session is open to researchers at all career stages and from all disciplines, from those new to policy engagement to those looking to strengthen the policy dimensions of their funding applications and",
+   "url": "https://talks.cam.ac.uk/talk/index/274399/",
+   "source": "talks.cam: Cambridge Reproduction",
+   "sourceGroup": "talks.cam",
+   "booking": null,
+   "topics": [
+    "Policy",
+    "Rights & Justice"
+   ],
+   "alsoListed": [],
+   "access": "",
+   "accessNote": "",
+   "highlight": false,
+   "highlightWhy": []
   },
   {
    "id": "jbs-frontier-tech-female-founders-day",
