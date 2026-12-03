@@ -25,59 +25,9 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:talks-274454@cambridge-events
-DTSTAMP:20261202T200731Z
-DTSTART;TZID=Europe/London:20261201T130000
-DTEND;TZID=Europe/London:20261201T170000
-SUMMARY:Observing Empire: A systems-theoretical perspective on colonial vio
- lence and world society
-LOCATION:CRASSH Meeting Room\, Alison Richard Building\, 7 West Road\, CB3 
- 9DP
-URL:https://talks.cam.ac.uk/talk/index/274454/
-CATEGORIES:Politics,International
-DESCRIPTION:Speaker: Dr Kosuke Sakai\nSocial systems theory at Cambridge\nT
- opics: Politics\, International\nDetails: https://talks.cam.ac.uk/talk/ind
- ex/274454/\nHow can social theory account for imperial domination and colo
- nial violence in the history of modern world society? In particular\, how 
- should we understand the relationship between functional differentiation a
- nd the asymmetries of imperial rule?\n Drawing on Niklas Luhmann’s socia
- l systems theory and historical research on German South West Africa\, thi
- s talk examines how colonial violence was organised\, observed\, and attri
- buted through legal\, administrative\, and political practices. Focusing o
- n the period following the Herero and Nama War\, it explores how distincti
- ons between legitimate authority and unlawful coercion\, protection and di
- scipline\, and welfare and labor regulation contributed to the reproductio
- n of imperial asymmetries.\n Rather than treating colonial rule as an exce
- ption to modernity or as an instance of incomplete functional differentiat
- ion\, the talk proposes a systems-theo
-END:VEVENT
-BEGIN:VEVENT
-UID:talks-274462@cambridge-events
-DTSTAMP:20261202T200731Z
-DTSTART;TZID=Europe/London:20261202T130000
-DTEND;TZID=Europe/London:20261202T140000
-SUMMARY:Climate Diplomacy
-LOCATION:Lecture Room 4\, Department of Engineering
-URL:https://talks.cam.ac.uk/talk/index/274462/
-CATEGORIES:Politics,International
-DESCRIPTION:Speaker: Tom Pravda\nCentre for Climate Repair\nTopics: Politic
- s\, International\nDetails: https://talks.cam.ac.uk/talk/index/274462/\nFo
- rmer UK diplomat\, Tom Pravda\, on how to navigate the tricky terrain of e
- ngaging governments and activists on climate repair\, and the far less tri
- cky task of engaging the general public.\n\n Tom Pravda is a former Senior
-  UK Diplomat\, specialising in international security. His roles included 
- overseeing UK policies on Iran\, Syria\, COVID vaccines\, Climate Security
- \, and countering the Islamic State. He has consulted for a range of publi
- c and private sector clients including the UN\, US Government and Oxford A
- nalytica. He has founded and led a number of international NGOs\, includin
- g the world’s largest campaigning group\, Avaaz.org. He left government 
- to set up Climate Hub\, which works to improve the management of climate r
- isk.
-END:VEVENT
-BEGIN:VEVENT
 UID:centre-understanding-refusing-finding-inspiration-towards-a-living-crit
  ique-of-d@cambridge-events
-DTSTAMP:20261202T200731Z
+DTSTAMP:20261203T025047Z
 DTSTART;TZID=Europe/London:20261202T170000
 DTEND;TZID=Europe/London:20261202T183000
 SUMMARY:Understanding\, Refusing\, Finding Inspiration: Towards a Living Cr
@@ -96,34 +46,8 @@ DESCRIPTION:Centre of Governance and Human Rights (CGHR)\nTopics: Rights &
  covering emancipatory horizons.
 END:VEVENT
 BEGIN:VEVENT
-UID:talks-273722@cambridge-events
-DTSTAMP:20261202T200731Z
-DTSTART;TZID=Europe/London:20261202T180000
-DTEND;TZID=Europe/London:20261202T193000
-SUMMARY:St Catharine's Political Economy Seminar - Professor Shailaja Fenne
- ll - Revisiting Economic Security: an investigation of concepts and measur
- es for the present day
-LOCATION:The Ramsden Room\, St Catharine's College
-URL:https://talks.cam.ac.uk/talk/index/273722/
-CATEGORIES:Politics,International
-DESCRIPTION:Speaker: Professor Shailaja Fennell\, Uiversity of Cambridge\nS
- t Catharine's Political Economy Seminar Series\nTopics: Politics\, Interna
- tional\nDetails: https://talks.cam.ac.uk/talk/index/273722/\nSpeaker: Prof
- essor Shailaja Fennell\n Talk Title: Revisiting Economic Security: an inve
- stigation of concepts and measures for the present day\n Time: 18:00 -19:3
- 0 \n Location: Ramsden room\, St Catharine's College \n The seminar series
-  is supported by the Cambridge Political Economy Society and the Economics
-  and Policy Group at the Cambridge Judge Business School. \n\n Speaker Ove
- rview: \n Shailaja Fennell is Professor of Economic Security and Resilienc
- e in the Department of Land Economy. She obtained her B.A\, M. A. and M.Ph
- il. in Economics from Delhi University\, before coming to the University o
- f Cambridge to obtain another M.Phil. and then her PhD. in Economics at th
- e Faculty of Economics. She is a fellow of Jesus College\, and also Direct
- or of the Centre of South Asian Studies.
-END:VEVENT
-BEGIN:VEVENT
 UID:talks-273463@cambridge-events
-DTSTAMP:20261202T200731Z
+DTSTAMP:20261203T025047Z
 DTSTART;TZID=Europe/London:20261203T171500
 DTEND;TZID=Europe/London:20261203T190000
 SUMMARY:Financing Foreign Policy: UK Government–Bank Relations During the
@@ -147,7 +71,7 @@ DESCRIPTION:Speaker: Catherine Lefevre\, Glasgow\nCore Seminar in Economic
 END:VEVENT
 BEGIN:VEVENT
 UID:elab-6b087f41842ab15edaff34f1@cambridge-events
-DTSTAMP:20261202T200731Z
+DTSTAMP:20261203T025047Z
 DTSTART;TZID=Europe/London:20261210T173000
 DTEND;TZID=Europe/London:20261210T183000
 SUMMARY:Food Security and Innovation with Henry Dimbleby (Co-Founder of LEO
@@ -164,75 +88,8 @@ DESCRIPTION:King's Entrepreneurship Lab (King's E-Lab)\nTopics: Politics\,
   the National Food Strategy\, and now as an investor.
 END:VEVENT
 BEGIN:VEVENT
-UID:talks-274394@cambridge-events
-DTSTAMP:20261202T200731Z
-DTSTART;TZID=Europe/London:20270114T141500
-DTEND;TZID=Europe/London:20270114T150000
-SUMMARY:Working with Government and Policy Makers
-LOCATION:Seminar Room 1\, Newton Institute
-URL:https://talks.cam.ac.uk/talk/index/274394/
-CATEGORIES:Politics,Policy
-DESCRIPTION:Speaker: Julia Gog (University of Cambridge)\nIsaac Newton Inst
- itute Seminar Series\nTopics: Politics\, Policy\nDetails: https://talks.ca
- m.ac.uk/talk/index/274394/
-END:VEVENT
-BEGIN:VEVENT
-UID:talks-273723@cambridge-events
-DTSTAMP:20261202T200731Z
-DTSTART;TZID=Europe/London:20270120T180000
-DTEND;TZID=Europe/London:20270120T193000
-SUMMARY:St Catharine's Political Economy Seminar -Professor Riccardo Cresce
- nzi - Title tbc
-LOCATION:The Ramsden Room\, St Catharine's College
-URL:https://talks.cam.ac.uk/talk/index/273723/
-CATEGORIES:Law,Politics,Policy
-DESCRIPTION:Speaker: Professor Riccardo Crescenzi \, London School of Econo
- mics\nSt Catharine's Political Economy Seminar Series\nTopics: Law\, Polit
- ics\, Policy\nDetails: https://talks.cam.ac.uk/talk/index/273723/\nSpeaker
- : -Professor Riccardo Crescenzi \n Talk Title: tbc\n Time: 18:00 -19:30 \n
-  Location: Ramsden room\, St Catharine's College \n The seminar series is 
- supported by the Cambridge Political Economy Society and the Economics and
-  Policy Group at the Cambridge Judge Business School. \n\n Talk Overview: 
- tbc\n\n Speaker Overview: \n Riccardo Crescenzi is a Professor of Economic
-  Geography at the London School of Economics and Political Science (LSE)\,
-  UK. He has been a European Research Council (ERC) grant holder\, leading 
- a major five-year research project on foreign direct investment (FDI)\, gl
- obal value chains (GVCs) and their territorial impacts across the globe. H
- e is currently the LSE Principal Investigator of a large collaborative res
- earch project funded by Horizon Europe and UK Research and Innovation (UKR
- I) on inequalities in the era of global megatrends.
-END:VEVENT
-BEGIN:VEVENT
-UID:talks-273737@cambridge-events
-DTSTAMP:20261202T200731Z
-DTSTART;TZID=Europe/London:20270209T180000
-DTEND;TZID=Europe/London:20270209T193000
-SUMMARY:St Catharine's Political Economy Seminar - Professor Andrés Rodrí
- guez-Pose  -The two geographies of artificial intelligence: AI invention\,
-  AI use and regional economic performance in Europe- title tbc
-LOCATION:The Ramsden Room\, St Catharine's College
-URL:https://talks.cam.ac.uk/talk/index/273737/
-CATEGORIES:Politics
-DESCRIPTION:Speaker: Professor Andrés Rodríguez-Pose\, London School of E
- conomics\nSt Catharine's Political Economy Seminar Series\nTopics: Politic
- s\nDetails: https://talks.cam.ac.uk/talk/index/273737/\nSpeaker: Professor
-  Andrés Rodríguez-Pose\n Talk Title: The two geographies of artificial i
- ntelligence: AI invention\, AI use and regional economic performance in Eu
- rope\n Time: 18:00 -19:30 \n Location: Ramsden room\, St Catharine's Colle
- ge \n The seminar series is supported by the Cambridge Political Economy S
- ociety and the Economics and Policy Group at the Cambridge Judge Business 
- School. \n\n Talk Overview: :\n Artificial intelligence (AI) is expected t
- o raise economic performance. Much less is known about where in Europe its
-  economic returns land. This article distinguishes between AI invention 
- —the creation of new AI technologies— and AI use —their deployment i
- n production— and asks which of the two is associated with regional econ
- omic performance. AI invention is measured through AI patent applications 
- and AI use through AI labor demand\, the number of AI-skill mentions per 1
- \,000 online job 
-END:VEVENT
-BEGIN:VEVENT
 UID:talks-273981@cambridge-events
-DTSTAMP:20261202T200731Z
+DTSTAMP:20261203T025047Z
 DTSTART;TZID=Europe/London:20270216T163000
 DTEND;TZID=Europe/London:20270216T180000
 SUMMARY:The Salmon Industry in Alaska and Corporate Colonialism: Two Histor
@@ -246,7 +103,7 @@ DESCRIPTION:Speaker: Maximilien Zahnd (Law\, University of Warwick)\nScott
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-273872@cambridge-events
-DTSTAMP:20261202T200731Z
+DTSTAMP:20261203T025047Z
 DTSTART;TZID=Europe/London:20270309T160000
 DTEND;TZID=Europe/London:20270309T180000
 SUMMARY:Cold War - hot heritage? Making sense of the Cold War in the High N

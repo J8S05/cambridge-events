@@ -25,98 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:talks-274454@cambridge-events
-DTSTAMP:20261202T200731Z
-DTSTART;TZID=Europe/London:20261201T130000
-DTEND;TZID=Europe/London:20261201T170000
-SUMMARY:Observing Empire: A systems-theoretical perspective on colonial vio
- lence and world society
-LOCATION:CRASSH Meeting Room\, Alison Richard Building\, 7 West Road\, CB3 
- 9DP
-URL:https://talks.cam.ac.uk/talk/index/274454/
-CATEGORIES:Politics,International
-DESCRIPTION:Speaker: Dr Kosuke Sakai\nSocial systems theory at Cambridge\nT
- opics: Politics\, International\nDetails: https://talks.cam.ac.uk/talk/ind
- ex/274454/\nHow can social theory account for imperial domination and colo
- nial violence in the history of modern world society? In particular\, how 
- should we understand the relationship between functional differentiation a
- nd the asymmetries of imperial rule?\n Drawing on Niklas Luhmann’s socia
- l systems theory and historical research on German South West Africa\, thi
- s talk examines how colonial violence was organised\, observed\, and attri
- buted through legal\, administrative\, and political practices. Focusing o
- n the period following the Herero and Nama War\, it explores how distincti
- ons between legitimate authority and unlawful coercion\, protection and di
- scipline\, and welfare and labor regulation contributed to the reproductio
- n of imperial asymmetries.\n Rather than treating colonial rule as an exce
- ption to modernity or as an instance of incomplete functional differentiat
- ion\, the talk proposes a systems-theo
-END:VEVENT
-BEGIN:VEVENT
-UID:talks-274462@cambridge-events
-DTSTAMP:20261202T200731Z
-DTSTART;TZID=Europe/London:20261202T130000
-DTEND;TZID=Europe/London:20261202T140000
-SUMMARY:Climate Diplomacy
-LOCATION:Lecture Room 4\, Department of Engineering
-URL:https://talks.cam.ac.uk/talk/index/274462/
-CATEGORIES:Politics,International
-DESCRIPTION:Speaker: Tom Pravda\nCentre for Climate Repair\nTopics: Politic
- s\, International\nDetails: https://talks.cam.ac.uk/talk/index/274462/\nFo
- rmer UK diplomat\, Tom Pravda\, on how to navigate the tricky terrain of e
- ngaging governments and activists on climate repair\, and the far less tri
- cky task of engaging the general public.\n\n Tom Pravda is a former Senior
-  UK Diplomat\, specialising in international security. His roles included 
- overseeing UK policies on Iran\, Syria\, COVID vaccines\, Climate Security
- \, and countering the Islamic State. He has consulted for a range of publi
- c and private sector clients including the UN\, US Government and Oxford A
- nalytica. He has founded and led a number of international NGOs\, includin
- g the world’s largest campaigning group\, Avaaz.org. He left government 
- to set up Climate Hub\, which works to improve the management of climate r
- isk.
-END:VEVENT
-BEGIN:VEVENT
-UID:centre-gender-populism-and-the-far-right-a-case-study-of-germanys-afd@c
- ambridge-events
-DTSTAMP:20261202T200731Z
-DTSTART;TZID=Europe/London:20261202T173000
-DTEND;TZID=Europe/London:20261202T190000
-SUMMARY:The AfD\, gender and the normalisation of right-wing extremism
-URL:https://www.cfg.cam.ac.uk/events/gender-populism-and-the-far-right-a-ca
- se-study-of-germanys-afd/
-CATEGORIES:International
-DESCRIPTION:Centre for Geopolitics\nTopics: International\nDetails: https:/
- /www.cfg.cam.ac.uk/events/gender-populism-and-the-far-right-a-case-study-o
- f-germanys-afd/
-END:VEVENT
-BEGIN:VEVENT
-UID:talks-273722@cambridge-events
-DTSTAMP:20261202T200731Z
-DTSTART;TZID=Europe/London:20261202T180000
-DTEND;TZID=Europe/London:20261202T193000
-SUMMARY:St Catharine's Political Economy Seminar - Professor Shailaja Fenne
- ll - Revisiting Economic Security: an investigation of concepts and measur
- es for the present day
-LOCATION:The Ramsden Room\, St Catharine's College
-URL:https://talks.cam.ac.uk/talk/index/273722/
-CATEGORIES:Politics,International
-DESCRIPTION:Speaker: Professor Shailaja Fennell\, Uiversity of Cambridge\nS
- t Catharine's Political Economy Seminar Series\nTopics: Politics\, Interna
- tional\nDetails: https://talks.cam.ac.uk/talk/index/273722/\nSpeaker: Prof
- essor Shailaja Fennell\n Talk Title: Revisiting Economic Security: an inve
- stigation of concepts and measures for the present day\n Time: 18:00 -19:3
- 0 \n Location: Ramsden room\, St Catharine's College \n The seminar series
-  is supported by the Cambridge Political Economy Society and the Economics
-  and Policy Group at the Cambridge Judge Business School. \n\n Speaker Ove
- rview: \n Shailaja Fennell is Professor of Economic Security and Resilienc
- e in the Department of Land Economy. She obtained her B.A\, M. A. and M.Ph
- il. in Economics from Delhi University\, before coming to the University o
- f Cambridge to obtain another M.Phil. and then her PhD. in Economics at th
- e Faculty of Economics. She is a fellow of Jesus College\, and also Direct
- or of the Centre of South Asian Studies.
-END:VEVENT
-BEGIN:VEVENT
 UID:talks-273463@cambridge-events
-DTSTAMP:20261202T200731Z
+DTSTAMP:20261203T025047Z
 DTSTART;TZID=Europe/London:20261203T171500
 DTEND;TZID=Europe/London:20261203T190000
 SUMMARY:Financing Foreign Policy: UK Government–Bank Relations During the
@@ -140,7 +50,7 @@ DESCRIPTION:Speaker: Catherine Lefevre\, Glasgow\nCore Seminar in Economic
 END:VEVENT
 BEGIN:VEVENT
 UID:centre-belarus-and-the-baltic-after-2022@cambridge-events
-DTSTAMP:20261202T200731Z
+DTSTAMP:20261203T025047Z
 DTSTART;TZID=Europe/London:20261204T173000
 DTEND;TZID=Europe/London:20261204T190000
 SUMMARY:Belarus and the Baltic after 2022
@@ -152,7 +62,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:centre-historys-dead-hand-grip-joseph-ledford-and-daniel-j-sargent-book
  -talk@cambridge-events
-DTSTAMP:20261202T200731Z
+DTSTAMP:20261203T025047Z
 DTSTART;TZID=Europe/London:20261210T160000
 DTEND;TZID=Europe/London:20261210T173000
 SUMMARY:‘History’s Dead-Hand Grip’: Joseph Ledford and Daniel J. Sarg
@@ -166,7 +76,7 @@ DESCRIPTION:Centre for Geopolitics\nTopics: International\nDetails: https:/
 END:VEVENT
 BEGIN:VEVENT
 UID:elab-6b087f41842ab15edaff34f1@cambridge-events
-DTSTAMP:20261202T200731Z
+DTSTAMP:20261203T025047Z
 DTSTART;TZID=Europe/London:20261210T173000
 DTEND;TZID=Europe/London:20261210T183000
 SUMMARY:Food Security and Innovation with Henry Dimbleby (Co-Founder of LEO
@@ -184,7 +94,7 @@ DESCRIPTION:King's Entrepreneurship Lab (King's E-Lab)\nTopics: Politics\,
 END:VEVENT
 BEGIN:VEVENT
 UID:centre-book-presentation-global-taiwan@cambridge-events
-DTSTAMP:20261202T200731Z
+DTSTAMP:20261203T025047Z
 DTSTART;TZID=Europe/London:20261215T120000
 DTEND;TZID=Europe/London:20261215T130000
 SUMMARY:Global Taiwan: From Pax Americana to US–China strategic competiti
@@ -195,35 +105,8 @@ DESCRIPTION:Centre for Geopolitics\nTopics: International\nDetails: https:/
  /www.cfg.cam.ac.uk/events/book-presentation-global-taiwan/
 END:VEVENT
 BEGIN:VEVENT
-UID:talks-273975@cambridge-events
-DTSTAMP:20261202T200731Z
-DTSTART;TZID=Europe/London:20270119T140000
-DTEND;TZID=Europe/London:20270119T150000
-SUMMARY:Counterfeit Procedure: How 'Digital Arrest' Fraud Simulates the Sta
- te
-LOCATION:Webinar & Lecture Theatre 2\, Computer Laboratory\, William Gates 
- Building
-URL:https://talks.cam.ac.uk/talk/index/273975/
-CATEGORIES:Law,International
-DESCRIPTION:Speaker: Shakti Avasthy\, Indian Police Service\nComputer Labor
- atory Security Seminar\nTopics: Law\, International\nDetails: https://talk
- s.cam.ac.uk/talk/index/273975/\nIn the fraud known in India as 'digital ar
- rest'\, victims are told by people posing as officers of several state age
- ncies that they are under investigation\, shown forged orders of the count
- ry's highest court\, held under continuous video 'custody' for days\, and 
- instructed to move their savings into a 'supervised' account for verificat
- ion. Recorded complaints rose from about 40\,000 in 2022 to over 120\,000 
- in 2024. This talk argues that the offence is not impersonation but instit
- utional simulation: what the operators reproduce is not a person but the p
- rocedural form by which a state proceeds against a citizen - inter-agency 
- referral\, documentary authority\, staged adjudication\, custody - closely
-  enough that compliance follows from recognising the procedure rather than
-  believing any individual. Victims who verify are captured by the act of v
- erifying. Drawing on one case reconstructed from the 
-END:VEVENT
-BEGIN:VEVENT
 UID:talks-273981@cambridge-events
-DTSTAMP:20261202T200731Z
+DTSTAMP:20261203T025047Z
 DTSTART;TZID=Europe/London:20270216T163000
 DTEND;TZID=Europe/London:20270216T180000
 SUMMARY:The Salmon Industry in Alaska and Corporate Colonialism: Two Histor
@@ -237,7 +120,7 @@ DESCRIPTION:Speaker: Maximilien Zahnd (Law\, University of Warwick)\nScott
 END:VEVENT
 BEGIN:VEVENT
 UID:elab-6b02f9c9af04e33bd3f411ce@cambridge-events
-DTSTAMP:20261202T200731Z
+DTSTAMP:20261203T025047Z
 DTSTART;TZID=Europe/London:20270225T173000
 DTEND;TZID=Europe/London:20270225T183000
 SUMMARY:Building the Future: Technology and Innovation with Kathleen Fisher
@@ -255,7 +138,7 @@ DESCRIPTION:King's Entrepreneurship Lab (King's E-Lab)\nHighlight: Senior f
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-273872@cambridge-events
-DTSTAMP:20261202T200731Z
+DTSTAMP:20261203T025047Z
 DTSTART;TZID=Europe/London:20270309T160000
 DTEND;TZID=Europe/London:20270309T180000
 SUMMARY:Cold War - hot heritage? Making sense of the Cold War in the High N
