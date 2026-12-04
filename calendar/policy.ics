@@ -25,33 +25,9 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:talks-273463@cambridge-events
-DTSTAMP:20261204T133351Z
-DTSTART;TZID=Europe/London:20261203T171500
-DTEND;TZID=Europe/London:20261203T190000
-SUMMARY:Financing Foreign Policy: UK Government–Bank Relations During the
-  Development of the 1981–2 Sovereign Debt Crisis in Poland\, Romania and
-  Hungary
-LOCATION:Lightfoot Room - St John's College
-URL:https://talks.cam.ac.uk/talk/index/273463/
-CATEGORIES:Politics,International,Policy
-DESCRIPTION:Speaker: Catherine Lefevre\, Glasgow\nCore Seminar in Economic 
- and Social History\nTopics: Politics\, International\, Policy\nDetails: ht
- tps://talks.cam.ac.uk/talk/index/273463/\nThis talk demonstrates how UK ba
- nks helped finance the UK’s foreign policy toward Central and Eastern Eu
- ropean (CEE) during the Cold War with the support and encouragement of the
-  UK government. It examines the relationship between the UK government\, U
- K banks and the Bank of England during the development of the CEE sovereig
- n debt crisis in Poland\, Romania and Hungary and shows that UK banks play
- ed a key role in the development of East–West relations during the Cold 
- War through actively developing business ties with CEE countries which the
-  UK government saw as an opportunity to further its foreign policy goals i
- n the region.
-END:VEVENT
-BEGIN:VEVENT
 UID:jbs-research-showcase-climate-adaptation-in-small-island-states@cambrid
  ge-events
-DTSTAMP:20261204T133351Z
+DTSTAMP:20261204T193109Z
 DTSTART;TZID=Europe/London:20261207T123000
 DTEND;TZID=Europe/London:20261207T140000
 SUMMARY:Research showcase: Climate adaptation in small island states
@@ -66,47 +42,8 @@ DESCRIPTION:Energy Policy Research Group (EPRG) Energy and Environment semi
  banoğlu and Teddy Carmichael of the University of Cambridge.
 END:VEVENT
 BEGIN:VEVENT
-UID:talks-274394@cambridge-events
-DTSTAMP:20261204T133351Z
-DTSTART;TZID=Europe/London:20270114T141500
-DTEND;TZID=Europe/London:20270114T150000
-SUMMARY:Working with Government and Policy Makers
-LOCATION:Seminar Room 1\, Newton Institute
-URL:https://talks.cam.ac.uk/talk/index/274394/
-CATEGORIES:Politics,Policy
-DESCRIPTION:Speaker: Julia Gog (University of Cambridge)\nIsaac Newton Inst
- itute Seminar Series\nTopics: Politics\, Policy\nDetails: https://talks.ca
- m.ac.uk/talk/index/274394/
-END:VEVENT
-BEGIN:VEVENT
-UID:talks-273723@cambridge-events
-DTSTAMP:20261204T133351Z
-DTSTART;TZID=Europe/London:20270120T180000
-DTEND;TZID=Europe/London:20270120T193000
-SUMMARY:St Catharine's Political Economy Seminar -Professor Riccardo Cresce
- nzi - Title tbc
-LOCATION:The Ramsden Room\, St Catharine's College
-URL:https://talks.cam.ac.uk/talk/index/273723/
-CATEGORIES:Law,Politics,Policy
-DESCRIPTION:Speaker: Professor Riccardo Crescenzi \, London School of Econo
- mics\nSt Catharine's Political Economy Seminar Series\nTopics: Law\, Polit
- ics\, Policy\nDetails: https://talks.cam.ac.uk/talk/index/273723/\nSpeaker
- : -Professor Riccardo Crescenzi \n Talk Title: tbc\n Time: 18:00 -19:30 \n
-  Location: Ramsden room\, St Catharine's College \n The seminar series is 
- supported by the Cambridge Political Economy Society and the Economics and
-  Policy Group at the Cambridge Judge Business School. \n\n Talk Overview: 
- tbc\n\n Speaker Overview: \n Riccardo Crescenzi is a Professor of Economic
-  Geography at the London School of Economics and Political Science (LSE)\,
-  UK. He has been a European Research Council (ERC) grant holder\, leading 
- a major five-year research project on foreign direct investment (FDI)\, gl
- obal value chains (GVCs) and their territorial impacts across the globe. H
- e is currently the LSE Principal Investigator of a large collaborative res
- earch project funded by Horizon Europe and UK Research and Innovation (UKR
- I) on inequalities in the era of global megatrends.
-END:VEVENT
-BEGIN:VEVENT
 UID:jbs-eei-the-behavioural-economics-of-social-media-bans@cambridge-events
-DTSTAMP:20261204T133351Z
+DTSTAMP:20261204T193109Z
 DTSTART;TZID=Europe/London:20270128T123000
 DTEND;TZID=Europe/London:20270128T140000
 SUMMARY:The behavioural economics of social media bans
@@ -123,7 +60,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:centre-chinas-ai-governance-political-narratives-and-geopolitical-ambit
  ions@cambridge-events
-DTSTAMP:20261204T133351Z
+DTSTAMP:20261204T193109Z
 DTSTART;TZID=Europe/London:20270128T140000
 DTEND;TZID=Europe/London:20270128T153000
 SUMMARY:China’s AI governance: Political narratives and geopolitical ambi
@@ -138,7 +75,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jbs-storytelling-and-behavioural-change-in-the-age-of-ai@cambridge-even
  ts
-DTSTAMP:20261204T133351Z
+DTSTAMP:20261204T193109Z
 DTSTART;TZID=Europe/London:20270225T164500
 DTEND;TZID=Europe/London:20270225T180000
 SUMMARY:Storytelling and behavioural change in the age of AI
@@ -151,30 +88,5 @@ DESCRIPTION:El-Erian Institute of Behavioural Economics and Policy events O
  /storytelling-and-behavioural-change-in-the-age-of-ai/\nNo sign-up needed\
  nJoin Pascal Wiscour-Conter to review storytelling\, trust and behavioural
   change in a shifting\, AI-driven world.
-END:VEVENT
-BEGIN:VEVENT
-UID:talks-274399@cambridge-events
-DTSTAMP:20261204T133351Z
-DTSTART;TZID=Europe/London:20270304T090000
-DTEND;TZID=Europe/London:20270304T123000
-SUMMARY:Writing Policy Impact into Funding Applications
-LOCATION:West Hub\, JJ Thomson Ave\, Cambridge CB3 0US
-URL:https://talks.cam.ac.uk/talk/index/274399/
-CATEGORIES:Policy,Rights & Justice
-DESCRIPTION:Speaker: CSaP\nCambridge Reproduction\nTopics: Policy\, Rights 
- & Justice\nDetails: https://talks.cam.ac.uk/talk/index/274399/\nA workshop
-  from CSaP and Cambridge Reproduction\n Join the Centre for Science and Po
- licy (CSaP) and Cambridge Reproduction's Policy and Reproductive Justice T
- heme for an interactive workshop exploring how researchers can identify\, 
- develop and communicate the policy relevance of their work.\n Funders incr
- easingly expect researchers to demonstrate how their research may inform p
- olicy\, influence practice\, or contribute to societal outcomes. This work
- shop will help participants understand what policy impact looks like in pr
- actice and how to effectively articulate policy pathways and outcomes with
- in funding applications.\n Through practical examples\, case studies and i
- nteractive discussion\, participants will explore approaches to policy eng
- agement\, learn how research can contribute to policy development\, and ga
- in tools for incorporating policy impact into project design from the outs
- et.\n The wor
 END:VEVENT
 END:VCALENDAR
