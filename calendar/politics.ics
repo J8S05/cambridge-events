@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:talks-273463@cambridge-events
-DTSTAMP:20261204T074013Z
+DTSTAMP:20261204T133351Z
 DTSTART;TZID=Europe/London:20261203T171500
 DTEND;TZID=Europe/London:20261203T190000
 SUMMARY:Financing Foreign Policy: UK Government–Bank Relations During the
@@ -50,7 +50,7 @@ DESCRIPTION:Speaker: Catherine Lefevre\, Glasgow\nCore Seminar in Economic
 END:VEVENT
 BEGIN:VEVENT
 UID:elab-6b087f41842ab15edaff34f1@cambridge-events
-DTSTAMP:20261204T074013Z
+DTSTAMP:20261204T133351Z
 DTSTART;TZID=Europe/London:20261210T173000
 DTEND;TZID=Europe/London:20261210T183000
 SUMMARY:Food Security and Innovation with Henry Dimbleby (Co-Founder of LEO
@@ -69,7 +69,7 @@ DESCRIPTION:King's Entrepreneurship Lab (King's E-Lab)\nTopics: Politics\,
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-274394@cambridge-events
-DTSTAMP:20261204T074013Z
+DTSTAMP:20261204T133351Z
 DTSTART;TZID=Europe/London:20270114T141500
 DTEND;TZID=Europe/London:20270114T150000
 SUMMARY:Working with Government and Policy Makers
@@ -82,7 +82,7 @@ DESCRIPTION:Speaker: Julia Gog (University of Cambridge)\nIsaac Newton Inst
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-273723@cambridge-events
-DTSTAMP:20261204T074013Z
+DTSTAMP:20261204T133351Z
 DTSTART;TZID=Europe/London:20270120T180000
 DTEND;TZID=Europe/London:20270120T193000
 SUMMARY:St Catharine's Political Economy Seminar -Professor Riccardo Cresce
@@ -107,8 +107,23 @@ DESCRIPTION:Speaker: Professor Riccardo Crescenzi \, London School of Econo
  I) on inequalities in the era of global megatrends.
 END:VEVENT
 BEGIN:VEVENT
+UID:centre-chinas-ai-governance-political-narratives-and-geopolitical-ambit
+ ions@cambridge-events
+DTSTAMP:20261204T133351Z
+DTSTART;TZID=Europe/London:20270128T140000
+DTEND;TZID=Europe/London:20270128T153000
+SUMMARY:China’s AI governance: Political narratives and geopolitical ambi
+ tions
+URL:https://www.cfg.cam.ac.uk/events/chinas-ai-governance-political-narrati
+ ves-and-geopolitical-ambitions/
+CATEGORIES:Politics,International,Policy
+DESCRIPTION:Centre for Geopolitics\nTopics: Politics\, International\, Poli
+ cy\nDetails: https://www.cfg.cam.ac.uk/events/chinas-ai-governance-politic
+ al-narratives-and-geopolitical-ambitions/
+END:VEVENT
+BEGIN:VEVENT
 UID:talks-273737@cambridge-events
-DTSTAMP:20261204T074013Z
+DTSTAMP:20261204T133351Z
 DTSTART;TZID=Europe/London:20270209T180000
 DTEND;TZID=Europe/London:20270209T193000
 SUMMARY:St Catharine's Political Economy Seminar - Professor Andrés Rodrí
@@ -136,7 +151,7 @@ DESCRIPTION:Speaker: Professor Andrés Rodríguez-Pose\, London School of E
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-273981@cambridge-events
-DTSTAMP:20261204T074013Z
+DTSTAMP:20261204T133351Z
 DTSTART;TZID=Europe/London:20270216T163000
 DTEND;TZID=Europe/London:20270216T180000
 SUMMARY:The Salmon Industry in Alaska and Corporate Colonialism: Two Histor
@@ -150,7 +165,7 @@ DESCRIPTION:Speaker: Maximilien Zahnd (Law\, University of Warwick)\nScott
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-273872@cambridge-events
-DTSTAMP:20261204T074013Z
+DTSTAMP:20261204T133351Z
 DTSTART;TZID=Europe/London:20270309T160000
 DTEND;TZID=Europe/London:20270309T180000
 SUMMARY:Cold War - hot heritage? Making sense of the Cold War in the High N
