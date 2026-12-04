@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:jbs-pitch-judge-1-winter-2027@cambridge-events
-DTSTAMP:20261204T024301Z
+DTSTAMP:20261204T074013Z
 DTSTART;TZID=Europe/London:20270114T160000
 DTEND;TZID=Europe/London:20270114T173000
 SUMMARY:Pitch @ Judge #1 – Winter 2027
@@ -39,7 +39,7 @@ DESCRIPTION:Accelerate Cambridge On-campus events\nTopics: Law\, Entreprene
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-273975@cambridge-events
-DTSTAMP:20261204T024301Z
+DTSTAMP:20261204T074013Z
 DTSTART;TZID=Europe/London:20270119T140000
 DTEND;TZID=Europe/London:20270119T150000
 SUMMARY:Counterfeit Procedure: How 'Digital Arrest' Fraud Simulates the Sta
@@ -65,8 +65,34 @@ DESCRIPTION:Speaker: Shakti Avasthy\, Indian Police Service\nComputer Labor
  erifying. Drawing on one case reconstructed from the 
 END:VEVENT
 BEGIN:VEVENT
+UID:talks-273723@cambridge-events
+DTSTAMP:20261204T074013Z
+DTSTART;TZID=Europe/London:20270120T180000
+DTEND;TZID=Europe/London:20270120T193000
+SUMMARY:St Catharine's Political Economy Seminar -Professor Riccardo Cresce
+ nzi - Title tbc
+LOCATION:The Ramsden Room\, St Catharine's College
+URL:https://talks.cam.ac.uk/talk/index/273723/
+CATEGORIES:Law,Politics,Policy
+DESCRIPTION:Speaker: Professor Riccardo Crescenzi \, London School of Econo
+ mics\nSt Catharine's Political Economy Seminar Series\nTopics: Law\, Polit
+ ics\, Policy\nDetails: https://talks.cam.ac.uk/talk/index/273723/\nSpeaker
+ : -Professor Riccardo Crescenzi \n Talk Title: tbc\n Time: 18:00 -19:30 \n
+  Location: Ramsden room\, St Catharine's College \n The seminar series is 
+ supported by the Cambridge Political Economy Society and the Economics and
+  Policy Group at the Cambridge Judge Business School. \n\n Talk Overview: 
+ tbc\n\n Speaker Overview: \n Riccardo Crescenzi is a Professor of Economic
+  Geography at the London School of Economics and Political Science (LSE)\,
+  UK. He has been a European Research Council (ERC) grant holder\, leading 
+ a major five-year research project on foreign direct investment (FDI)\, gl
+ obal value chains (GVCs) and their territorial impacts across the globe. H
+ e is currently the LSE Principal Investigator of a large collaborative res
+ earch project funded by Horizon Europe and UK Research and Innovation (UKR
+ I) on inequalities in the era of global megatrends.
+END:VEVENT
+BEGIN:VEVENT
 UID:jbs-pitch-judge-2-winter-2027@cambridge-events
-DTSTAMP:20261204T024301Z
+DTSTAMP:20261204T074013Z
 DTSTART;TZID=Europe/London:20270128T160000
 DTEND;TZID=Europe/London:20270128T173000
 SUMMARY:Pitch @ Judge #2 – Winter 2027
@@ -79,7 +105,7 @@ DESCRIPTION:Accelerate Cambridge On-campus events\nTopics: Law\, Entreprene
 END:VEVENT
 BEGIN:VEVENT
 UID:jbs-pitch-judge-3-winter-2027@cambridge-events
-DTSTAMP:20261204T024301Z
+DTSTAMP:20261204T074013Z
 DTSTART;TZID=Europe/London:20270211T160000
 DTEND;TZID=Europe/London:20270211T173000
 SUMMARY:Pitch @ Judge #3 – Winter 2027
@@ -92,7 +118,7 @@ DESCRIPTION:Accelerate Cambridge On-campus events\nTopics: Law\, Entreprene
 END:VEVENT
 BEGIN:VEVENT
 UID:jbs-pitch-judge-4-winter-2027@cambridge-events
-DTSTAMP:20261204T024301Z
+DTSTAMP:20261204T074013Z
 DTSTART;TZID=Europe/London:20270225T160000
 DTEND;TZID=Europe/London:20270225T173000
 SUMMARY:Pitch @ Judge #4 – Winter 2027
@@ -105,7 +131,7 @@ DESCRIPTION:Accelerate Cambridge On-campus events\nTopics: Law\, Entreprene
 END:VEVENT
 BEGIN:VEVENT
 UID:jbs-pitch-judge-5-winter-2027@cambridge-events
-DTSTAMP:20261204T024301Z
+DTSTAMP:20261204T074013Z
 DTSTART;TZID=Europe/London:20270311T160000
 DTEND;TZID=Europe/London:20270311T173000
 SUMMARY:Pitch @ Judge #5 – Winter 2027

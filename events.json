@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T02:43",
+ "generated": "2026-12-04T07:40",
  "topics": [
   "Law",
   "Politics",
@@ -20,25 +20,25 @@
    "ok": true,
    "count": 3
   },
-  "Cambridge Enterprise": {
+  "EA Cambridge": {
    "ok": true,
    "count": 1
-  },
-  "Faculty of Law": {
-   "ok": true,
-   "count": 0
   },
   "POLIS (Politics & International Studies)": {
    "ok": true,
    "count": 0
   },
-  "Institute of Criminology": {
+  "Faculty of Law": {
    "ok": true,
    "count": 0
   },
-  "EA Cambridge": {
+  "Cambridge Enterprise": {
    "ok": true,
    "count": 1
+  },
+  "Institute of Criminology": {
+   "ok": true,
+   "count": 0
   },
   "Judge Business School": {
    "ok": true,
@@ -63,10 +63,36 @@
   },
   "talks.cam": {
    "ok": true,
-   "count": 3
+   "count": 8
   }
  },
  "events": [
+  {
+   "id": "talks-273463",
+   "title": "Financing Foreign Policy: UK Government–Bank Relations During the Development of the 1981–2 Sovereign Debt Crisis in Poland, Romania and Hungary",
+   "start": "2026-12-03T17:15",
+   "end": "2026-12-03T19:00",
+   "allDay": false,
+   "venue": "Lightfoot Room - St John's College",
+   "speaker": "Catherine Lefevre, Glasgow",
+   "organiser": "A. Erickson",
+   "series": "Core Seminar in Economic and Social History",
+   "description": "This talk demonstrates how UK banks helped finance the UK’s foreign policy toward Central and Eastern European (CEE) during the Cold War with the support and encouragement of the UK government. It examines the relationship between the UK government, UK banks and the Bank of England during the development of the CEE sovereign debt crisis in Poland, Romania and Hungary and shows that UK banks played a key role in the development of East–West relations during the Cold War through actively developing business ties with CEE countries which the UK government saw as an opportunity to further its foreign policy goals in the region.",
+   "url": "https://talks.cam.ac.uk/talk/index/273463/",
+   "source": "talks.cam: Core Seminar in Economic and Social History",
+   "sourceGroup": "talks.cam",
+   "booking": null,
+   "topics": [
+    "Politics",
+    "International",
+    "Policy"
+   ],
+   "alsoListed": [],
+   "access": "",
+   "accessNote": "",
+   "highlight": false,
+   "highlightWhy": []
+  },
   {
    "id": "ce-from-research-to-resonance-turning-ideas-into-ventures",
    "title": "From Research to Resonance: Turning Ideas into Ventures",
@@ -262,6 +288,31 @@
    "highlightWhy": []
   },
   {
+   "id": "talks-274394",
+   "title": "Working with Government and Policy Makers",
+   "start": "2027-01-14T14:15",
+   "end": "2027-01-14T15:00",
+   "allDay": false,
+   "venue": "Seminar Room 1, Newton Institute",
+   "speaker": "Julia Gog (University of Cambridge)",
+   "organiser": "Robert Barczyk",
+   "series": "Isaac Newton Institute Seminar Series",
+   "description": "",
+   "url": "https://talks.cam.ac.uk/talk/index/274394/",
+   "source": "talks.cam: Isaac Newton Institute Seminar Series",
+   "sourceGroup": "talks.cam",
+   "booking": null,
+   "topics": [
+    "Politics",
+    "Policy"
+   ],
+   "alsoListed": [],
+   "access": "",
+   "accessNote": "",
+   "highlight": false,
+   "highlightWhy": []
+  },
+  {
    "id": "jbs-pitch-judge-1-winter-2027",
    "title": "Pitch @ Judge #1 – Winter 2027",
    "start": "2027-01-14T16:00",
@@ -312,6 +363,32 @@
    "highlightWhy": []
   },
   {
+   "id": "talks-273723",
+   "title": "St Catharine's Political Economy Seminar -Professor Riccardo Crescenzi - Title tbc",
+   "start": "2027-01-20T18:00",
+   "end": "2027-01-20T19:30",
+   "allDay": false,
+   "venue": "The Ramsden Room, St Catharine's College",
+   "speaker": "Professor Riccardo Crescenzi , London School of Economics",
+   "organiser": "Philippa Millerchip",
+   "series": "St Catharine's Political Economy Seminar Series",
+   "description": "Speaker: -Professor Riccardo Crescenzi \n Talk Title: tbc\n Time: 18:00 -19:30 \n Location: Ramsden room, St Catharine's College \n The seminar series is supported by the Cambridge Political Economy Society and the Economics and Policy Group at the Cambridge Judge Business School. \n\n Talk Overview: tbc\n\n Speaker Overview: \n Riccardo Crescenzi is a Professor of Economic Geography at the London School of Economics and Political Science (LSE), UK. He has been a European Research Council (ERC) grant holder, leading a major five-year research project on foreign direct investment (FDI), global value chains (GVCs) and their territorial impacts across the globe. He is currently the LSE Principal Investigator of a large collaborative research project funded by Horizon Europe and UK Research and Innovation (UKRI) on inequalities in the era of global megatrends.",
+   "url": "https://talks.cam.ac.uk/talk/index/273723/",
+   "source": "talks.cam: St Catharine's Political Economy Seminar Series",
+   "sourceGroup": "talks.cam",
+   "booking": null,
+   "topics": [
+    "Law",
+    "Politics",
+    "Policy"
+   ],
+   "alsoListed": [],
+   "access": "",
+   "accessNote": "",
+   "highlight": false,
+   "highlightWhy": []
+  },
+  {
    "id": "jbs-eei-the-behavioural-economics-of-social-media-bans",
    "title": "The behavioural economics of social media bans",
    "start": "2027-01-28T12:30",
@@ -353,6 +430,30 @@
    "topics": [
     "Law",
     "Entrepreneurship"
+   ],
+   "alsoListed": [],
+   "access": "",
+   "accessNote": "",
+   "highlight": false,
+   "highlightWhy": []
+  },
+  {
+   "id": "talks-273737",
+   "title": "St Catharine's Political Economy Seminar - Professor Andrés Rodríguez-Pose  -The two geographies of artificial intelligence: AI invention, AI use and regional economic performance in Europe- title tbc",
+   "start": "2027-02-09T18:00",
+   "end": "2027-02-09T19:30",
+   "allDay": false,
+   "venue": "The Ramsden Room, St Catharine's College",
+   "speaker": "Professor Andrés Rodríguez-Pose, London School of Economics",
+   "organiser": "Philippa Millerchip",
+   "series": "St Catharine's Political Economy Seminar Series",
+   "description": "Speaker: Professor Andrés Rodríguez-Pose\n Talk Title: The two geographies of artificial intelligence: AI invention, AI use and regional economic performance in Europe\n Time: 18:00 -19:30 \n Location: Ramsden room, St Catharine's College \n The seminar series is supported by the Cambridge Political Economy Society and the Economics and Policy Group at the Cambridge Judge Business School. \n\n Talk Overview: :\n Artificial intelligence (AI) is expected to raise economic performance. Much less is known about where in Europe its economic returns land. This article distinguishes between AI invention —the creation of new AI technologies— and AI use —their deployment in production— and asks which of the two is associated with regional economic performance. AI invention is measured through AI patent applications and AI use through AI labor demand, the number of AI-skill mentions per 1,000 online job advertisements, drawn from Cedefop’s Skills-OVATE data and validated against firm-level adoption. Because hiring and growth are jointly determined, regional AI labor demand is instrumented with a shift-share prediction based on pre-period industrial structure and national trends in AI hiring by sector. Estimates for 191 European NUTS-2 regions over 2022–2024 reveal a clear asymmetry. Regions with higher AI labor demand grew faster in GDP per capita and labor productivity, with no detectable change in employment. AI patenting shows no association with growth. The two geographies barely overlap:",
+   "url": "https://talks.cam.ac.uk/talk/index/273737/",
+   "source": "talks.cam: St Catharine's Political Economy Seminar Series",
+   "sourceGroup": "talks.cam",
+   "booking": null,
+   "topics": [
+    "Politics"
    ],
    "alsoListed": [],
    "access": "",
@@ -485,6 +586,31 @@
    "highlightWhy": [
     "Senior figure speaking (CEO)"
    ]
+  },
+  {
+   "id": "talks-274399",
+   "title": "Writing Policy Impact into Funding Applications",
+   "start": "2027-03-04T09:00",
+   "end": "2027-03-04T12:30",
+   "allDay": false,
+   "venue": "West Hub, JJ Thomson Ave, Cambridge CB3 0US",
+   "speaker": "CSaP",
+   "organiser": "Tamsin Smyth",
+   "series": "Cambridge Reproduction",
+   "description": "A workshop from CSaP and Cambridge Reproduction\n Join the Centre for Science and Policy (CSaP) and Cambridge Reproduction's Policy and Reproductive Justice Theme for an interactive workshop exploring how researchers can identify, develop and communicate the policy relevance of their work.\n Funders increasingly expect researchers to demonstrate how their research may inform policy, influence practice, or contribute to societal outcomes. This workshop will help participants understand what policy impact looks like in practice and how to effectively articulate policy pathways and outcomes within funding applications.\n Through practical examples, case studies and interactive discussion, participants will explore approaches to policy engagement, learn how research can contribute to policy development, and gain tools for incorporating policy impact into project design from the outset.\n The workshop will cover: \n Understanding policy impact and why it matters to funders\n Identifying relevant policy audiences, stakeholders and opportunities for engagement\n Developing realistic and credible pathways to policy outcomes\n Articulating policy relevance and impact effectively in grant applications\n Learning from examples of successful policy engagement in reproductive research and beyond\n The session is open to researchers at all career stages and from all disciplines, from those new to policy engagement to those looking to strengthen the policy dimensions of their funding applications and",
+   "url": "https://talks.cam.ac.uk/talk/index/274399/",
+   "source": "talks.cam: Cambridge Reproduction",
+   "sourceGroup": "talks.cam",
+   "booking": null,
+   "topics": [
+    "Policy",
+    "Rights & Justice"
+   ],
+   "alsoListed": [],
+   "access": "",
+   "accessNote": "",
+   "highlight": false,
+   "highlightWhy": []
   },
   {
    "id": "jbs-frontier-tech-female-founders-day",
