@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T20:09",
+ "generated": "2026-12-04T02:43",
  "topics": [
   "Law",
   "Politics",
@@ -16,41 +16,41 @@
    "ok": true,
    "count": 0
   },
-  "EA Cambridge": {
+  "King's E-Lab": {
    "ok": true,
-   "count": 1
+   "count": 3
   },
   "Cambridge Enterprise": {
    "ok": true,
    "count": 1
   },
-  "Institute of Criminology": {
+  "Faculty of Law": {
    "ok": true,
    "count": 0
-  },
-  "King's E-Lab": {
-   "ok": true,
-   "count": 3
   },
   "POLIS (Politics & International Studies)": {
    "ok": true,
    "count": 0
   },
+  "Institute of Criminology": {
+   "ok": true,
+   "count": 0
+  },
+  "EA Cambridge": {
+   "ok": true,
+   "count": 1
+  },
   "Judge Business School": {
    "ok": true,
    "count": 9
   },
-  "Faculty of Law": {
+  "Centre of Governance and Human Rights (CGHR)": {
    "ok": true,
    "count": 0
   },
   "Centre for Geopolitics": {
    "ok": true,
    "count": 3
-  },
-  "Centre of Governance and Human Rights (CGHR)": {
-   "ok": true,
-   "count": 1
   },
   "Bennett": {
    "ok": true,
@@ -63,135 +63,10 @@
   },
   "talks.cam": {
    "ok": true,
-   "count": 11
+   "count": 3
   }
  },
  "events": [
-  {
-   "id": "talks-274462",
-   "title": "Climate Diplomacy",
-   "start": "2026-12-02T13:00",
-   "end": "2026-12-02T14:00",
-   "allDay": false,
-   "venue": "Lecture Room 4, Department of Engineering",
-   "speaker": "Tom Pravda",
-   "organiser": "Calum Steer",
-   "series": "Centre for Climate Repair",
-   "description": "Former UK diplomat, Tom Pravda, on how to navigate the tricky terrain of engaging governments and activists on climate repair, and the far less tricky task of engaging the general public.\n\n Tom Pravda is a former Senior UK Diplomat, specialising in international security. His roles included overseeing UK policies on Iran, Syria, COVID vaccines, Climate Security, and countering the Islamic State. He has consulted for a range of public and private sector clients including the UN, US Government and Oxford Analytica. He has founded and led a number of international NGOs, including the world’s largest campaigning group, Avaaz.org. He left government to set up Climate Hub, which works to improve the management of climate risk.",
-   "url": "https://talks.cam.ac.uk/talk/index/274462/",
-   "source": "talks.cam: Centre for Climate Repair",
-   "sourceGroup": "talks.cam",
-   "booking": null,
-   "topics": [
-    "Politics",
-    "International"
-   ],
-   "alsoListed": [],
-   "access": "",
-   "accessNote": "",
-   "highlight": false,
-   "highlightWhy": []
-  },
-  {
-   "id": "talks-273144",
-   "title": "Institute of Criminology - Professor Andreas von Hirsch Memorial Event",
-   "start": "2026-12-02T17:00",
-   "end": "2026-12-02T19:00",
-   "allDay": false,
-   "venue": "Institute of Criminology, Sidgwick Site, Cambridge CB3 9DA and online",
-   "speaker": "Institute of Criminology",
-   "organiser": "Anna Quenby",
-   "series": "Institute of Criminology",
-   "description": "This event is part of the Institute of Criminology's Public Guest Seminar Series for Michaelmas Term 2026. A drinks reception follows the talk. These events are free and everyone is welcome. Please register to attend either in-person or online by clicking the link at the bottom of this page. \n About In Memoriam Andreas von Hirsch (1934-2026) \n The Institute of Criminology is indebted to Andreas von Hirsch in many and profound ways. We will mention just three. First, because he was a valued member of the Institute for many years; second because he was an extraordinarily generous benefactor; and third because he was a towering intellectual figure in his own right. He was a pioneering force in taking seriously the connections between criminology and related fields – and both criminology and those other fields are much enriched by the interdisciplinary relationships his work contributed so decisively to emphasise. His work at the helm of the Committee for the Study of Incarceration (1976) continues to reward rereading – so much so that another workshop devoted to Doing Justice (the final “Report” of that Committee) is planned for 3-4 December (and had been planned before news of his passing reached its organizers). “Justice matters”, von Hirsch emphasised throughout his career: and it is a matter of justice – but also of immense gratitude – that we honour him with this memorial. \n\n Speakers \n Professor Andrew Ashworth, QC \n Emeritus Vinerian Professor of English Law and Emeritus ",
-   "url": "https://talks.cam.ac.uk/talk/index/273144/",
-   "source": "talks.cam: Institute of Criminology",
-   "sourceGroup": "talks.cam",
-   "booking": null,
-   "topics": [
-    "Criminology"
-   ],
-   "alsoListed": [],
-   "access": "register",
-   "accessNote": "Please register to attend either in-person or online by clicking the link at the bottom of this page.",
-   "highlight": false,
-   "highlightWhy": []
-  },
-  {
-   "id": "centre-understanding-refusing-finding-inspiration-towards-a-living-critique-of-domination",
-   "title": "Understanding, Refusing, Finding Inspiration: Towards a Living Critique of Domination",
-   "start": "2026-12-02T17:00",
-   "end": "2026-12-02T18:30",
-   "allDay": false,
-   "venue": "Room SG2, Alison Richard Building, 7 West Road, Cambridge, CB3 9DP",
-   "speaker": "",
-   "organiser": "Centre of Governance and Human Rights (CGHR)",
-   "series": "",
-   "description": "In this talk, Martin Breaugh proposes a “living critique of domination” grounded in three gestures for radically rethinking politics and rediscovering emancipatory horizons.",
-   "url": "https://www.cghr.polis.cam.ac.uk/events/understanding-refusing-finding-inspiration-towards-a-living-critique-of-domination/",
-   "source": "Centre of Governance and Human Rights (CGHR)",
-   "sourceGroup": "Research centre",
-   "booking": "https://ctrp-cghr-martin-breaugh.eventbrite.co.uk",
-   "topics": [
-    "Rights & Justice",
-    "Politics"
-   ],
-   "alsoListed": [],
-   "access": "register",
-   "accessNote": "",
-   "highlight": false,
-   "highlightWhy": []
-  },
-  {
-   "id": "talks-273722",
-   "title": "St Catharine's Political Economy Seminar - Professor Shailaja Fennell - Revisiting Economic Security: an investigation of concepts and measures for the present day",
-   "start": "2026-12-02T18:00",
-   "end": "2026-12-02T19:30",
-   "allDay": false,
-   "venue": "The Ramsden Room, St Catharine's College",
-   "speaker": "Professor Shailaja Fennell, Uiversity of Cambridge",
-   "organiser": "Philippa Millerchip",
-   "series": "St Catharine's Political Economy Seminar Series",
-   "description": "Speaker: Professor Shailaja Fennell\n Talk Title: Revisiting Economic Security: an investigation of concepts and measures for the present day\n Time: 18:00 -19:30 \n Location: Ramsden room, St Catharine's College \n The seminar series is supported by the Cambridge Political Economy Society and the Economics and Policy Group at the Cambridge Judge Business School. \n\n Speaker Overview: \n Shailaja Fennell is Professor of Economic Security and Resilience in the Department of Land Economy. She obtained her B.A, M. A. and M.Phil. in Economics from Delhi University, before coming to the University of Cambridge to obtain another M.Phil. and then her PhD. in Economics at the Faculty of Economics. She is a fellow of Jesus College, and also Director of the Centre of South Asian Studies.",
-   "url": "https://talks.cam.ac.uk/talk/index/273722/",
-   "source": "talks.cam: St Catharine's Political Economy Seminar Series",
-   "sourceGroup": "talks.cam",
-   "booking": null,
-   "topics": [
-    "Politics",
-    "International"
-   ],
-   "alsoListed": [],
-   "access": "",
-   "accessNote": "",
-   "highlight": false,
-   "highlightWhy": []
-  },
-  {
-   "id": "talks-273463",
-   "title": "Financing Foreign Policy: UK Government–Bank Relations During the Development of the 1981–2 Sovereign Debt Crisis in Poland, Romania and Hungary",
-   "start": "2026-12-03T17:15",
-   "end": "2026-12-03T19:00",
-   "allDay": false,
-   "venue": "Lightfoot Room - St John's College",
-   "speaker": "Catherine Lefevre, Glasgow",
-   "organiser": "A. Erickson",
-   "series": "Core Seminar in Economic and Social History",
-   "description": "This talk demonstrates how UK banks helped finance the UK’s foreign policy toward Central and Eastern European (CEE) during the Cold War with the support and encouragement of the UK government. It examines the relationship between the UK government, UK banks and the Bank of England during the development of the CEE sovereign debt crisis in Poland, Romania and Hungary and shows that UK banks played a key role in the development of East–West relations during the Cold War through actively developing business ties with CEE countries which the UK government saw as an opportunity to further its foreign policy goals in the region.",
-   "url": "https://talks.cam.ac.uk/talk/index/273463/",
-   "source": "talks.cam: Core Seminar in Economic and Social History",
-   "sourceGroup": "talks.cam",
-   "booking": null,
-   "topics": [
-    "Politics",
-    "International",
-    "Policy"
-   ],
-   "alsoListed": [],
-   "access": "",
-   "accessNote": "",
-   "highlight": false,
-   "highlightWhy": []
-  },
   {
    "id": "ce-from-research-to-resonance-turning-ideas-into-ventures",
    "title": "From Research to Resonance: Turning Ideas into Ventures",
@@ -387,31 +262,6 @@
    "highlightWhy": []
   },
   {
-   "id": "talks-274394",
-   "title": "Working with Government and Policy Makers",
-   "start": "2027-01-14T14:15",
-   "end": "2027-01-14T15:00",
-   "allDay": false,
-   "venue": "Seminar Room 1, Newton Institute",
-   "speaker": "Julia Gog (University of Cambridge)",
-   "organiser": "Robert Barczyk",
-   "series": "Isaac Newton Institute Seminar Series",
-   "description": "",
-   "url": "https://talks.cam.ac.uk/talk/index/274394/",
-   "source": "talks.cam: Isaac Newton Institute Seminar Series",
-   "sourceGroup": "talks.cam",
-   "booking": null,
-   "topics": [
-    "Politics",
-    "Policy"
-   ],
-   "alsoListed": [],
-   "access": "",
-   "accessNote": "",
-   "highlight": false,
-   "highlightWhy": []
-  },
-  {
    "id": "jbs-pitch-judge-1-winter-2027",
    "title": "Pitch @ Judge #1 – Winter 2027",
    "start": "2027-01-14T16:00",
@@ -454,32 +304,6 @@
    "topics": [
     "Law",
     "International"
-   ],
-   "alsoListed": [],
-   "access": "",
-   "accessNote": "",
-   "highlight": false,
-   "highlightWhy": []
-  },
-  {
-   "id": "talks-273723",
-   "title": "St Catharine's Political Economy Seminar -Professor Riccardo Crescenzi - Title tbc",
-   "start": "2027-01-20T18:00",
-   "end": "2027-01-20T19:30",
-   "allDay": false,
-   "venue": "The Ramsden Room, St Catharine's College",
-   "speaker": "Professor Riccardo Crescenzi , London School of Economics",
-   "organiser": "Philippa Millerchip",
-   "series": "St Catharine's Political Economy Seminar Series",
-   "description": "Speaker: -Professor Riccardo Crescenzi \n Talk Title: tbc\n Time: 18:00 -19:30 \n Location: Ramsden room, St Catharine's College \n The seminar series is supported by the Cambridge Political Economy Society and the Economics and Policy Group at the Cambridge Judge Business School. \n\n Talk Overview: tbc\n\n Speaker Overview: \n Riccardo Crescenzi is a Professor of Economic Geography at the London School of Economics and Political Science (LSE), UK. He has been a European Research Council (ERC) grant holder, leading a major five-year research project on foreign direct investment (FDI), global value chains (GVCs) and their territorial impacts across the globe. He is currently the LSE Principal Investigator of a large collaborative research project funded by Horizon Europe and UK Research and Innovation (UKRI) on inequalities in the era of global megatrends.",
-   "url": "https://talks.cam.ac.uk/talk/index/273723/",
-   "source": "talks.cam: St Catharine's Political Economy Seminar Series",
-   "sourceGroup": "talks.cam",
-   "booking": null,
-   "topics": [
-    "Law",
-    "Politics",
-    "Policy"
    ],
    "alsoListed": [],
    "access": "",
@@ -537,30 +361,6 @@
    "highlightWhy": []
   },
   {
-   "id": "talks-273737",
-   "title": "St Catharine's Political Economy Seminar - Professor Andrés Rodríguez-Pose  -The two geographies of artificial intelligence: AI invention, AI use and regional economic performance in Europe- title tbc",
-   "start": "2027-02-09T18:00",
-   "end": "2027-02-09T19:30",
-   "allDay": false,
-   "venue": "The Ramsden Room, St Catharine's College",
-   "speaker": "Professor Andrés Rodríguez-Pose, London School of Economics",
-   "organiser": "Philippa Millerchip",
-   "series": "St Catharine's Political Economy Seminar Series",
-   "description": "Speaker: Professor Andrés Rodríguez-Pose\n Talk Title: The two geographies of artificial intelligence: AI invention, AI use and regional economic performance in Europe\n Time: 18:00 -19:30 \n Location: Ramsden room, St Catharine's College \n The seminar series is supported by the Cambridge Political Economy Society and the Economics and Policy Group at the Cambridge Judge Business School. \n\n Talk Overview: :\n Artificial intelligence (AI) is expected to raise economic performance. Much less is known about where in Europe its economic returns land. This article distinguishes between AI invention —the creation of new AI technologies— and AI use —their deployment in production— and asks which of the two is associated with regional economic performance. AI invention is measured through AI patent applications and AI use through AI labor demand, the number of AI-skill mentions per 1,000 online job advertisements, drawn from Cedefop’s Skills-OVATE data and validated against firm-level adoption. Because hiring and growth are jointly determined, regional AI labor demand is instrumented with a shift-share prediction based on pre-period industrial structure and national trends in AI hiring by sector. Estimates for 191 European NUTS-2 regions over 2022–2024 reveal a clear asymmetry. Regions with higher AI labor demand grew faster in GDP per capita and labor productivity, with no detectable change in employment. AI patenting shows no association with growth. The two geographies barely overlap:",
-   "url": "https://talks.cam.ac.uk/talk/index/273737/",
-   "source": "talks.cam: St Catharine's Political Economy Seminar Series",
-   "sourceGroup": "talks.cam",
-   "booking": null,
-   "topics": [
-    "Politics"
-   ],
-   "alsoListed": [],
-   "access": "",
-   "accessNote": "",
-   "highlight": false,
-   "highlightWhy": []
-  },
-  {
    "id": "jbs-pitch-judge-3-winter-2027",
    "title": "Pitch @ Judge #3 – Winter 2027",
    "start": "2027-02-11T16:00",
@@ -579,12 +379,7 @@
     "Law",
     "Entrepreneurship"
    ],
-   "alsoListed": [
-    {
-     "source": "Cambridge Judge Business School",
-     "url": "https://www.jbs.cam.ac.uk/events/pitch-judge-3-winter-2027/"
-    }
-   ],
+   "alsoListed": [],
    "access": "",
    "accessNote": "",
    "highlight": false,
@@ -692,31 +487,6 @@
    ]
   },
   {
-   "id": "talks-274399",
-   "title": "Writing Policy Impact into Funding Applications",
-   "start": "2027-03-04T09:00",
-   "end": "2027-03-04T12:30",
-   "allDay": false,
-   "venue": "West Hub, JJ Thomson Ave, Cambridge CB3 0US",
-   "speaker": "CSaP",
-   "organiser": "Tamsin Smyth",
-   "series": "Cambridge Reproduction",
-   "description": "A workshop from CSaP and Cambridge Reproduction\n Join the Centre for Science and Policy (CSaP) and Cambridge Reproduction's Policy and Reproductive Justice Theme for an interactive workshop exploring how researchers can identify, develop and communicate the policy relevance of their work.\n Funders increasingly expect researchers to demonstrate how their research may inform policy, influence practice, or contribute to societal outcomes. This workshop will help participants understand what policy impact looks like in practice and how to effectively articulate policy pathways and outcomes within funding applications.\n Through practical examples, case studies and interactive discussion, participants will explore approaches to policy engagement, learn how research can contribute to policy development, and gain tools for incorporating policy impact into project design from the outset.\n The workshop will cover: \n Understanding policy impact and why it matters to funders\n Identifying relevant policy audiences, stakeholders and opportunities for engagement\n Developing realistic and credible pathways to policy outcomes\n Articulating policy relevance and impact effectively in grant applications\n Learning from examples of successful policy engagement in reproductive research and beyond\n The session is open to researchers at all career stages and from all disciplines, from those new to policy engagement to those looking to strengthen the policy dimensions of their funding applications and",
-   "url": "https://talks.cam.ac.uk/talk/index/274399/",
-   "source": "talks.cam: Cambridge Reproduction",
-   "sourceGroup": "talks.cam",
-   "booking": null,
-   "topics": [
-    "Policy",
-    "Rights & Justice"
-   ],
-   "alsoListed": [],
-   "access": "",
-   "accessNote": "",
-   "highlight": false,
-   "highlightWhy": []
-  },
-  {
    "id": "jbs-frontier-tech-female-founders-day",
    "title": "Frontier Tech Female Founders Day",
    "start": "2027-03-08T08:45",
@@ -758,6 +528,31 @@
    "topics": [
     "Politics",
     "International"
+   ],
+   "alsoListed": [],
+   "access": "",
+   "accessNote": "",
+   "highlight": false,
+   "highlightWhy": []
+  },
+  {
+   "id": "jbs-pitch-judge-5-winter-2027",
+   "title": "Pitch @ Judge #5 – Winter 2027",
+   "start": "2027-03-11T16:00",
+   "end": "2027-03-11T17:30",
+   "allDay": false,
+   "venue": "Cambridge Judge Business School",
+   "speaker": "",
+   "organiser": "Cambridge Judge Business School",
+   "series": "Accelerate Cambridge On-campus events",
+   "description": "Ventures pitching to be confirmed.",
+   "url": "https://www.jbs.cam.ac.uk/events/pitch-judge-5-winter-2027/",
+   "source": "Cambridge Judge Business School",
+   "sourceGroup": "Entrepreneurship",
+   "booking": null,
+   "topics": [
+    "Law",
+    "Entrepreneurship"
    ],
    "alsoListed": [],
    "access": "",

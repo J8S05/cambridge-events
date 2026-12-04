@@ -24,31 +24,4 @@ DTSTART:19701025T020000
 RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:talks-273144@cambridge-events
-DTSTAMP:20261203T200959Z
-DTSTART;TZID=Europe/London:20261202T170000
-DTEND;TZID=Europe/London:20261202T190000
-SUMMARY:Institute of Criminology - Professor Andreas von Hirsch Memorial Ev
- ent
-LOCATION:Institute of Criminology\, Sidgwick Site\, Cambridge CB3 9DA and o
- nline
-URL:https://talks.cam.ac.uk/talk/index/273144/
-CATEGORIES:Criminology
-DESCRIPTION:Speaker: Institute of Criminology\nInstitute of Criminology\nTo
- pics: Criminology\nDetails: https://talks.cam.ac.uk/talk/index/273144/\nSi
- gn-up needed\nThis event is part of the Institute of Criminology's Public 
- Guest Seminar Series for Michaelmas Term 2026. A drinks reception follows 
- the talk. These events are free and everyone is welcome. Please register t
- o attend either in-person or online by clicking the link at the bottom of 
- this page. \n About In Memoriam Andreas von Hirsch (1934-2026) \n The Inst
- itute of Criminology is indebted to Andreas von Hirsch in many and profoun
- d ways. We will mention just three. First\, because he was a valued member
-  of the Institute for many years\; second because he was an extraordinaril
- y generous benefactor\; and third because he was a towering intellectual f
- igure in his own right. He was a pioneering force in taking seriously the 
- connections between criminology and related fields – and both criminolog
- y and those other fields are much enriched by the interdisciplinary relati
- onships his work contributed so d
-END:VEVENT
 END:VCALENDAR

@@ -2,7 +2,7 @@
  {
   "file": "calendar/all.ics",
   "name": "Cambridge Events (all)",
-  "count": 28
+  "count": 20
  },
  {
   "file": "calendar/highlights.ics",
@@ -17,27 +17,27 @@
  {
   "file": "calendar/politics.ics",
   "name": "Cambridge Events: Politics",
-  "count": 10
+  "count": 3
  },
  {
   "file": "calendar/international.ics",
   "name": "Cambridge Events: International",
-  "count": 11
+  "count": 8
  },
  {
   "file": "calendar/policy.ics",
   "name": "Cambridge Events: Policy",
-  "count": 7
+  "count": 3
  },
  {
   "file": "calendar/rights-justice.ics",
   "name": "Cambridge Events: Rights & Justice",
-  "count": 2
+  "count": 0
  },
  {
   "file": "calendar/criminology.ics",
   "name": "Cambridge Events: Criminology",
-  "count": 1
+  "count": 0
  },
  {
   "file": "calendar/political-thought.ics",
@@ -47,7 +47,7 @@
  {
   "file": "calendar/entrepreneurship.ics",
   "name": "Cambridge Events: Entrepreneurship",
-  "count": 9
+  "count": 10
  },
  {
   "file": "calendar/effective-altruism.ics",
