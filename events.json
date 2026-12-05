@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T19:31",
+ "generated": "2026-12-05T01:39",
  "topics": [
   "Law",
   "Politics",
@@ -16,14 +16,6 @@
    "ok": true,
    "count": 0
   },
-  "King's E-Lab": {
-   "ok": true,
-   "count": 3
-  },
-  "Cambridge Enterprise": {
-   "ok": true,
-   "count": 1
-  },
   "EA Cambridge": {
    "ok": true,
    "count": 1
@@ -36,13 +28,21 @@
    "ok": true,
    "count": 0
   },
-  "Faculty of Law": {
+  "Cambridge Enterprise": {
    "ok": true,
-   "count": 0
+   "count": 1
   },
   "Judge Business School": {
    "ok": true,
    "count": 9
+  },
+  "King's E-Lab": {
+   "ok": true,
+   "count": 3
+  },
+  "Faculty of Law": {
+   "ok": true,
+   "count": 0
   },
   "Centre of Governance and Human Rights (CGHR)": {
    "ok": true,
@@ -54,7 +54,7 @@
   },
   "Centre for Geopolitics": {
    "ok": true,
-   "count": 4
+   "count": 3
   },
   "Eventbrite": {
    "ok": true,
@@ -63,7 +63,7 @@
   },
   "talks.cam": {
    "ok": true,
-   "count": 0
+   "count": 7
   }
  },
  "events": [
@@ -88,30 +88,6 @@
    "alsoListed": [],
    "access": "register",
    "accessNote": "To register please email – ahss@enterprise.",
-   "highlight": false,
-   "highlightWhy": []
-  },
-  {
-   "id": "centre-belarus-and-the-baltic-after-2022",
-   "title": "Belarus and the Baltic after 2022",
-   "start": "2026-12-04T17:30",
-   "end": "2026-12-04T19:00",
-   "allDay": false,
-   "venue": "",
-   "speaker": "",
-   "organiser": "Centre for Geopolitics",
-   "series": "",
-   "description": "",
-   "url": "https://www.cfg.cam.ac.uk/events/belarus-and-the-baltic-after-2022/",
-   "source": "Centre for Geopolitics",
-   "sourceGroup": "Research centre",
-   "booking": null,
-   "topics": [
-    "International"
-   ],
-   "alsoListed": [],
-   "access": "",
-   "accessNote": "",
    "highlight": false,
    "highlightWhy": []
   },
@@ -262,6 +238,31 @@
    "highlightWhy": []
   },
   {
+   "id": "talks-274394",
+   "title": "Working with Government and Policy Makers",
+   "start": "2027-01-14T14:15",
+   "end": "2027-01-14T15:00",
+   "allDay": false,
+   "venue": "Seminar Room 1, Newton Institute",
+   "speaker": "Julia Gog (University of Cambridge)",
+   "organiser": "Robert Barczyk",
+   "series": "Isaac Newton Institute Seminar Series",
+   "description": "",
+   "url": "https://talks.cam.ac.uk/talk/index/274394/",
+   "source": "talks.cam: Isaac Newton Institute Seminar Series",
+   "sourceGroup": "talks.cam",
+   "booking": null,
+   "topics": [
+    "Politics",
+    "Policy"
+   ],
+   "alsoListed": [],
+   "access": "",
+   "accessNote": "",
+   "highlight": false,
+   "highlightWhy": []
+  },
+  {
    "id": "jbs-pitch-judge-1-winter-2027",
    "title": "Pitch @ Judge #1 – Winter 2027",
    "start": "2027-01-14T16:00",
@@ -279,6 +280,57 @@
    "topics": [
     "Law",
     "Entrepreneurship"
+   ],
+   "alsoListed": [],
+   "access": "",
+   "accessNote": "",
+   "highlight": false,
+   "highlightWhy": []
+  },
+  {
+   "id": "talks-273975",
+   "title": "Counterfeit Procedure: How 'Digital Arrest' Fraud Simulates the State",
+   "start": "2027-01-19T14:00",
+   "end": "2027-01-19T15:00",
+   "allDay": false,
+   "venue": "Webinar & Lecture Theatre 2, Computer Laboratory, William Gates Building",
+   "speaker": "Shakti Avasthy, Indian Police Service",
+   "organiser": "Alexandre Pauwels",
+   "series": "Computer Laboratory Security Seminar",
+   "description": "In the fraud known in India as 'digital arrest', victims are told by people posing as officers of several state agencies that they are under investigation, shown forged orders of the country's highest court, held under continuous video 'custody' for days, and instructed to move their savings into a 'supervised' account for verification. Recorded complaints rose from about 40,000 in 2022 to over 120,000 in 2024. This talk argues that the offence is not impersonation but institutional simulation: what the operators reproduce is not a person but the procedural form by which a state proceeds against a citizen - inter-agency referral, documentary authority, staged adjudication, custody - closely enough that compliance follows from recognising the procedure rather than believing any individual. Victims who verify are captured by the act of verifying. Drawing on one case reconstructed from the investigative record of a police commissionerate in India's National Capital Region, and six comparator cases from the public record, the talk sets out the architecture, the inversion of the burden of proof that makes it durable, and why the single most effective state intervention observed was not an arrest campaign but a public statement of a procedure the state never uses. It closes on the uncomfortable corollary: because the fraud borrows real authority rather than inventing it, its power rises with the capability of the state it imitates.\n Shakti Mohan Avasthy is an officer of the Indian ",
+   "url": "https://talks.cam.ac.uk/talk/index/273975/",
+   "source": "talks.cam: Computer Laboratory Security Seminar",
+   "sourceGroup": "talks.cam",
+   "booking": null,
+   "topics": [
+    "Law",
+    "International"
+   ],
+   "alsoListed": [],
+   "access": "",
+   "accessNote": "",
+   "highlight": false,
+   "highlightWhy": []
+  },
+  {
+   "id": "talks-273723",
+   "title": "St Catharine's Political Economy Seminar -Professor Riccardo Crescenzi - Title tbc",
+   "start": "2027-01-20T18:00",
+   "end": "2027-01-20T19:30",
+   "allDay": false,
+   "venue": "The Ramsden Room, St Catharine's College",
+   "speaker": "Professor Riccardo Crescenzi , London School of Economics",
+   "organiser": "Philippa Millerchip",
+   "series": "St Catharine's Political Economy Seminar Series",
+   "description": "Speaker: -Professor Riccardo Crescenzi \n Talk Title: tbc\n Time: 18:00 -19:30 \n Location: Ramsden room, St Catharine's College \n The seminar series is supported by the Cambridge Political Economy Society and the Economics and Policy Group at the Cambridge Judge Business School. \n\n Talk Overview: tbc\n\n Speaker Overview: \n Riccardo Crescenzi is a Professor of Economic Geography at the London School of Economics and Political Science (LSE), UK. He has been a European Research Council (ERC) grant holder, leading a major five-year research project on foreign direct investment (FDI), global value chains (GVCs) and their territorial impacts across the globe. He is currently the LSE Principal Investigator of a large collaborative research project funded by Horizon Europe and UK Research and Innovation (UKRI) on inequalities in the era of global megatrends.",
+   "url": "https://talks.cam.ac.uk/talk/index/273723/",
+   "source": "talks.cam: St Catharine's Political Economy Seminar Series",
+   "sourceGroup": "talks.cam",
+   "booking": null,
+   "topics": [
+    "Law",
+    "Politics",
+    "Policy"
    ],
    "alsoListed": [],
    "access": "",
@@ -362,6 +414,30 @@
    "highlightWhy": []
   },
   {
+   "id": "talks-273737",
+   "title": "St Catharine's Political Economy Seminar - Professor Andrés Rodríguez-Pose  -The two geographies of artificial intelligence: AI invention, AI use and regional economic performance in Europe- title tbc",
+   "start": "2027-02-09T18:00",
+   "end": "2027-02-09T19:30",
+   "allDay": false,
+   "venue": "The Ramsden Room, St Catharine's College",
+   "speaker": "Professor Andrés Rodríguez-Pose, London School of Economics",
+   "organiser": "Philippa Millerchip",
+   "series": "St Catharine's Political Economy Seminar Series",
+   "description": "Speaker: Professor Andrés Rodríguez-Pose\n Talk Title: The two geographies of artificial intelligence: AI invention, AI use and regional economic performance in Europe\n Time: 18:00 -19:30 \n Location: Ramsden room, St Catharine's College \n The seminar series is supported by the Cambridge Political Economy Society and the Economics and Policy Group at the Cambridge Judge Business School. \n\n Talk Overview: :\n Artificial intelligence (AI) is expected to raise economic performance. Much less is known about where in Europe its economic returns land. This article distinguishes between AI invention —the creation of new AI technologies— and AI use —their deployment in production— and asks which of the two is associated with regional economic performance. AI invention is measured through AI patent applications and AI use through AI labor demand, the number of AI-skill mentions per 1,000 online job advertisements, drawn from Cedefop’s Skills-OVATE data and validated against firm-level adoption. Because hiring and growth are jointly determined, regional AI labor demand is instrumented with a shift-share prediction based on pre-period industrial structure and national trends in AI hiring by sector. Estimates for 191 European NUTS-2 regions over 2022–2024 reveal a clear asymmetry. Regions with higher AI labor demand grew faster in GDP per capita and labor productivity, with no detectable change in employment. AI patenting shows no association with growth. The two geographies barely overlap:",
+   "url": "https://talks.cam.ac.uk/talk/index/273737/",
+   "source": "talks.cam: St Catharine's Political Economy Seminar Series",
+   "sourceGroup": "talks.cam",
+   "booking": null,
+   "topics": [
+    "Politics"
+   ],
+   "alsoListed": [],
+   "access": "",
+   "accessNote": "",
+   "highlight": false,
+   "highlightWhy": []
+  },
+  {
    "id": "jbs-pitch-judge-3-winter-2027",
    "title": "Pitch @ Judge #3 – Winter 2027",
    "start": "2027-02-11T16:00",
@@ -379,6 +455,31 @@
    "topics": [
     "Law",
     "Entrepreneurship"
+   ],
+   "alsoListed": [],
+   "access": "",
+   "accessNote": "",
+   "highlight": false,
+   "highlightWhy": []
+  },
+  {
+   "id": "talks-273981",
+   "title": "The Salmon Industry in Alaska and Corporate Colonialism: Two Historical Case Studies",
+   "start": "2027-02-16T16:30",
+   "end": "2027-02-16T18:00",
+   "allDay": false,
+   "venue": "",
+   "speaker": "Maximilien Zahnd (Law, University of Warwick)",
+   "organiser": "Elizabeth Walsh",
+   "series": "Scott Polar Research Institute - HCEP (Histories, Cultures, Environments and Politics) Research Seminars",
+   "description": "",
+   "url": "https://talks.cam.ac.uk/talk/index/273981/",
+   "source": "talks.cam: Scott Polar Research Institute - HCEP (Histories, Cultures, Environments and Politics) Research Seminars",
+   "sourceGroup": "talks.cam",
+   "booking": null,
+   "topics": [
+    "Politics",
+    "International"
    ],
    "alsoListed": [],
    "access": "",
@@ -463,6 +564,31 @@
    ]
   },
   {
+   "id": "talks-274399",
+   "title": "Writing Policy Impact into Funding Applications",
+   "start": "2027-03-04T09:00",
+   "end": "2027-03-04T12:30",
+   "allDay": false,
+   "venue": "West Hub, JJ Thomson Ave, Cambridge CB3 0US",
+   "speaker": "CSaP",
+   "organiser": "Tamsin Smyth",
+   "series": "Cambridge Reproduction",
+   "description": "A workshop from CSaP and Cambridge Reproduction\n Join the Centre for Science and Policy (CSaP) and Cambridge Reproduction's Policy and Reproductive Justice Theme for an interactive workshop exploring how researchers can identify, develop and communicate the policy relevance of their work.\n Funders increasingly expect researchers to demonstrate how their research may inform policy, influence practice, or contribute to societal outcomes. This workshop will help participants understand what policy impact looks like in practice and how to effectively articulate policy pathways and outcomes within funding applications.\n Through practical examples, case studies and interactive discussion, participants will explore approaches to policy engagement, learn how research can contribute to policy development, and gain tools for incorporating policy impact into project design from the outset.\n The workshop will cover: \n Understanding policy impact and why it matters to funders\n Identifying relevant policy audiences, stakeholders and opportunities for engagement\n Developing realistic and credible pathways to policy outcomes\n Articulating policy relevance and impact effectively in grant applications\n Learning from examples of successful policy engagement in reproductive research and beyond\n The session is open to researchers at all career stages and from all disciplines, from those new to policy engagement to those looking to strengthen the policy dimensions of their funding applications and",
+   "url": "https://talks.cam.ac.uk/talk/index/274399/",
+   "source": "talks.cam: Cambridge Reproduction",
+   "sourceGroup": "talks.cam",
+   "booking": null,
+   "topics": [
+    "Policy",
+    "Rights & Justice"
+   ],
+   "alsoListed": [],
+   "access": "",
+   "accessNote": "",
+   "highlight": false,
+   "highlightWhy": []
+  },
+  {
    "id": "jbs-frontier-tech-female-founders-day",
    "title": "Frontier Tech Female Founders Day",
    "start": "2027-03-08T08:45",
@@ -483,6 +609,31 @@
    "alsoListed": [],
    "access": "register",
    "accessNote": "Registration required",
+   "highlight": false,
+   "highlightWhy": []
+  },
+  {
+   "id": "talks-273872",
+   "title": "Cold War - hot heritage? Making sense of the Cold War in the High North",
+   "start": "2027-03-09T16:00",
+   "end": "2027-03-09T18:00",
+   "allDay": false,
+   "venue": "Scott Polar Research Institute, Lecture Theatre",
+   "speaker": "Holger Nehring (History & Heritage, University of Stirling)",
+   "organiser": "Elizabeth Walsh",
+   "series": "Scott Polar Research Institute - HCEP (Histories, Cultures, Environments and Politics) Research Seminars",
+   "description": "",
+   "url": "https://talks.cam.ac.uk/talk/index/273872/",
+   "source": "talks.cam: Scott Polar Research Institute - HCEP (Histories, Cultures, Environments and Politics) Research Seminars",
+   "sourceGroup": "talks.cam",
+   "booking": null,
+   "topics": [
+    "Politics",
+    "International"
+   ],
+   "alsoListed": [],
+   "access": "",
+   "accessNote": "",
    "highlight": false,
    "highlightWhy": []
   },
