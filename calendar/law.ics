@@ -25,8 +25,25 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:eb-2004057497924@cambridge-events
+DTSTAMP:20261205T190728Z
+DTSTART;TZID=Europe/London:20261215T173000
+DTEND;TZID=Europe/London:20261215T183000
+SUMMARY:Christmas Luminaria 2026
+LOCATION:St Catharine's College\, Trumpington Street\, Cambridge\, CB2 1RL
+URL:https://www.eventbrite.co.uk/e/christmas-luminaria-2026-tickets-2004057
+ 497924
+CATEGORIES:Law
+DESCRIPTION:St Catharine's College Girls' Choir\nTopics: Law\nDetails: http
+ s://www.eventbrite.co.uk/e/christmas-luminaria-2026-tickets-2004057497924\
+ nSign-up needed: https://www.eventbrite.co.uk/e/christmas-luminaria-2026-t
+ ickets-2004057497924\nExperience the wonder and mystery of Christmas at th
+ is unique event\, in the splendid surroundings of St Catharine's College M
+ ain Court.
+END:VEVENT
+BEGIN:VEVENT
 UID:jbs-pitch-judge-1-winter-2027@cambridge-events
-DTSTAMP:20261205T133101Z
+DTSTAMP:20261205T190728Z
 DTSTART;TZID=Europe/London:20270114T160000
 DTEND;TZID=Europe/London:20270114T173000
 SUMMARY:Pitch @ Judge #1 – Winter 2027
@@ -38,8 +55,79 @@ DESCRIPTION:Accelerate Cambridge On-campus events\nTopics: Law\, Entreprene
  7/\nVentures pitching to be confirmed.
 END:VEVENT
 BEGIN:VEVENT
+UID:talks-273975@cambridge-events
+DTSTAMP:20261205T190728Z
+DTSTART;TZID=Europe/London:20270119T140000
+DTEND;TZID=Europe/London:20270119T150000
+SUMMARY:Counterfeit Procedure: How 'Digital Arrest' Fraud Simulates the Sta
+ te
+LOCATION:Webinar & Lecture Theatre 2\, Computer Laboratory\, William Gates 
+ Building
+URL:https://talks.cam.ac.uk/talk/index/273975/
+CATEGORIES:Law,International
+DESCRIPTION:Speaker: Shakti Avasthy\, Indian Police Service\nComputer Labor
+ atory Security Seminar\nTopics: Law\, International\nDetails: https://talk
+ s.cam.ac.uk/talk/index/273975/\nIn the fraud known in India as 'digital ar
+ rest'\, victims are told by people posing as officers of several state age
+ ncies that they are under investigation\, shown forged orders of the count
+ ry's highest court\, held under continuous video 'custody' for days\, and 
+ instructed to move their savings into a 'supervised' account for verificat
+ ion. Recorded complaints rose from about 40\,000 in 2022 to over 120\,000 
+ in 2024. This talk argues that the offence is not impersonation but instit
+ utional simulation: what the operators reproduce is not a person but the p
+ rocedural form by which a state proceeds against a citizen - inter-agency 
+ referral\, documentary authority\, staged adjudication\, custody - closely
+  enough that compliance follows from recognising the procedure rather than
+  believing any individual. Victims who verify are captured by the act of v
+ erifying. Drawing on one case reconstructed from the 
+END:VEVENT
+BEGIN:VEVENT
+UID:talks-273723@cambridge-events
+DTSTAMP:20261205T190728Z
+DTSTART;TZID=Europe/London:20270120T180000
+DTEND;TZID=Europe/London:20270120T193000
+SUMMARY:St Catharine's Political Economy Seminar -Professor Riccardo Cresce
+ nzi - Title tbc
+LOCATION:The Ramsden Room\, St Catharine's College
+URL:https://talks.cam.ac.uk/talk/index/273723/
+CATEGORIES:Law,Politics,Policy
+DESCRIPTION:Speaker: Professor Riccardo Crescenzi \, London School of Econo
+ mics\nSt Catharine's Political Economy Seminar Series\nTopics: Law\, Polit
+ ics\, Policy\nDetails: https://talks.cam.ac.uk/talk/index/273723/\nSpeaker
+ : -Professor Riccardo Crescenzi \n Talk Title: tbc\n Time: 18:00 -19:30 \n
+  Location: Ramsden room\, St Catharine's College \n The seminar series is 
+ supported by the Cambridge Political Economy Society and the Economics and
+  Policy Group at the Cambridge Judge Business School. \n\n Talk Overview: 
+ tbc\n\n Speaker Overview: \n Riccardo Crescenzi is a Professor of Economic
+  Geography at the London School of Economics and Political Science (LSE)\,
+  UK. He has been a European Research Council (ERC) grant holder\, leading 
+ a major five-year research project on foreign direct investment (FDI)\, gl
+ obal value chains (GVCs) and their territorial impacts across the globe. H
+ e is currently the LSE Principal Investigator of a large collaborative res
+ earch project funded by Horizon Europe and UK Research and Innovation (UKR
+ I) on inequalities in the era of global megatrends.
+END:VEVENT
+BEGIN:VEVENT
+UID:eb-2004774391171@cambridge-events
+DTSTAMP:20261205T190728Z
+DTSTART;TZID=Europe/London:20270122T173000
+DTEND;TZID=Europe/London:20270122T183000
+SUMMARY:Mackenzie Stuart Lecture 2027
+LOCATION:Faculty of Law\, 10 W Rd\, South Cambridgeshire\, CB3 9DZ
+URL:https://www.eventbrite.co.uk/e/mackenzie-stuart-lecture-2027-tickets-20
+ 04774391171
+CATEGORIES:Law,Rights & Justice
+DESCRIPTION:Centre for European Legal Studies\nHighlight: Named public lect
+ ure\; Senior figure speaking (Lord)\nTopics: Law\, Rights & Justice\nDetai
+ ls: https://www.eventbrite.co.uk/e/mackenzie-stuart-lecture-2027-tickets-2
+ 004774391171\nSign-up needed: https://www.eventbrite.co.uk/e/mackenzie-stu
+ art-lecture-2027-tickets-2004774391171\nCELS hosts an annual public lectur
+ e in honour of Lord Mackenzie-Stuart\, the first British Judge to be Presi
+ dent of the Court of Justice.
+END:VEVENT
+BEGIN:VEVENT
 UID:jbs-pitch-judge-2-winter-2027@cambridge-events
-DTSTAMP:20261205T133101Z
+DTSTAMP:20261205T190728Z
 DTSTART;TZID=Europe/London:20270128T160000
 DTEND;TZID=Europe/London:20270128T173000
 SUMMARY:Pitch @ Judge #2 – Winter 2027
@@ -52,7 +140,7 @@ DESCRIPTION:Accelerate Cambridge On-campus events\nTopics: Law\, Entreprene
 END:VEVENT
 BEGIN:VEVENT
 UID:jbs-pitch-judge-3-winter-2027@cambridge-events
-DTSTAMP:20261205T133101Z
+DTSTAMP:20261205T190728Z
 DTSTART;TZID=Europe/London:20270211T160000
 DTEND;TZID=Europe/London:20270211T173000
 SUMMARY:Pitch @ Judge #3 – Winter 2027
@@ -65,7 +153,7 @@ DESCRIPTION:Accelerate Cambridge On-campus events\nTopics: Law\, Entreprene
 END:VEVENT
 BEGIN:VEVENT
 UID:jbs-pitch-judge-4-winter-2027@cambridge-events
-DTSTAMP:20261205T133101Z
+DTSTAMP:20261205T190728Z
 DTSTART;TZID=Europe/London:20270225T160000
 DTEND;TZID=Europe/London:20270225T173000
 SUMMARY:Pitch @ Judge #4 – Winter 2027
@@ -77,8 +165,25 @@ DESCRIPTION:Accelerate Cambridge On-campus events\nTopics: Law\, Entreprene
  7/\nVentures pitching to be confirmed.
 END:VEVENT
 BEGIN:VEVENT
+UID:eb-2005785615771@cambridge-events
+DTSTAMP:20261205T190728Z
+DTSTART;TZID=Europe/London:20270311T130000
+DTEND;TZID=Europe/London:20270311T170000
+SUMMARY:Advancing Climate\, Nature and Land Governance
+LOCATION:University of Cambridge\, Trinity Lane\, Cambridge\, CB2 1TN
+URL:https://www.eventbrite.ca/e/advancing-climate-nature-and-land-governanc
+ e-tickets-2005785615771
+CATEGORIES:Law,International,Policy
+DESCRIPTION:The Centre for International Sustainable Development Law (CISDL
+ )\nTopics: Law\, International\, Policy\nDetails: https://www.eventbrite.c
+ a/e/advancing-climate-nature-and-land-governance-tickets-2005785615771\nSi
+ gn-up needed: https://www.eventbrite.ca/e/advancing-climate-nature-and-lan
+ d-governance-tickets-2005785615771\nAdvancing Climate\, Nature and Land Go
+ vernance: International Law and Policy Experts Roundtables
+END:VEVENT
+BEGIN:VEVENT
 UID:jbs-pitch-judge-5-winter-2027@cambridge-events
-DTSTAMP:20261205T133101Z
+DTSTAMP:20261205T190728Z
 DTSTART;TZID=Europe/London:20270311T160000
 DTEND;TZID=Europe/London:20270311T173000
 SUMMARY:Pitch @ Judge #5 – Winter 2027

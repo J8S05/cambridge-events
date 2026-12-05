@@ -25,8 +25,26 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:eb-2004774391171@cambridge-events
+DTSTAMP:20261205T190728Z
+DTSTART;TZID=Europe/London:20270122T173000
+DTEND;TZID=Europe/London:20270122T183000
+SUMMARY:Mackenzie Stuart Lecture 2027
+LOCATION:Faculty of Law\, 10 W Rd\, South Cambridgeshire\, CB3 9DZ
+URL:https://www.eventbrite.co.uk/e/mackenzie-stuart-lecture-2027-tickets-20
+ 04774391171
+CATEGORIES:Law,Rights & Justice
+DESCRIPTION:Centre for European Legal Studies\nHighlight: Named public lect
+ ure\; Senior figure speaking (Lord)\nTopics: Law\, Rights & Justice\nDetai
+ ls: https://www.eventbrite.co.uk/e/mackenzie-stuart-lecture-2027-tickets-2
+ 004774391171\nSign-up needed: https://www.eventbrite.co.uk/e/mackenzie-stu
+ art-lecture-2027-tickets-2004774391171\nCELS hosts an annual public lectur
+ e in honour of Lord Mackenzie-Stuart\, the first British Judge to be Presi
+ dent of the Court of Justice.
+END:VEVENT
+BEGIN:VEVENT
 UID:elab-6b02f9c9af04e33bd3f411ce@cambridge-events
-DTSTAMP:20261205T133101Z
+DTSTAMP:20261205T190728Z
 DTSTART;TZID=Europe/London:20270225T173000
 DTEND;TZID=Europe/London:20270225T183000
 SUMMARY:Building the Future: Technology and Innovation with Kathleen Fisher

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T13:31",
+ "generated": "2026-12-05T19:07",
  "topics": [
   "Law",
   "Politics",
@@ -16,6 +16,10 @@
    "ok": true,
    "count": 0
   },
+  "King's E-Lab": {
+   "ok": true,
+   "count": 2
+  },
   "EA Cambridge": {
    "ok": true,
    "count": 1
@@ -24,17 +28,9 @@
    "ok": true,
    "count": 0
   },
-  "Faculty of Law": {
-   "ok": true,
-   "count": 0
-  },
   "Cambridge Enterprise": {
    "ok": true,
    "count": 0
-  },
-  "King's E-Lab": {
-   "ok": true,
-   "count": 3
   },
   "Institute of Criminology": {
    "ok": true,
@@ -44,9 +40,17 @@
    "ok": true,
    "count": 9
   },
+  "Faculty of Law": {
+   "ok": true,
+   "count": 0
+  },
   "Centre of Governance and Human Rights (CGHR)": {
    "ok": true,
    "count": 0
+  },
+  "Centre for Geopolitics": {
+   "ok": true,
+   "count": 3
   },
   "Bennett": {
    "ok": true,
@@ -54,43 +58,14 @@
   },
   "Eventbrite": {
    "ok": true,
-   "count": 0,
-   "note": "HTTP 405"
-  },
-  "Centre for Geopolitics": {
-   "ok": true,
-   "count": 3
+   "count": 9
   },
   "talks.cam": {
    "ok": true,
-   "count": 2
+   "count": 7
   }
  },
  "events": [
-  {
-   "id": "elab-6afb0228b1f9cf292ded16a4",
-   "title": "Essay Competition Prizegiving Ceremony",
-   "start": "2026-12-05T12:30",
-   "end": "2026-12-05T14:30",
-   "allDay": false,
-   "venue": "",
-   "speaker": "",
-   "organiser": "King's Entrepreneurship Lab (King's E-Lab)",
-   "series": "",
-   "description": "The E-Lab team will be getting together to celebrate the winners of the 2026 Essay Prize Competition.",
-   "url": "https://www.kingselab.org/all-events/essay-competition-prizegiving-ceremony",
-   "source": "King's E-Lab",
-   "sourceGroup": "Entrepreneurship",
-   "booking": null,
-   "topics": [
-    "Entrepreneurship"
-   ],
-   "alsoListed": [],
-   "access": "",
-   "accessNote": "",
-   "highlight": false,
-   "highlightWhy": []
-  },
   {
    "id": "ea-YDtcUYfkrGcFoHeventsluma",
    "title": "Pub Social",
@@ -140,6 +115,29 @@
    "highlightWhy": []
   },
   {
+   "id": "eb-2005130424075",
+   "title": "Rethinking the Map: Ukraine, Crimea and Language-Based Studies",
+   "start": "2026-12-09T11:30",
+   "end": "2026-12-09T16:00",
+   "allDay": false,
+   "venue": "Fitzwilliam College, Storey's Way, Cambridge, CB3 0DG",
+   "speaker": "",
+   "organiser": "Cambridge Ukrainian Studies",
+   "series": "",
+   "description": "An in-person conference on Ukrainian and Crimean Studies and their prospects in the UK.",
+   "url": "https://www.eventbrite.co.uk/e/rethinking-the-map-ukraine-crimea-and-language-based-studies-tickets-2005130424075",
+   "source": "Eventbrite: Cambridge Ukrainian Studies",
+   "sourceGroup": "Eventbrite",
+   "booking": "https://www.eventbrite.co.uk/e/rethinking-the-map-ukraine-crimea-and-language-based-studies-tickets-2005130424075",
+   "topics": [
+    "International"
+   ],
+   "alsoListed": [],
+   "access": "register",
+   "highlight": false,
+   "highlightWhy": []
+  },
+  {
    "id": "centre-historys-dead-hand-grip-joseph-ledford-and-daniel-j-sargent-book-talk",
    "title": "‘History’s Dead-Hand Grip’: Joseph Ledford and Daniel J. Sargent (book talk)",
    "start": "2026-12-10T16:00",
@@ -149,16 +147,21 @@
    "speaker": "",
    "organiser": "Centre for Geopolitics",
    "series": "",
-   "description": "",
+   "description": "Book talk: Ledford and Sargent on History’s Dead-Hand Grip and how policymakers use – and misuse – the ‘lessons’ of the past.",
    "url": "https://www.cfg.cam.ac.uk/events/historys-dead-hand-grip-joseph-ledford-and-daniel-j-sargent-book-talk/",
    "source": "Centre for Geopolitics",
    "sourceGroup": "Research centre",
-   "booking": null,
+   "booking": "https://www.eventbrite.co.uk/e/historys-dead-hand-grip-joseph-ledford-and-daniel-j-sargent-book-talk-tickets-2004581569436",
    "topics": [
     "International"
    ],
-   "alsoListed": [],
-   "access": "",
+   "alsoListed": [
+    {
+     "source": "Eventbrite: Centre for Geopolitics",
+     "url": "https://www.eventbrite.co.uk/e/historys-dead-hand-grip-joseph-ledford-and-daniel-j-sargent-book-talk-tickets-2004581569436"
+    }
+   ],
+   "access": "register",
    "accessNote": "",
    "highlight": false,
    "highlightWhy": []
@@ -183,7 +186,12 @@
     "International",
     "Entrepreneurship"
    ],
-   "alsoListed": [],
+   "alsoListed": [
+    {
+     "source": "Eventbrite: King's College Cambridge",
+     "url": "https://www.eventbrite.co.uk/e/food-security-and-innovation-with-henry-dimbleby-co-founder-of-leon-tickets-2005863418481"
+    }
+   ],
    "access": "register",
    "accessNote": "TICKETS: Register here !",
    "highlight": false,
@@ -214,6 +222,77 @@
    "highlightWhy": []
   },
   {
+   "id": "eb-2004057497924",
+   "title": "Christmas Luminaria 2026",
+   "start": "2026-12-15T17:30",
+   "end": "2026-12-15T18:30",
+   "allDay": false,
+   "venue": "St Catharine's College, Trumpington Street, Cambridge, CB2 1RL",
+   "speaker": "",
+   "organiser": "St Catharine's College Girls' Choir",
+   "series": "",
+   "description": "Experience the wonder and mystery of Christmas at this unique event, in the splendid surroundings of St Catharine's College Main Court.",
+   "url": "https://www.eventbrite.co.uk/e/christmas-luminaria-2026-tickets-2004057497924",
+   "source": "Eventbrite: St Catharine's College Girls' Choir",
+   "sourceGroup": "Eventbrite",
+   "booking": "https://www.eventbrite.co.uk/e/christmas-luminaria-2026-tickets-2004057497924",
+   "topics": [
+    "Law"
+   ],
+   "alsoListed": [],
+   "access": "register",
+   "highlight": false,
+   "highlightWhy": []
+  },
+  {
+   "id": "eb-2003675707980",
+   "title": "Cambridge AI Academy: Build your own AI Agents",
+   "start": "2026-12-23T18:00",
+   "end": "2026-12-23T20:00",
+   "allDay": false,
+   "venue": "Hills Road Sixth Form College, Hills Road, Cambridge, CB2 8PE",
+   "speaker": "",
+   "organiser": "Marianna & Rifat",
+   "series": "",
+   "description": "Build your own AI agents over a coffee. Bring your laptop, work on projects and share ideas with consultants and entrepreneurs in Cambridge.",
+   "url": "https://www.eventbrite.co.uk/e/cambridge-ai-academy-build-your-own-ai-agents-tickets-2003675707980",
+   "source": "Eventbrite: Marianna & Rifat",
+   "sourceGroup": "Eventbrite",
+   "booking": "https://www.eventbrite.co.uk/e/cambridge-ai-academy-build-your-own-ai-agents-tickets-2003675707980",
+   "topics": [
+    "Entrepreneurship"
+   ],
+   "alsoListed": [],
+   "access": "register",
+   "highlight": false,
+   "highlightWhy": []
+  },
+  {
+   "id": "talks-274394",
+   "title": "Working with Government and Policy Makers",
+   "start": "2027-01-14T14:15",
+   "end": "2027-01-14T15:00",
+   "allDay": false,
+   "venue": "Seminar Room 1, Newton Institute",
+   "speaker": "Julia Gog (University of Cambridge)",
+   "organiser": "Robert Barczyk",
+   "series": "Isaac Newton Institute Seminar Series",
+   "description": "",
+   "url": "https://talks.cam.ac.uk/talk/index/274394/",
+   "source": "talks.cam: Isaac Newton Institute Seminar Series",
+   "sourceGroup": "talks.cam",
+   "booking": null,
+   "topics": [
+    "Politics",
+    "Policy"
+   ],
+   "alsoListed": [],
+   "access": "",
+   "accessNote": "",
+   "highlight": false,
+   "highlightWhy": []
+  },
+  {
    "id": "jbs-pitch-judge-1-winter-2027",
    "title": "Pitch @ Judge #1 – Winter 2027",
    "start": "2027-01-14T16:00",
@@ -235,6 +314,130 @@
    "alsoListed": [],
    "access": "",
    "accessNote": "",
+   "highlight": false,
+   "highlightWhy": []
+  },
+  {
+   "id": "talks-273975",
+   "title": "Counterfeit Procedure: How 'Digital Arrest' Fraud Simulates the State",
+   "start": "2027-01-19T14:00",
+   "end": "2027-01-19T15:00",
+   "allDay": false,
+   "venue": "Webinar & Lecture Theatre 2, Computer Laboratory, William Gates Building",
+   "speaker": "Shakti Avasthy, Indian Police Service",
+   "organiser": "Alexandre Pauwels",
+   "series": "Computer Laboratory Security Seminar",
+   "description": "In the fraud known in India as 'digital arrest', victims are told by people posing as officers of several state agencies that they are under investigation, shown forged orders of the country's highest court, held under continuous video 'custody' for days, and instructed to move their savings into a 'supervised' account for verification. Recorded complaints rose from about 40,000 in 2022 to over 120,000 in 2024. This talk argues that the offence is not impersonation but institutional simulation: what the operators reproduce is not a person but the procedural form by which a state proceeds against a citizen - inter-agency referral, documentary authority, staged adjudication, custody - closely enough that compliance follows from recognising the procedure rather than believing any individual. Victims who verify are captured by the act of verifying. Drawing on one case reconstructed from the investigative record of a police commissionerate in India's National Capital Region, and six comparator cases from the public record, the talk sets out the architecture, the inversion of the burden of proof that makes it durable, and why the single most effective state intervention observed was not an arrest campaign but a public statement of a procedure the state never uses. It closes on the uncomfortable corollary: because the fraud borrows real authority rather than inventing it, its power rises with the capability of the state it imitates.\n Shakti Mohan Avasthy is an officer of the Indian ",
+   "url": "https://talks.cam.ac.uk/talk/index/273975/",
+   "source": "talks.cam: Computer Laboratory Security Seminar",
+   "sourceGroup": "talks.cam",
+   "booking": null,
+   "topics": [
+    "Law",
+    "International"
+   ],
+   "alsoListed": [],
+   "access": "",
+   "accessNote": "",
+   "highlight": false,
+   "highlightWhy": []
+  },
+  {
+   "id": "talks-273723",
+   "title": "St Catharine's Political Economy Seminar -Professor Riccardo Crescenzi - Title tbc",
+   "start": "2027-01-20T18:00",
+   "end": "2027-01-20T19:30",
+   "allDay": false,
+   "venue": "The Ramsden Room, St Catharine's College",
+   "speaker": "Professor Riccardo Crescenzi , London School of Economics",
+   "organiser": "Philippa Millerchip",
+   "series": "St Catharine's Political Economy Seminar Series",
+   "description": "Speaker: -Professor Riccardo Crescenzi \n Talk Title: tbc\n Time: 18:00 -19:30 \n Location: Ramsden room, St Catharine's College \n The seminar series is supported by the Cambridge Political Economy Society and the Economics and Policy Group at the Cambridge Judge Business School. \n\n Talk Overview: tbc\n\n Speaker Overview: \n Riccardo Crescenzi is a Professor of Economic Geography at the London School of Economics and Political Science (LSE), UK. He has been a European Research Council (ERC) grant holder, leading a major five-year research project on foreign direct investment (FDI), global value chains (GVCs) and their territorial impacts across the globe. He is currently the LSE Principal Investigator of a large collaborative research project funded by Horizon Europe and UK Research and Innovation (UKRI) on inequalities in the era of global megatrends.",
+   "url": "https://talks.cam.ac.uk/talk/index/273723/",
+   "source": "talks.cam: St Catharine's Political Economy Seminar Series",
+   "sourceGroup": "talks.cam",
+   "booking": null,
+   "topics": [
+    "Law",
+    "Politics",
+    "Policy"
+   ],
+   "alsoListed": [],
+   "access": "",
+   "accessNote": "",
+   "highlight": false,
+   "highlightWhy": []
+  },
+  {
+   "id": "eb-2003211686078",
+   "title": "It's not drought, it's pillage",
+   "start": "2027-01-20T18:30",
+   "end": "2027-01-20T20:30",
+   "allDay": false,
+   "venue": "German Lutheran Church, 4 Shaftesbury Road, Cambridge, CB2 8BW",
+   "speaker": "",
+   "organiser": "Friends of the Cam",
+   "series": "",
+   "description": "What we can learn from exploring the links between environmental damage caused by Big Tech and water protest movements in Latin America.",
+   "url": "https://www.eventbrite.co.uk/e/its-not-drought-its-pillage-tickets-2003211686078",
+   "source": "Eventbrite: Friends of the Cam",
+   "sourceGroup": "Eventbrite",
+   "booking": "https://www.eventbrite.co.uk/e/its-not-drought-its-pillage-tickets-2003211686078",
+   "topics": [
+    "Politics"
+   ],
+   "alsoListed": [],
+   "access": "register",
+   "highlight": false,
+   "highlightWhy": []
+  },
+  {
+   "id": "eb-2004774391171",
+   "title": "Mackenzie Stuart Lecture 2027",
+   "start": "2027-01-22T17:30",
+   "end": "2027-01-22T18:30",
+   "allDay": false,
+   "venue": "Faculty of Law, 10 W Rd, South Cambridgeshire, CB3 9DZ",
+   "speaker": "",
+   "organiser": "Centre for European Legal Studies",
+   "series": "",
+   "description": "CELS hosts an annual public lecture in honour of Lord Mackenzie-Stuart, the first British Judge to be President of the Court of Justice.",
+   "url": "https://www.eventbrite.co.uk/e/mackenzie-stuart-lecture-2027-tickets-2004774391171",
+   "source": "Eventbrite: Centre for European Legal Studies",
+   "sourceGroup": "Eventbrite",
+   "booking": "https://www.eventbrite.co.uk/e/mackenzie-stuart-lecture-2027-tickets-2004774391171",
+   "topics": [
+    "Law",
+    "Rights & Justice"
+   ],
+   "alsoListed": [],
+   "access": "register",
+   "highlight": true,
+   "highlightWhy": [
+    "Named public lecture",
+    "Senior figure speaking (Lord)"
+   ]
+  },
+  {
+   "id": "eb-2005295974240",
+   "title": "Invent Your Entrepreneurial Self, at Innovate Cambridge",
+   "start": "2027-01-25T17:00",
+   "end": "2027-01-25T19:00",
+   "allDay": false,
+   "venue": "The Glasshouse, Innovate Cambridge, 100 Hills Road, Cambridge, CB2 1LQ",
+   "speaker": "",
+   "organiser": "Katy Tuncer",
+   "series": "",
+   "description": "Tips and stories from Katy Tuncer and Cambridge entrepreneurs as she introduces HUMANUP – the real founder's journey, told as a story.",
+   "url": "https://www.eventbrite.co.uk/e/invent-your-entrepreneurial-self-at-innovate-cambridge-tickets-2005295974240",
+   "source": "Eventbrite: Katy Tuncer",
+   "sourceGroup": "Eventbrite",
+   "booking": "https://www.eventbrite.co.uk/e/invent-your-entrepreneurial-self-at-innovate-cambridge-tickets-2005295974240",
+   "topics": [
+    "Entrepreneurship"
+   ],
+   "alsoListed": [],
+   "access": "register",
    "highlight": false,
    "highlightWhy": []
   },
@@ -306,6 +509,30 @@
    "topics": [
     "Law",
     "Entrepreneurship"
+   ],
+   "alsoListed": [],
+   "access": "",
+   "accessNote": "",
+   "highlight": false,
+   "highlightWhy": []
+  },
+  {
+   "id": "talks-273737",
+   "title": "St Catharine's Political Economy Seminar - Professor Andrés Rodríguez-Pose  -The two geographies of artificial intelligence: AI invention, AI use and regional economic performance in Europe- title tbc",
+   "start": "2027-02-09T18:00",
+   "end": "2027-02-09T19:30",
+   "allDay": false,
+   "venue": "The Ramsden Room, St Catharine's College",
+   "speaker": "Professor Andrés Rodríguez-Pose, London School of Economics",
+   "organiser": "Philippa Millerchip",
+   "series": "St Catharine's Political Economy Seminar Series",
+   "description": "Speaker: Professor Andrés Rodríguez-Pose\n Talk Title: The two geographies of artificial intelligence: AI invention, AI use and regional economic performance in Europe\n Time: 18:00 -19:30 \n Location: Ramsden room, St Catharine's College \n The seminar series is supported by the Cambridge Political Economy Society and the Economics and Policy Group at the Cambridge Judge Business School. \n\n Talk Overview: :\n Artificial intelligence (AI) is expected to raise economic performance. Much less is known about where in Europe its economic returns land. This article distinguishes between AI invention —the creation of new AI technologies— and AI use —their deployment in production— and asks which of the two is associated with regional economic performance. AI invention is measured through AI patent applications and AI use through AI labor demand, the number of AI-skill mentions per 1,000 online job advertisements, drawn from Cedefop’s Skills-OVATE data and validated against firm-level adoption. Because hiring and growth are jointly determined, regional AI labor demand is instrumented with a shift-share prediction based on pre-period industrial structure and national trends in AI hiring by sector. Estimates for 191 European NUTS-2 regions over 2022–2024 reveal a clear asymmetry. Regions with higher AI labor demand grew faster in GDP per capita and labor productivity, with no detectable change in employment. AI patenting shows no association with growth. The two geographies barely overlap:",
+   "url": "https://talks.cam.ac.uk/talk/index/273737/",
+   "source": "talks.cam: St Catharine's Political Economy Seminar Series",
+   "sourceGroup": "talks.cam",
+   "booking": null,
+   "topics": [
+    "Politics"
    ],
    "alsoListed": [],
    "access": "",
@@ -440,6 +667,31 @@
    ]
   },
   {
+   "id": "talks-274399",
+   "title": "Writing Policy Impact into Funding Applications",
+   "start": "2027-03-04T09:00",
+   "end": "2027-03-04T12:30",
+   "allDay": false,
+   "venue": "West Hub, JJ Thomson Ave, Cambridge CB3 0US",
+   "speaker": "CSaP",
+   "organiser": "Tamsin Smyth",
+   "series": "Cambridge Reproduction",
+   "description": "A workshop from CSaP and Cambridge Reproduction\n Join the Centre for Science and Policy (CSaP) and Cambridge Reproduction's Policy and Reproductive Justice Theme for an interactive workshop exploring how researchers can identify, develop and communicate the policy relevance of their work.\n Funders increasingly expect researchers to demonstrate how their research may inform policy, influence practice, or contribute to societal outcomes. This workshop will help participants understand what policy impact looks like in practice and how to effectively articulate policy pathways and outcomes within funding applications.\n Through practical examples, case studies and interactive discussion, participants will explore approaches to policy engagement, learn how research can contribute to policy development, and gain tools for incorporating policy impact into project design from the outset.\n The workshop will cover: \n Understanding policy impact and why it matters to funders\n Identifying relevant policy audiences, stakeholders and opportunities for engagement\n Developing realistic and credible pathways to policy outcomes\n Articulating policy relevance and impact effectively in grant applications\n Learning from examples of successful policy engagement in reproductive research and beyond\n The session is open to researchers at all career stages and from all disciplines, from those new to policy engagement to those looking to strengthen the policy dimensions of their funding applications and",
+   "url": "https://talks.cam.ac.uk/talk/index/274399/",
+   "source": "talks.cam: Cambridge Reproduction",
+   "sourceGroup": "talks.cam",
+   "booking": null,
+   "topics": [
+    "Policy",
+    "Rights & Justice"
+   ],
+   "alsoListed": [],
+   "access": "",
+   "accessNote": "",
+   "highlight": false,
+   "highlightWhy": []
+  },
+  {
    "id": "jbs-frontier-tech-female-founders-day",
    "title": "Frontier Tech Female Founders Day",
    "start": "2027-03-08T08:45",
@@ -485,6 +737,31 @@
    "alsoListed": [],
    "access": "",
    "accessNote": "",
+   "highlight": false,
+   "highlightWhy": []
+  },
+  {
+   "id": "eb-2005785615771",
+   "title": "Advancing Climate, Nature and Land Governance",
+   "start": "2027-03-11T13:00",
+   "end": "2027-03-11T17:00",
+   "allDay": false,
+   "venue": "University of Cambridge, Trinity Lane, Cambridge, CB2 1TN",
+   "speaker": "",
+   "organiser": "The Centre for International Sustainable Development Law (CISDL)",
+   "series": "",
+   "description": "Advancing Climate, Nature and Land Governance: International Law and Policy Experts Roundtables",
+   "url": "https://www.eventbrite.ca/e/advancing-climate-nature-and-land-governance-tickets-2005785615771",
+   "source": "Eventbrite: The Centre for International Sustainable Development Law (CISDL)",
+   "sourceGroup": "Eventbrite",
+   "booking": "https://www.eventbrite.ca/e/advancing-climate-nature-and-land-governance-tickets-2005785615771",
+   "topics": [
+    "Law",
+    "International",
+    "Policy"
+   ],
+   "alsoListed": [],
+   "access": "register",
    "highlight": false,
    "highlightWhy": []
   },

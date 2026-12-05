@@ -25,9 +25,26 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:eb-2005130424075@cambridge-events
+DTSTAMP:20261205T190728Z
+DTSTART;TZID=Europe/London:20261209T113000
+DTEND;TZID=Europe/London:20261209T160000
+SUMMARY:Rethinking the Map: Ukraine\, Crimea and Language-Based Studies
+LOCATION:Fitzwilliam College\, Storey's Way\, Cambridge\, CB3 0DG
+URL:https://www.eventbrite.co.uk/e/rethinking-the-map-ukraine-crimea-and-la
+ nguage-based-studies-tickets-2005130424075
+CATEGORIES:International
+DESCRIPTION:Cambridge Ukrainian Studies\nTopics: International\nDetails: ht
+ tps://www.eventbrite.co.uk/e/rethinking-the-map-ukraine-crimea-and-languag
+ e-based-studies-tickets-2005130424075\nSign-up needed: https://www.eventbr
+ ite.co.uk/e/rethinking-the-map-ukraine-crimea-and-language-based-studies-t
+ ickets-2005130424075\nAn in-person conference on Ukrainian and Crimean Stu
+ dies and their prospects in the UK.
+END:VEVENT
+BEGIN:VEVENT
 UID:centre-historys-dead-hand-grip-joseph-ledford-and-daniel-j-sargent-book
  -talk@cambridge-events
-DTSTAMP:20261205T133101Z
+DTSTAMP:20261205T190728Z
 DTSTART;TZID=Europe/London:20261210T160000
 DTEND;TZID=Europe/London:20261210T173000
 SUMMARY:‘History’s Dead-Hand Grip’: Joseph Ledford and Daniel J. Sarg
@@ -37,11 +54,15 @@ URL:https://www.cfg.cam.ac.uk/events/historys-dead-hand-grip-joseph-ledford
 CATEGORIES:International
 DESCRIPTION:Centre for Geopolitics\nTopics: International\nDetails: https:/
  /www.cfg.cam.ac.uk/events/historys-dead-hand-grip-joseph-ledford-and-danie
- l-j-sargent-book-talk/
+ l-j-sargent-book-talk/\nSign-up needed: https://www.eventbrite.co.uk/e/his
+ torys-dead-hand-grip-joseph-ledford-and-daniel-j-sargent-book-talk-tickets
+ -2004581569436\nBook talk: Ledford and Sargent on History’s Dead-Hand Gr
+ ip and how policymakers use – and misuse – the ‘lessons’ of the pa
+ st.
 END:VEVENT
 BEGIN:VEVENT
 UID:elab-6b087f41842ab15edaff34f1@cambridge-events
-DTSTAMP:20261205T133101Z
+DTSTAMP:20261205T190728Z
 DTSTART;TZID=Europe/London:20261210T173000
 DTEND;TZID=Europe/London:20261210T183000
 SUMMARY:Food Security and Innovation with Henry Dimbleby (Co-Founder of LEO
@@ -60,7 +81,7 @@ DESCRIPTION:King's Entrepreneurship Lab (King's E-Lab)\nTopics: Politics\,
 END:VEVENT
 BEGIN:VEVENT
 UID:centre-book-presentation-global-taiwan@cambridge-events
-DTSTAMP:20261205T133101Z
+DTSTAMP:20261205T190728Z
 DTSTART;TZID=Europe/London:20261215T120000
 DTEND;TZID=Europe/London:20261215T130000
 SUMMARY:Global Taiwan: From Pax Americana to US–China strategic competiti
@@ -71,9 +92,36 @@ DESCRIPTION:Centre for Geopolitics\nTopics: International\nDetails: https:/
  /www.cfg.cam.ac.uk/events/book-presentation-global-taiwan/
 END:VEVENT
 BEGIN:VEVENT
+UID:talks-273975@cambridge-events
+DTSTAMP:20261205T190728Z
+DTSTART;TZID=Europe/London:20270119T140000
+DTEND;TZID=Europe/London:20270119T150000
+SUMMARY:Counterfeit Procedure: How 'Digital Arrest' Fraud Simulates the Sta
+ te
+LOCATION:Webinar & Lecture Theatre 2\, Computer Laboratory\, William Gates 
+ Building
+URL:https://talks.cam.ac.uk/talk/index/273975/
+CATEGORIES:Law,International
+DESCRIPTION:Speaker: Shakti Avasthy\, Indian Police Service\nComputer Labor
+ atory Security Seminar\nTopics: Law\, International\nDetails: https://talk
+ s.cam.ac.uk/talk/index/273975/\nIn the fraud known in India as 'digital ar
+ rest'\, victims are told by people posing as officers of several state age
+ ncies that they are under investigation\, shown forged orders of the count
+ ry's highest court\, held under continuous video 'custody' for days\, and 
+ instructed to move their savings into a 'supervised' account for verificat
+ ion. Recorded complaints rose from about 40\,000 in 2022 to over 120\,000 
+ in 2024. This talk argues that the offence is not impersonation but instit
+ utional simulation: what the operators reproduce is not a person but the p
+ rocedural form by which a state proceeds against a citizen - inter-agency 
+ referral\, documentary authority\, staged adjudication\, custody - closely
+  enough that compliance follows from recognising the procedure rather than
+  believing any individual. Victims who verify are captured by the act of v
+ erifying. Drawing on one case reconstructed from the 
+END:VEVENT
+BEGIN:VEVENT
 UID:centre-chinas-ai-governance-political-narratives-and-geopolitical-ambit
  ions@cambridge-events
-DTSTAMP:20261205T133101Z
+DTSTAMP:20261205T190728Z
 DTSTART;TZID=Europe/London:20270128T140000
 DTEND;TZID=Europe/London:20270128T153000
 SUMMARY:China’s AI governance: Political narratives and geopolitical ambi
@@ -87,7 +135,7 @@ DESCRIPTION:Centre for Geopolitics\nTopics: Politics\, International\, Poli
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-273981@cambridge-events
-DTSTAMP:20261205T133101Z
+DTSTAMP:20261205T190728Z
 DTSTART;TZID=Europe/London:20270216T163000
 DTEND;TZID=Europe/London:20270216T180000
 SUMMARY:The Salmon Industry in Alaska and Corporate Colonialism: Two Histor
@@ -101,7 +149,7 @@ DESCRIPTION:Speaker: Maximilien Zahnd (Law\, University of Warwick)\nScott
 END:VEVENT
 BEGIN:VEVENT
 UID:elab-6b02f9c9af04e33bd3f411ce@cambridge-events
-DTSTAMP:20261205T133101Z
+DTSTAMP:20261205T190728Z
 DTSTART;TZID=Europe/London:20270225T173000
 DTEND;TZID=Europe/London:20270225T183000
 SUMMARY:Building the Future: Technology and Innovation with Kathleen Fisher
@@ -119,7 +167,7 @@ DESCRIPTION:King's Entrepreneurship Lab (King's E-Lab)\nHighlight: Senior f
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-273872@cambridge-events
-DTSTAMP:20261205T133101Z
+DTSTAMP:20261205T190728Z
 DTSTART;TZID=Europe/London:20270309T160000
 DTEND;TZID=Europe/London:20270309T180000
 SUMMARY:Cold War - hot heritage? Making sense of the Cold War in the High N
@@ -131,5 +179,22 @@ DESCRIPTION:Speaker: Holger Nehring (History & Heritage\, University of Sti
  rling)\nScott Polar Research Institute - HCEP (Histories\, Cultures\, Envi
  ronments and Politics) Research Seminars\nTopics: Politics\, International
  \nDetails: https://talks.cam.ac.uk/talk/index/273872/
+END:VEVENT
+BEGIN:VEVENT
+UID:eb-2005785615771@cambridge-events
+DTSTAMP:20261205T190728Z
+DTSTART;TZID=Europe/London:20270311T130000
+DTEND;TZID=Europe/London:20270311T170000
+SUMMARY:Advancing Climate\, Nature and Land Governance
+LOCATION:University of Cambridge\, Trinity Lane\, Cambridge\, CB2 1TN
+URL:https://www.eventbrite.ca/e/advancing-climate-nature-and-land-governanc
+ e-tickets-2005785615771
+CATEGORIES:Law,International,Policy
+DESCRIPTION:The Centre for International Sustainable Development Law (CISDL
+ )\nTopics: Law\, International\, Policy\nDetails: https://www.eventbrite.c
+ a/e/advancing-climate-nature-and-land-governance-tickets-2005785615771\nSi
+ gn-up needed: https://www.eventbrite.ca/e/advancing-climate-nature-and-lan
+ d-governance-tickets-2005785615771\nAdvancing Climate\, Nature and Land Go
+ vernance: International Law and Policy Experts Roundtables
 END:VEVENT
 END:VCALENDAR
