@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:elab-6b087f41842ab15edaff34f1@cambridge-events
-DTSTAMP:20261205T072822Z
+DTSTAMP:20261205T133101Z
 DTSTART;TZID=Europe/London:20261210T173000
 DTEND;TZID=Europe/London:20261210T183000
 SUMMARY:Food Security and Innovation with Henry Dimbleby (Co-Founder of LEO
@@ -44,48 +44,9 @@ DESCRIPTION:King's Entrepreneurship Lab (King's E-Lab)\nTopics: Politics\,
  nal Food Strategy\, and now as an investor.
 END:VEVENT
 BEGIN:VEVENT
-UID:talks-274394@cambridge-events
-DTSTAMP:20261205T072822Z
-DTSTART;TZID=Europe/London:20270114T141500
-DTEND;TZID=Europe/London:20270114T150000
-SUMMARY:Working with Government and Policy Makers
-LOCATION:Seminar Room 1\, Newton Institute
-URL:https://talks.cam.ac.uk/talk/index/274394/
-CATEGORIES:Politics,Policy
-DESCRIPTION:Speaker: Julia Gog (University of Cambridge)\nIsaac Newton Inst
- itute Seminar Series\nTopics: Politics\, Policy\nDetails: https://talks.ca
- m.ac.uk/talk/index/274394/
-END:VEVENT
-BEGIN:VEVENT
-UID:talks-273723@cambridge-events
-DTSTAMP:20261205T072822Z
-DTSTART;TZID=Europe/London:20270120T180000
-DTEND;TZID=Europe/London:20270120T193000
-SUMMARY:St Catharine's Political Economy Seminar -Professor Riccardo Cresce
- nzi - Title tbc
-LOCATION:The Ramsden Room\, St Catharine's College
-URL:https://talks.cam.ac.uk/talk/index/273723/
-CATEGORIES:Law,Politics,Policy
-DESCRIPTION:Speaker: Professor Riccardo Crescenzi \, London School of Econo
- mics\nSt Catharine's Political Economy Seminar Series\nTopics: Law\, Polit
- ics\, Policy\nDetails: https://talks.cam.ac.uk/talk/index/273723/\nSpeaker
- : -Professor Riccardo Crescenzi \n Talk Title: tbc\n Time: 18:00 -19:30 \n
-  Location: Ramsden room\, St Catharine's College \n The seminar series is 
- supported by the Cambridge Political Economy Society and the Economics and
-  Policy Group at the Cambridge Judge Business School. \n\n Talk Overview: 
- tbc\n\n Speaker Overview: \n Riccardo Crescenzi is a Professor of Economic
-  Geography at the London School of Economics and Political Science (LSE)\,
-  UK. He has been a European Research Council (ERC) grant holder\, leading 
- a major five-year research project on foreign direct investment (FDI)\, gl
- obal value chains (GVCs) and their territorial impacts across the globe. H
- e is currently the LSE Principal Investigator of a large collaborative res
- earch project funded by Horizon Europe and UK Research and Innovation (UKR
- I) on inequalities in the era of global megatrends.
-END:VEVENT
-BEGIN:VEVENT
 UID:centre-chinas-ai-governance-political-narratives-and-geopolitical-ambit
  ions@cambridge-events
-DTSTAMP:20261205T072822Z
+DTSTAMP:20261205T133101Z
 DTSTART;TZID=Europe/London:20270128T140000
 DTEND;TZID=Europe/London:20270128T153000
 SUMMARY:China’s AI governance: Political narratives and geopolitical ambi
@@ -98,36 +59,8 @@ DESCRIPTION:Centre for Geopolitics\nTopics: Politics\, International\, Poli
  al-narratives-and-geopolitical-ambitions/
 END:VEVENT
 BEGIN:VEVENT
-UID:talks-273737@cambridge-events
-DTSTAMP:20261205T072822Z
-DTSTART;TZID=Europe/London:20270209T180000
-DTEND;TZID=Europe/London:20270209T193000
-SUMMARY:St Catharine's Political Economy Seminar - Professor Andrés Rodrí
- guez-Pose  -The two geographies of artificial intelligence: AI invention\,
-  AI use and regional economic performance in Europe- title tbc
-LOCATION:The Ramsden Room\, St Catharine's College
-URL:https://talks.cam.ac.uk/talk/index/273737/
-CATEGORIES:Politics
-DESCRIPTION:Speaker: Professor Andrés Rodríguez-Pose\, London School of E
- conomics\nSt Catharine's Political Economy Seminar Series\nTopics: Politic
- s\nDetails: https://talks.cam.ac.uk/talk/index/273737/\nSpeaker: Professor
-  Andrés Rodríguez-Pose\n Talk Title: The two geographies of artificial i
- ntelligence: AI invention\, AI use and regional economic performance in Eu
- rope\n Time: 18:00 -19:30 \n Location: Ramsden room\, St Catharine's Colle
- ge \n The seminar series is supported by the Cambridge Political Economy S
- ociety and the Economics and Policy Group at the Cambridge Judge Business 
- School. \n\n Talk Overview: :\n Artificial intelligence (AI) is expected t
- o raise economic performance. Much less is known about where in Europe its
-  economic returns land. This article distinguishes between AI invention 
- —the creation of new AI technologies— and AI use —their deployment i
- n production— and asks which of the two is associated with regional econ
- omic performance. AI invention is measured through AI patent applications 
- and AI use through AI labor demand\, the number of AI-skill mentions per 1
- \,000 online job 
-END:VEVENT
-BEGIN:VEVENT
 UID:talks-273981@cambridge-events
-DTSTAMP:20261205T072822Z
+DTSTAMP:20261205T133101Z
 DTSTART;TZID=Europe/London:20270216T163000
 DTEND;TZID=Europe/London:20270216T180000
 SUMMARY:The Salmon Industry in Alaska and Corporate Colonialism: Two Histor
@@ -141,7 +74,7 @@ DESCRIPTION:Speaker: Maximilien Zahnd (Law\, University of Warwick)\nScott
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-273872@cambridge-events
-DTSTAMP:20261205T072822Z
+DTSTAMP:20261205T133101Z
 DTSTART;TZID=Europe/London:20270309T160000
 DTEND;TZID=Europe/London:20270309T180000
 SUMMARY:Cold War - hot heritage? Making sense of the Cold War in the High N
