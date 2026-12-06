@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T01:27",
+ "generated": "2026-12-06T07:32",
  "topics": [
   "Law",
   "Politics",
@@ -16,13 +16,9 @@
    "ok": true,
    "count": 0
   },
-  "King's E-Lab": {
+  "POLIS (Politics & International Studies)": {
    "ok": true,
-   "count": 2
-  },
-  "Judge Business School": {
-   "ok": true,
-   "count": 9
+   "count": 0
   },
   "Institute of Criminology": {
    "ok": true,
@@ -32,25 +28,25 @@
    "ok": true,
    "count": 1
   },
-  "Cambridge Enterprise": {
-   "ok": true,
-   "count": 0
-  },
-  "POLIS (Politics & International Studies)": {
-   "ok": true,
-   "count": 0
-  },
   "Faculty of Law": {
    "ok": true,
    "count": 0
   },
-  "Centre of Governance and Human Rights (CGHR)": {
+  "Cambridge Enterprise": {
    "ok": true,
    "count": 0
   },
-  "Centre for Geopolitics": {
+  "King's E-Lab": {
    "ok": true,
-   "count": 3
+   "count": 2
+  },
+  "Judge Business School": {
+   "ok": true,
+   "count": 9
+  },
+  "Centre of Governance and Human Rights (CGHR)": {
+   "ok": true,
+   "count": 0
   },
   "Bennett": {
    "ok": true,
@@ -61,9 +57,13 @@
    "count": 0,
    "note": "HTTP 405"
   },
+  "Centre for Geopolitics": {
+   "ok": true,
+   "count": 3
+  },
   "talks.cam": {
    "ok": true,
-   "count": 7
+   "count": 5
   }
  },
  "events": [
@@ -182,31 +182,6 @@
    "booking": null,
    "topics": [
     "International"
-   ],
-   "alsoListed": [],
-   "access": "",
-   "accessNote": "",
-   "highlight": false,
-   "highlightWhy": []
-  },
-  {
-   "id": "talks-274394",
-   "title": "Working with Government and Policy Makers",
-   "start": "2027-01-14T14:15",
-   "end": "2027-01-14T15:00",
-   "allDay": false,
-   "venue": "Seminar Room 1, Newton Institute",
-   "speaker": "Julia Gog (University of Cambridge)",
-   "organiser": "Robert Barczyk",
-   "series": "Isaac Newton Institute Seminar Series",
-   "description": "",
-   "url": "https://talks.cam.ac.uk/talk/index/274394/",
-   "source": "talks.cam: Isaac Newton Institute Seminar Series",
-   "sourceGroup": "talks.cam",
-   "booking": null,
-   "topics": [
-    "Politics",
-    "Policy"
    ],
    "alsoListed": [],
    "access": "",
@@ -514,31 +489,6 @@
    "highlightWhy": [
     "Senior figure speaking (CEO)"
    ]
-  },
-  {
-   "id": "talks-274399",
-   "title": "Writing Policy Impact into Funding Applications",
-   "start": "2027-03-04T09:00",
-   "end": "2027-03-04T12:30",
-   "allDay": false,
-   "venue": "West Hub, JJ Thomson Ave, Cambridge CB3 0US",
-   "speaker": "CSaP",
-   "organiser": "Tamsin Smyth",
-   "series": "Cambridge Reproduction",
-   "description": "A workshop from CSaP and Cambridge Reproduction\n Join the Centre for Science and Policy (CSaP) and Cambridge Reproduction's Policy and Reproductive Justice Theme for an interactive workshop exploring how researchers can identify, develop and communicate the policy relevance of their work.\n Funders increasingly expect researchers to demonstrate how their research may inform policy, influence practice, or contribute to societal outcomes. This workshop will help participants understand what policy impact looks like in practice and how to effectively articulate policy pathways and outcomes within funding applications.\n Through practical examples, case studies and interactive discussion, participants will explore approaches to policy engagement, learn how research can contribute to policy development, and gain tools for incorporating policy impact into project design from the outset.\n The workshop will cover: \n Understanding policy impact and why it matters to funders\n Identifying relevant policy audiences, stakeholders and opportunities for engagement\n Developing realistic and credible pathways to policy outcomes\n Articulating policy relevance and impact effectively in grant applications\n Learning from examples of successful policy engagement in reproductive research and beyond\n The session is open to researchers at all career stages and from all disciplines, from those new to policy engagement to those looking to strengthen the policy dimensions of their funding applications and",
-   "url": "https://talks.cam.ac.uk/talk/index/274399/",
-   "source": "talks.cam: Cambridge Reproduction",
-   "sourceGroup": "talks.cam",
-   "booking": null,
-   "topics": [
-    "Policy",
-    "Rights & Justice"
-   ],
-   "alsoListed": [],
-   "access": "",
-   "accessNote": "",
-   "highlight": false,
-   "highlightWhy": []
   },
   {
    "id": "jbs-frontier-tech-female-founders-day",
