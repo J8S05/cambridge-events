@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T19:07",
+ "generated": "2026-12-06T01:27",
  "topics": [
   "Law",
   "Politics",
@@ -20,25 +20,25 @@
    "ok": true,
    "count": 2
   },
-  "EA Cambridge": {
+  "Judge Business School": {
    "ok": true,
-   "count": 1
-  },
-  "POLIS (Politics & International Studies)": {
-   "ok": true,
-   "count": 0
-  },
-  "Cambridge Enterprise": {
-   "ok": true,
-   "count": 0
+   "count": 9
   },
   "Institute of Criminology": {
    "ok": true,
    "count": 0
   },
-  "Judge Business School": {
+  "EA Cambridge": {
    "ok": true,
-   "count": 9
+   "count": 1
+  },
+  "Cambridge Enterprise": {
+   "ok": true,
+   "count": 0
+  },
+  "POLIS (Politics & International Studies)": {
+   "ok": true,
+   "count": 0
   },
   "Faculty of Law": {
    "ok": true,
@@ -58,7 +58,8 @@
   },
   "Eventbrite": {
    "ok": true,
-   "count": 9
+   "count": 0,
+   "note": "HTTP 405"
   },
   "talks.cam": {
    "ok": true,
@@ -115,29 +116,6 @@
    "highlightWhy": []
   },
   {
-   "id": "eb-2005130424075",
-   "title": "Rethinking the Map: Ukraine, Crimea and Language-Based Studies",
-   "start": "2026-12-09T11:30",
-   "end": "2026-12-09T16:00",
-   "allDay": false,
-   "venue": "Fitzwilliam College, Storey's Way, Cambridge, CB3 0DG",
-   "speaker": "",
-   "organiser": "Cambridge Ukrainian Studies",
-   "series": "",
-   "description": "An in-person conference on Ukrainian and Crimean Studies and their prospects in the UK.",
-   "url": "https://www.eventbrite.co.uk/e/rethinking-the-map-ukraine-crimea-and-language-based-studies-tickets-2005130424075",
-   "source": "Eventbrite: Cambridge Ukrainian Studies",
-   "sourceGroup": "Eventbrite",
-   "booking": "https://www.eventbrite.co.uk/e/rethinking-the-map-ukraine-crimea-and-language-based-studies-tickets-2005130424075",
-   "topics": [
-    "International"
-   ],
-   "alsoListed": [],
-   "access": "register",
-   "highlight": false,
-   "highlightWhy": []
-  },
-  {
    "id": "centre-historys-dead-hand-grip-joseph-ledford-and-daniel-j-sargent-book-talk",
    "title": "‘History’s Dead-Hand Grip’: Joseph Ledford and Daniel J. Sargent (book talk)",
    "start": "2026-12-10T16:00",
@@ -147,21 +125,16 @@
    "speaker": "",
    "organiser": "Centre for Geopolitics",
    "series": "",
-   "description": "Book talk: Ledford and Sargent on History’s Dead-Hand Grip and how policymakers use – and misuse – the ‘lessons’ of the past.",
+   "description": "",
    "url": "https://www.cfg.cam.ac.uk/events/historys-dead-hand-grip-joseph-ledford-and-daniel-j-sargent-book-talk/",
    "source": "Centre for Geopolitics",
    "sourceGroup": "Research centre",
-   "booking": "https://www.eventbrite.co.uk/e/historys-dead-hand-grip-joseph-ledford-and-daniel-j-sargent-book-talk-tickets-2004581569436",
+   "booking": null,
    "topics": [
     "International"
    ],
-   "alsoListed": [
-    {
-     "source": "Eventbrite: Centre for Geopolitics",
-     "url": "https://www.eventbrite.co.uk/e/historys-dead-hand-grip-joseph-ledford-and-daniel-j-sargent-book-talk-tickets-2004581569436"
-    }
-   ],
-   "access": "register",
+   "alsoListed": [],
+   "access": "",
    "accessNote": "",
    "highlight": false,
    "highlightWhy": []
@@ -186,12 +159,7 @@
     "International",
     "Entrepreneurship"
    ],
-   "alsoListed": [
-    {
-     "source": "Eventbrite: King's College Cambridge",
-     "url": "https://www.eventbrite.co.uk/e/food-security-and-innovation-with-henry-dimbleby-co-founder-of-leon-tickets-2005863418481"
-    }
-   ],
+   "alsoListed": [],
    "access": "register",
    "accessNote": "TICKETS: Register here !",
    "highlight": false,
@@ -218,52 +186,6 @@
    "alsoListed": [],
    "access": "",
    "accessNote": "",
-   "highlight": false,
-   "highlightWhy": []
-  },
-  {
-   "id": "eb-2004057497924",
-   "title": "Christmas Luminaria 2026",
-   "start": "2026-12-15T17:30",
-   "end": "2026-12-15T18:30",
-   "allDay": false,
-   "venue": "St Catharine's College, Trumpington Street, Cambridge, CB2 1RL",
-   "speaker": "",
-   "organiser": "St Catharine's College Girls' Choir",
-   "series": "",
-   "description": "Experience the wonder and mystery of Christmas at this unique event, in the splendid surroundings of St Catharine's College Main Court.",
-   "url": "https://www.eventbrite.co.uk/e/christmas-luminaria-2026-tickets-2004057497924",
-   "source": "Eventbrite: St Catharine's College Girls' Choir",
-   "sourceGroup": "Eventbrite",
-   "booking": "https://www.eventbrite.co.uk/e/christmas-luminaria-2026-tickets-2004057497924",
-   "topics": [
-    "Law"
-   ],
-   "alsoListed": [],
-   "access": "register",
-   "highlight": false,
-   "highlightWhy": []
-  },
-  {
-   "id": "eb-2003675707980",
-   "title": "Cambridge AI Academy: Build your own AI Agents",
-   "start": "2026-12-23T18:00",
-   "end": "2026-12-23T20:00",
-   "allDay": false,
-   "venue": "Hills Road Sixth Form College, Hills Road, Cambridge, CB2 8PE",
-   "speaker": "",
-   "organiser": "Marianna & Rifat",
-   "series": "",
-   "description": "Build your own AI agents over a coffee. Bring your laptop, work on projects and share ideas with consultants and entrepreneurs in Cambridge.",
-   "url": "https://www.eventbrite.co.uk/e/cambridge-ai-academy-build-your-own-ai-agents-tickets-2003675707980",
-   "source": "Eventbrite: Marianna & Rifat",
-   "sourceGroup": "Eventbrite",
-   "booking": "https://www.eventbrite.co.uk/e/cambridge-ai-academy-build-your-own-ai-agents-tickets-2003675707980",
-   "topics": [
-    "Entrepreneurship"
-   ],
-   "alsoListed": [],
-   "access": "register",
    "highlight": false,
    "highlightWhy": []
   },
@@ -365,79 +287,6 @@
    "alsoListed": [],
    "access": "",
    "accessNote": "",
-   "highlight": false,
-   "highlightWhy": []
-  },
-  {
-   "id": "eb-2003211686078",
-   "title": "It's not drought, it's pillage",
-   "start": "2027-01-20T18:30",
-   "end": "2027-01-20T20:30",
-   "allDay": false,
-   "venue": "German Lutheran Church, 4 Shaftesbury Road, Cambridge, CB2 8BW",
-   "speaker": "",
-   "organiser": "Friends of the Cam",
-   "series": "",
-   "description": "What we can learn from exploring the links between environmental damage caused by Big Tech and water protest movements in Latin America.",
-   "url": "https://www.eventbrite.co.uk/e/its-not-drought-its-pillage-tickets-2003211686078",
-   "source": "Eventbrite: Friends of the Cam",
-   "sourceGroup": "Eventbrite",
-   "booking": "https://www.eventbrite.co.uk/e/its-not-drought-its-pillage-tickets-2003211686078",
-   "topics": [
-    "Politics"
-   ],
-   "alsoListed": [],
-   "access": "register",
-   "highlight": false,
-   "highlightWhy": []
-  },
-  {
-   "id": "eb-2004774391171",
-   "title": "Mackenzie Stuart Lecture 2027",
-   "start": "2027-01-22T17:30",
-   "end": "2027-01-22T18:30",
-   "allDay": false,
-   "venue": "Faculty of Law, 10 W Rd, South Cambridgeshire, CB3 9DZ",
-   "speaker": "",
-   "organiser": "Centre for European Legal Studies",
-   "series": "",
-   "description": "CELS hosts an annual public lecture in honour of Lord Mackenzie-Stuart, the first British Judge to be President of the Court of Justice.",
-   "url": "https://www.eventbrite.co.uk/e/mackenzie-stuart-lecture-2027-tickets-2004774391171",
-   "source": "Eventbrite: Centre for European Legal Studies",
-   "sourceGroup": "Eventbrite",
-   "booking": "https://www.eventbrite.co.uk/e/mackenzie-stuart-lecture-2027-tickets-2004774391171",
-   "topics": [
-    "Law",
-    "Rights & Justice"
-   ],
-   "alsoListed": [],
-   "access": "register",
-   "highlight": true,
-   "highlightWhy": [
-    "Named public lecture",
-    "Senior figure speaking (Lord)"
-   ]
-  },
-  {
-   "id": "eb-2005295974240",
-   "title": "Invent Your Entrepreneurial Self, at Innovate Cambridge",
-   "start": "2027-01-25T17:00",
-   "end": "2027-01-25T19:00",
-   "allDay": false,
-   "venue": "The Glasshouse, Innovate Cambridge, 100 Hills Road, Cambridge, CB2 1LQ",
-   "speaker": "",
-   "organiser": "Katy Tuncer",
-   "series": "",
-   "description": "Tips and stories from Katy Tuncer and Cambridge entrepreneurs as she introduces HUMANUP – the real founder's journey, told as a story.",
-   "url": "https://www.eventbrite.co.uk/e/invent-your-entrepreneurial-self-at-innovate-cambridge-tickets-2005295974240",
-   "source": "Eventbrite: Katy Tuncer",
-   "sourceGroup": "Eventbrite",
-   "booking": "https://www.eventbrite.co.uk/e/invent-your-entrepreneurial-self-at-innovate-cambridge-tickets-2005295974240",
-   "topics": [
-    "Entrepreneurship"
-   ],
-   "alsoListed": [],
-   "access": "register",
    "highlight": false,
    "highlightWhy": []
   },
@@ -737,31 +586,6 @@
    "alsoListed": [],
    "access": "",
    "accessNote": "",
-   "highlight": false,
-   "highlightWhy": []
-  },
-  {
-   "id": "eb-2005785615771",
-   "title": "Advancing Climate, Nature and Land Governance",
-   "start": "2027-03-11T13:00",
-   "end": "2027-03-11T17:00",
-   "allDay": false,
-   "venue": "University of Cambridge, Trinity Lane, Cambridge, CB2 1TN",
-   "speaker": "",
-   "organiser": "The Centre for International Sustainable Development Law (CISDL)",
-   "series": "",
-   "description": "Advancing Climate, Nature and Land Governance: International Law and Policy Experts Roundtables",
-   "url": "https://www.eventbrite.ca/e/advancing-climate-nature-and-land-governance-tickets-2005785615771",
-   "source": "Eventbrite: The Centre for International Sustainable Development Law (CISDL)",
-   "sourceGroup": "Eventbrite",
-   "booking": "https://www.eventbrite.ca/e/advancing-climate-nature-and-land-governance-tickets-2005785615771",
-   "topics": [
-    "Law",
-    "International",
-    "Policy"
-   ],
-   "alsoListed": [],
-   "access": "register",
    "highlight": false,
    "highlightWhy": []
   },
