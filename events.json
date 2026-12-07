@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T13:36",
+ "generated": "2026-12-07T19:38",
  "topics": [
   "Law",
   "Politics",
@@ -20,6 +20,10 @@
    "ok": true,
    "count": 2
   },
+  "Faculty of Law": {
+   "ok": true,
+   "count": 0
+  },
   "Institute of Criminology": {
    "ok": true,
    "count": 0
@@ -32,17 +36,13 @@
    "ok": true,
    "count": 0
   },
+  "Judge Business School": {
+   "ok": true,
+   "count": 7
+  },
   "EA Cambridge": {
    "ok": true,
    "count": 0
-  },
-  "Faculty of Law": {
-   "ok": true,
-   "count": 0
-  },
-  "Judge Business School": {
-   "ok": true,
-   "count": 8
   },
   "Centre of Governance and Human Rights (CGHR)": {
    "ok": true,
@@ -52,18 +52,18 @@
    "ok": true,
    "count": 0
   },
-  "Centre for Geopolitics": {
-   "ok": true,
-   "count": 3
-  },
   "Eventbrite": {
    "ok": true,
    "count": 0,
    "note": "HTTP 405"
   },
+  "Centre for Geopolitics": {
+   "ok": true,
+   "count": 3
+  },
   "talks.cam": {
    "ok": true,
-   "count": 8
+   "count": 10
   }
  },
  "events": [
@@ -315,23 +315,23 @@
    "highlightWhy": []
   },
   {
-   "id": "jbs-pitch-judge-2-winter-2027",
-   "title": "Pitch @ Judge #2 – Winter 2027",
-   "start": "2027-01-28T16:00",
-   "end": "2027-01-28T17:30",
+   "id": "talks-274488",
+   "title": "How the UK navigated the 1973 oil shock through debt, diplomacy and the Eurodollar market",
+   "start": "2027-02-01T17:00",
+   "end": "2027-02-01T19:00",
    "allDay": false,
-   "venue": "Cambridge Judge Business School",
-   "speaker": "",
-   "organiser": "Cambridge Judge Business School",
-   "series": "Accelerate Cambridge On-campus events",
-   "description": "Ventures pitching to be confirmed.",
-   "url": "https://www.jbs.cam.ac.uk/events/pitch-judge-2-winter-2027/",
-   "source": "Cambridge Judge Business School",
-   "sourceGroup": "Entrepreneurship",
+   "venue": "Bradfield Room, Darwin College",
+   "speaker": "James Sladden, University of Cambridge",
+   "organiser": "Duncan Needham",
+   "series": "Financial History Seminar",
+   "description": "This talk charts the lead up to, and the aftermath of, the 1973 oil shock and how the British government navigated its impact up until 1978. The talk explores four stories. First, prompted by an assessment from the Joint Intelligence Committee, how Whitehall and the Bank of England thought about the financial surpluses that the oil producing countries of the Middle East were accumulating in the early 1970s. Second, the British government’s debt strategy in the wake of the oil shock - borrowing until the revenues from North Sea oil came online. Part of that borrowing strategy was the ‘Central Bank Network’, a discreet relationship between the Bank of England, HM Treasury and the Saudi Arabian Monetary Authority (SAMA), through which SAMA lent directly to UK public bodies. Third, the talk explores the diplomatic efforts to navigate the crisis which challenged the power of the industrialised West. Finally, it reexamines the role of the Eurodollar market and how it moved from niche market to a core part of the international financial system. This created both opportunities and tensions for the UK.",
+   "url": "https://talks.cam.ac.uk/talk/index/274488/",
+   "source": "talks.cam: Financial History Seminar",
+   "sourceGroup": "talks.cam",
    "booking": null,
    "topics": [
-    "Law",
-    "Entrepreneurship"
+    "Politics",
+    "International"
    ],
    "alsoListed": [],
    "access": "",
@@ -381,6 +381,30 @@
    "topics": [
     "Law",
     "Entrepreneurship"
+   ],
+   "alsoListed": [],
+   "access": "",
+   "accessNote": "",
+   "highlight": false,
+   "highlightWhy": []
+  },
+  {
+   "id": "talks-274489",
+   "title": "Between credibility and sovereignty: Britain and European monetary cooperation, 1979–92",
+   "start": "2027-02-15T17:00",
+   "end": "2027-02-15T19:00",
+   "allDay": false,
+   "venue": "Bradfield Room, Darwin College",
+   "speaker": "Dr Juliane Clegg, University of Stuttgart",
+   "organiser": "Duncan Needham",
+   "series": "Financial History Seminar",
+   "description": "What could Britain gain by linking sterling more closely to other European currencies? This question was at the centre of the British debate on participation in the Exchange Rate Mechanism (ERM) of the European Monetary System from 1979 onwards. The talk traces this debate up to 1992, examining the interplay between monetary and European policy objectives. Drawing on extensive archival research in Britain and Germany, it considers the British government, the Bank of England and other political and economic actors.\n The study challenges the conventional distinction between economic and political motives. It shows how closely monetary, European and party-political considerations were intertwined, how arguments were deployed strategically, and how their relative weight shifted. While the initial focus was on price stability and the credibility of monetary policy, national sovereignty came to the fore as plans for Economic and Monetary Union took shape.\n The debate also revealed different understandings of sovereignty. Some actors saw ERM membership, or even participation in a monetary union, as a means of expanding rather than restricting Britain’s room for manoeuvre and thus regaining sovereignty. These findings challenge interpretations of British exceptionalism by highlighting the diversity of arguments and showing that the pursuit of national sovereignty did not necessarily entail opposition to European cooperation and integration.",
+   "url": "https://talks.cam.ac.uk/talk/index/274489/",
+   "source": "talks.cam: Financial History Seminar",
+   "sourceGroup": "talks.cam",
+   "booking": null,
+   "topics": [
+    "Politics"
    ],
    "alsoListed": [],
    "access": "",
