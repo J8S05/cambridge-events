@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T19:06",
+ "generated": "2026-12-07T01:30",
  "topics": [
   "Law",
   "Politics",
@@ -16,19 +16,7 @@
    "ok": true,
    "count": 0
   },
-  "King's E-Lab": {
-   "ok": true,
-   "count": 2
-  },
   "EA Cambridge": {
-   "ok": true,
-   "count": 1
-  },
-  "Faculty of Law": {
-   "ok": true,
-   "count": 0
-  },
-  "Cambridge Enterprise": {
    "ok": true,
    "count": 0
   },
@@ -36,13 +24,25 @@
    "ok": true,
    "count": 0
   },
+  "Faculty of Law": {
+   "ok": true,
+   "count": 0
+  },
   "Institute of Criminology": {
+   "ok": true,
+   "count": 0
+  },
+  "Cambridge Enterprise": {
    "ok": true,
    "count": 0
   },
   "Judge Business School": {
    "ok": true,
    "count": 9
+  },
+  "King's E-Lab": {
+   "ok": true,
+   "count": 2
   },
   "Centre of Governance and Human Rights (CGHR)": {
    "ok": true,
@@ -67,30 +67,6 @@
   }
  },
  "events": [
-  {
-   "id": "ea-YDtcUYfkrGcFoHeventsluma",
-   "title": "Pub Social",
-   "start": "2026-12-05T19:00",
-   "end": "2026-12-05T22:30",
-   "allDay": false,
-   "venue": "BrewBoard, 4-5 Peas Hill, Cambridge CB2 3PP, UK",
-   "speaker": "",
-   "organiser": "Effective Altruism Cambridge",
-   "series": "",
-   "description": "Get up-to-date information at: https://luma.com/aclpla3d\n\nAddress:\nBrewBoard\nCambridge, United Kingdom\n\nHosted by Alistair Bugg",
-   "url": "https://luma.com/aclpla3d",
-   "source": "EA Cambridge",
-   "sourceGroup": "Societies",
-   "booking": "https://luma.com/aclpla3d",
-   "topics": [
-    "Effective Altruism"
-   ],
-   "alsoListed": [],
-   "access": "register",
-   "accessNote": "Sign up on Luma (free).",
-   "highlight": false,
-   "highlightWhy": []
-  },
   {
    "id": "jbs-research-showcase-climate-adaptation-in-small-island-states",
    "title": "Research showcase: Climate adaptation in small island states",
