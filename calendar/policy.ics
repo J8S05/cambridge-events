@@ -25,25 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:jbs-research-showcase-climate-adaptation-in-small-island-states@cambrid
- ge-events
-DTSTAMP:20261207T075047Z
-DTSTART;TZID=Europe/London:20261207T123000
-DTEND;TZID=Europe/London:20261207T140000
-SUMMARY:Research showcase: Climate adaptation in small island states
-LOCATION:Cambridge Judge Business School
-URL:https://www.jbs.cam.ac.uk/events/research-showcase-climate-adaptation-i
- n-small-island-states/
-CATEGORIES:Policy
-DESCRIPTION:Energy Policy Research Group (EPRG) Energy and Environment semi
- nars Research seminars\nTopics: Policy\nDetails: https://www.jbs.cam.ac.uk
- /events/research-showcase-climate-adaptation-in-small-island-states/\nNo s
- ign-up needed\nJoin our Energy & Environment seminar with Mehmet Murat Ço
- banoğlu and Teddy Carmichael of the University of Cambridge.
-END:VEVENT
-BEGIN:VEVENT
 UID:talks-274394@cambridge-events
-DTSTAMP:20261207T075047Z
+DTSTAMP:20261207T133629Z
 DTSTART;TZID=Europe/London:20270114T141500
 DTEND;TZID=Europe/London:20270114T150000
 SUMMARY:Working with Government and Policy Makers
@@ -56,7 +39,7 @@ DESCRIPTION:Speaker: Julia Gog (University of Cambridge)\nIsaac Newton Inst
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-273723@cambridge-events
-DTSTAMP:20261207T075047Z
+DTSTAMP:20261207T133629Z
 DTSTART;TZID=Europe/London:20270120T180000
 DTEND;TZID=Europe/London:20270120T193000
 SUMMARY:St Catharine's Political Economy Seminar -Professor Riccardo Cresce
@@ -82,7 +65,7 @@ DESCRIPTION:Speaker: Professor Riccardo Crescenzi \, London School of Econo
 END:VEVENT
 BEGIN:VEVENT
 UID:jbs-eei-the-behavioural-economics-of-social-media-bans@cambridge-events
-DTSTAMP:20261207T075047Z
+DTSTAMP:20261207T133629Z
 DTSTART;TZID=Europe/London:20270128T123000
 DTEND;TZID=Europe/London:20270128T140000
 SUMMARY:The behavioural economics of social media bans
@@ -99,7 +82,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:centre-chinas-ai-governance-political-narratives-and-geopolitical-ambit
  ions@cambridge-events
-DTSTAMP:20261207T075047Z
+DTSTAMP:20261207T133629Z
 DTSTART;TZID=Europe/London:20270128T140000
 DTEND;TZID=Europe/London:20270128T153000
 SUMMARY:China’s AI governance: Political narratives and geopolitical ambi
@@ -114,7 +97,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jbs-storytelling-and-behavioural-change-in-the-age-of-ai@cambridge-even
  ts
-DTSTAMP:20261207T075047Z
+DTSTAMP:20261207T133629Z
 DTSTART;TZID=Europe/London:20270225T164500
 DTEND;TZID=Europe/London:20270225T180000
 SUMMARY:Storytelling and behavioural change in the age of AI
@@ -130,7 +113,7 @@ DESCRIPTION:El-Erian Institute of Behavioural Economics and Policy events O
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-274399@cambridge-events
-DTSTAMP:20261207T075047Z
+DTSTAMP:20261207T133629Z
 DTSTART;TZID=Europe/London:20270304T090000
 DTEND;TZID=Europe/London:20270304T123000
 SUMMARY:Writing Policy Impact into Funding Applications
