@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T01:30",
+ "generated": "2026-12-07T07:50",
  "topics": [
   "Law",
   "Politics",
@@ -16,6 +16,10 @@
    "ok": true,
    "count": 0
   },
+  "King's E-Lab": {
+   "ok": true,
+   "count": 2
+  },
   "EA Cambridge": {
    "ok": true,
    "count": 0
@@ -24,7 +28,7 @@
    "ok": true,
    "count": 0
   },
-  "Faculty of Law": {
+  "Cambridge Enterprise": {
    "ok": true,
    "count": 0
   },
@@ -32,25 +36,21 @@
    "ok": true,
    "count": 0
   },
-  "Cambridge Enterprise": {
-   "ok": true,
-   "count": 0
-  },
   "Judge Business School": {
    "ok": true,
    "count": 9
   },
-  "King's E-Lab": {
-   "ok": true,
-   "count": 2
-  },
-  "Centre of Governance and Human Rights (CGHR)": {
+  "Faculty of Law": {
    "ok": true,
    "count": 0
   },
   "Centre for Geopolitics": {
    "ok": true,
    "count": 3
+  },
+  "Centre of Governance and Human Rights (CGHR)": {
+   "ok": true,
+   "count": 0
   },
   "Bennett": {
    "ok": true,
