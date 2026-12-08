@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T07:35",
+ "generated": "2026-12-08T13:32",
  "topics": [
   "Law",
   "Politics",
@@ -16,11 +16,11 @@
    "ok": true,
    "count": 0
   },
-  "EA Cambridge": {
+  "Institute of Criminology": {
    "ok": true,
    "count": 0
   },
-  "Institute of Criminology": {
+  "Faculty of Law": {
    "ok": true,
    "count": 0
   },
@@ -28,11 +28,7 @@
    "ok": true,
    "count": 0
   },
-  "POLIS (Politics & International Studies)": {
-   "ok": true,
-   "count": 0
-  },
-  "Faculty of Law": {
+  "EA Cambridge": {
    "ok": true,
    "count": 0
   },
@@ -44,9 +40,9 @@
    "ok": true,
    "count": 2
   },
-  "Centre for Geopolitics": {
+  "POLIS (Politics & International Studies)": {
    "ok": true,
-   "count": 3
+   "count": 0
   },
   "Centre of Governance and Human Rights (CGHR)": {
    "ok": true,
@@ -56,6 +52,10 @@
    "ok": true,
    "count": 0
   },
+  "Centre for Geopolitics": {
+   "ok": true,
+   "count": 3
+  },
   "Eventbrite": {
    "ok": true,
    "count": 0,
@@ -63,7 +63,7 @@
   },
   "talks.cam": {
    "ok": true,
-   "count": 10
+   "count": 11
   }
  },
  "events": [
@@ -455,6 +455,30 @@
    "topics": [
     "Politics",
     "International"
+   ],
+   "alsoListed": [],
+   "access": "",
+   "accessNote": "",
+   "highlight": false,
+   "highlightWhy": []
+  },
+  {
+   "id": "talks-274527",
+   "title": "Selection Events Shaping Serum Antibody Responses to Infection and Immunisation",
+   "start": "2027-02-25T16:00",
+   "end": "2027-02-25T17:00",
+   "allDay": false,
+   "venue": "Lecture Theatre, Jeffrey Cheah Biomedical Centre, Cambridge Biomedical Campus",
+   "speaker": "Prof Oliver Bannard, Professor of Adaptive Immunity, Nuffield Department of Medicine, University of Oxford",
+   "organiser": "Liat Churley",
+   "series": "Cambridge Immunology Network Seminar Series",
+   "description": "This Cambridge Immunology Network Seminar will take place on Thursday 25th February 2027 , starting at 4:00pm , in the Ground Floor Lecture Theatre, JCBC, Cambridge\n Title: Selection Events Shaping Serum Antibody Responses to Infection and Immunisation\n Speaker : Prof Oliver Bannard, Professor of Adaptive Immunity, Nuffield Department of Medicine, University of Oxford\n Abstract: Germinal centres (GCs) are specialised, transient structures that form in secondary lymphoid organs during immune responses. Within GCs, B cells undergo antibody affinity maturation through the coupled processes of somatic hypermutation, affinity-based selection, and clonal expansion. Although these affinity-maturing B cells do not themselves provide long-term immunity, they give rise to memory B cells and antibody-secreting plasma cells that underpin durable humoral immune protection. In this talk, I will discuss recent findings that shed light on the mechanisms governing B-cell selection within GCs.\n Host : Professor James Thaventhiran, CITIID, Cambridge\n Refreshments will be available following the seminar.",
+   "url": "https://talks.cam.ac.uk/talk/index/274527/",
+   "source": "talks.cam: Cambridge Immunology Network Seminar Series",
+   "sourceGroup": "talks.cam",
+   "booking": null,
+   "topics": [
+    "Politics"
    ],
    "alsoListed": [],
    "access": "",
