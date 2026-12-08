@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T13:32",
+ "generated": "2026-12-08T19:15",
  "topics": [
   "Law",
   "Politics",
@@ -16,7 +16,7 @@
    "ok": true,
    "count": 0
   },
-  "Institute of Criminology": {
+  "EA Cambridge": {
    "ok": true,
    "count": 0
   },
@@ -28,7 +28,11 @@
    "ok": true,
    "count": 0
   },
-  "EA Cambridge": {
+  "Institute of Criminology": {
+   "ok": true,
+   "count": 0
+  },
+  "POLIS (Politics & International Studies)": {
    "ok": true,
    "count": 0
   },
@@ -39,10 +43,6 @@
   "King's E-Lab": {
    "ok": true,
    "count": 2
-  },
-  "POLIS (Politics & International Studies)": {
-   "ok": true,
-   "count": 0
   },
   "Centre of Governance and Human Rights (CGHR)": {
    "ok": true,
