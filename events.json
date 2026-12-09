@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T13:54",
+ "generated": "2026-12-09T19:18",
  "topics": [
   "Law",
   "Politics",
@@ -24,23 +24,7 @@
    "ok": true,
    "count": 2
   },
-  "POLIS (Politics & International Studies)": {
-   "ok": true,
-   "count": 0
-  },
-  "Faculty of Law": {
-   "ok": true,
-   "count": 0
-  },
-  "Institute of Criminology": {
-   "ok": true,
-   "count": 0
-  },
-  "Judge Business School": {
-   "ok": true,
-   "count": 8
-  },
-  "Cambridge Enterprise": {
+  "Bennett": {
    "ok": true,
    "count": 0
   },
@@ -48,47 +32,40 @@
    "ok": true,
    "count": 0
   },
+  "Institute of Criminology": {
+   "ok": true,
+   "count": 0
+  },
+  "POLIS (Politics & International Studies)": {
+   "ok": true,
+   "count": 0
+  },
+  "Cambridge Enterprise": {
+   "ok": true,
+   "count": 0
+  },
+  "Judge Business School": {
+   "ok": true,
+   "count": 8
+  },
+  "Faculty of Law": {
+   "ok": true,
+   "count": 0
+  },
   "Centre for Geopolitics": {
    "ok": true,
-   "count": 3
+   "count": 4
   },
-  "Bennett": {
+  "Eventbrite": {
    "ok": true,
-   "count": 1
+   "count": 10
   },
   "talks.cam": {
    "ok": true,
    "count": 11
-  },
-  "Eventbrite": {
-   "ok": true,
-   "count": 12
   }
  },
  "events": [
-  {
-   "id": "eb-2005130424075",
-   "title": "Rethinking the Map: Ukraine, Crimea and Language-Based Studies",
-   "start": "2026-12-09T11:30",
-   "end": "2026-12-09T16:00",
-   "allDay": false,
-   "venue": "Fitzwilliam College, Storey's Way, Cambridge, CB3 0DG",
-   "speaker": "",
-   "organiser": "Cambridge Ukrainian Studies",
-   "series": "",
-   "description": "An in-person conference on Ukrainian and Crimean Studies and their prospects in the UK.",
-   "url": "https://www.eventbrite.co.uk/e/rethinking-the-map-ukraine-crimea-and-language-based-studies-tickets-2005130424075",
-   "source": "Eventbrite: Cambridge Ukrainian Studies",
-   "sourceGroup": "Eventbrite",
-   "booking": "https://www.eventbrite.co.uk/e/rethinking-the-map-ukraine-crimea-and-language-based-studies-tickets-2005130424075",
-   "topics": [
-    "International"
-   ],
-   "alsoListed": [],
-   "access": "register",
-   "highlight": false,
-   "highlightWhy": []
-  },
   {
    "id": "talks-273494",
    "title": "Grid-based state preparation methods and general resource estimation tools for quantum chemistry on quantum computers",
@@ -196,27 +173,30 @@
    "highlightWhy": []
   },
   {
-   "id": "eb-2004057497924",
-   "title": "Christmas Luminaria 2026",
-   "start": "2026-12-15T17:30",
-   "end": "2026-12-15T18:30",
+   "id": "centre-race-for-the-next-un-secretary-general-will-a-woman-lead-the-uns-next-chapter",
+   "title": "Race for the next UN Secretary-General: Will a woman lead the UN’s next chapter?",
+   "start": "2026-12-15T19:30",
+   "end": "2026-12-15T21:00",
    "allDay": false,
-   "venue": "St Catharine's College, Trumpington Street, Cambridge, CB2 1RL",
+   "venue": "",
    "speaker": "",
-   "organiser": "St Catharine's College Girls' Choir",
+   "organiser": "Centre for Geopolitics",
    "series": "",
-   "description": "Experience the wonder and mystery of Christmas at this unique event, in the splendid surroundings of St Catharine's College Main Court.",
-   "url": "https://www.eventbrite.co.uk/e/christmas-luminaria-2026-tickets-2004057497924",
-   "source": "Eventbrite: St Catharine's College Girls' Choir",
-   "sourceGroup": "Eventbrite",
-   "booking": "https://www.eventbrite.co.uk/e/christmas-luminaria-2026-tickets-2004057497924",
+   "description": "",
+   "url": "https://www.cfg.cam.ac.uk/events/race-for-the-next-un-secretary-general-will-a-woman-lead-the-uns-next-chapter/",
+   "source": "Centre for Geopolitics",
+   "sourceGroup": "Research centre",
+   "booking": null,
    "topics": [
-    "Law"
+    "International"
    ],
    "alsoListed": [],
-   "access": "register",
-   "highlight": false,
-   "highlightWhy": []
+   "access": "",
+   "accessNote": "",
+   "highlight": true,
+   "highlightWhy": [
+    "Senior figure speaking (Secretary-General)"
+   ]
   },
   {
    "id": "eb-2003675707980",
@@ -366,6 +346,33 @@
    "highlightWhy": []
   },
   {
+   "id": "eb-2004774391171",
+   "title": "Mackenzie Stuart Lecture 2027",
+   "start": "2027-01-22T17:30",
+   "end": "2027-01-22T18:30",
+   "allDay": false,
+   "venue": "Faculty of Law, 10 W Rd, South Cambridgeshire, CB3 9DZ",
+   "speaker": "",
+   "organiser": "Centre for European Legal Studies",
+   "series": "",
+   "description": "CELS hosts an annual public lecture in honour of Lord Mackenzie-Stuart, the first British Judge to be President of the Court of Justice.",
+   "url": "https://www.eventbrite.co.uk/e/mackenzie-stuart-lecture-2027-tickets-2004774391171",
+   "source": "Eventbrite: Centre for European Legal Studies",
+   "sourceGroup": "Eventbrite",
+   "booking": "https://www.eventbrite.co.uk/e/mackenzie-stuart-lecture-2027-tickets-2004774391171",
+   "topics": [
+    "Law",
+    "Rights & Justice"
+   ],
+   "alsoListed": [],
+   "access": "register",
+   "highlight": true,
+   "highlightWhy": [
+    "Named public lecture",
+    "Senior figure speaking (Lord)"
+   ]
+  },
+  {
    "id": "eb-2005295974240",
    "title": "Invent Your Entrepreneurial Self, at Innovate Cambridge",
    "start": "2027-01-25T17:00",
@@ -485,29 +492,6 @@
    "alsoListed": [],
    "access": "",
    "accessNote": "",
-   "highlight": false,
-   "highlightWhy": []
-  },
-  {
-   "id": "eb-1992566728724",
-   "title": "Banff Mountain Film Festival - Cambridge - 2 February 2027",
-   "start": "2027-02-02T19:30",
-   "end": "2027-02-02T22:15",
-   "allDay": false,
-   "venue": "West Road Concert Hall, 11 West Road, Cambridge, CB3 9DP",
-   "speaker": "",
-   "organiser": "Snowline Media - Banff & Ocean Film Festivals",
-   "series": "",
-   "description": "The Banff Mountain Film Festival (Red Film Programme) features a thrilling selection of films from the most captivating places on earth!",
-   "url": "https://www.eventbrite.co.uk/e/banff-mountain-film-festival-cambridge-2-february-2027-tickets-1992566728724",
-   "source": "Eventbrite: Snowline Media - Banff & Ocean Film Festivals",
-   "sourceGroup": "Eventbrite",
-   "booking": "https://www.eventbrite.co.uk/e/banff-mountain-film-festival-cambridge-2-february-2027-tickets-1992566728724",
-   "topics": [
-    "Politics"
-   ],
-   "alsoListed": [],
-   "access": "register",
    "highlight": false,
    "highlightWhy": []
   },
@@ -905,30 +889,6 @@
    ],
    "alsoListed": [],
    "access": "register",
-   "highlight": false,
-   "highlightWhy": []
-  },
-  {
-   "id": "bennett-annual-conference-2027",
-   "title": "Bennett School of Public Policy Annual Conference 2027",
-   "start": "2027-04-08T09:45",
-   "end": "2027-04-08T18:30",
-   "allDay": false,
-   "venue": "Churchill College University of Cambridge Storey's Way Cambr",
-   "speaker": "",
-   "organiser": "Bennett School of Public Policy",
-   "series": "",
-   "description": "Save the date.",
-   "url": "https://www.bennettschool.cam.ac.uk/events/annual-conference-2027/",
-   "source": "Bennett School of Public Policy",
-   "sourceGroup": "Department",
-   "booking": "https://www.bennettschool.cam.ac.uk/events/annual-conference-2027/Booking opens in early 2027",
-   "topics": [
-    "Policy"
-   ],
-   "alsoListed": [],
-   "access": "register",
-   "accessNote": "Book Your Place",
    "highlight": false,
    "highlightWhy": []
   }
