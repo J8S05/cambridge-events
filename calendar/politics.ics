@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:elab-6b087f41842ab15edaff34f1@cambridge-events
-DTSTAMP:20261209T013446Z
+DTSTAMP:20261209T080232Z
 DTSTART;TZID=Europe/London:20261210T173000
 DTEND;TZID=Europe/London:20261210T183000
 SUMMARY:Food Security and Innovation with Henry Dimbleby (Co-Founder of LEO
@@ -45,7 +45,7 @@ DESCRIPTION:King's Entrepreneurship Lab (King's E-Lab)\nTopics: Politics\,
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-274394@cambridge-events
-DTSTAMP:20261209T013446Z
+DTSTAMP:20261209T080232Z
 DTSTART;TZID=Europe/London:20270114T141500
 DTEND;TZID=Europe/London:20270114T150000
 SUMMARY:Working with Government and Policy Makers
@@ -58,7 +58,7 @@ DESCRIPTION:Speaker: Julia Gog (University of Cambridge)\nIsaac Newton Inst
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-273723@cambridge-events
-DTSTAMP:20261209T013446Z
+DTSTAMP:20261209T080232Z
 DTSTART;TZID=Europe/London:20270120T180000
 DTEND;TZID=Europe/London:20270120T193000
 SUMMARY:St Catharine's Political Economy Seminar -Professor Riccardo Cresce
@@ -85,7 +85,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:centre-chinas-ai-governance-political-narratives-and-geopolitical-ambit
  ions@cambridge-events
-DTSTAMP:20261209T013446Z
+DTSTAMP:20261209T080232Z
 DTSTART;TZID=Europe/London:20270128T140000
 DTEND;TZID=Europe/London:20270128T153000
 SUMMARY:China’s AI governance: Political narratives and geopolitical ambi
@@ -99,7 +99,7 @@ DESCRIPTION:Centre for Geopolitics\nTopics: Politics\, International\, Poli
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-274488@cambridge-events
-DTSTAMP:20261209T013446Z
+DTSTAMP:20261209T080232Z
 DTSTART;TZID=Europe/London:20270201T170000
 DTEND;TZID=Europe/London:20270201T190000
 SUMMARY:How the UK navigated the 1973 oil shock through debt\, diplomacy an
@@ -125,7 +125,7 @@ DESCRIPTION:Speaker: James Sladden\, University of Cambridge\nFinancial His
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-273737@cambridge-events
-DTSTAMP:20261209T013446Z
+DTSTAMP:20261209T080232Z
 DTSTART;TZID=Europe/London:20270209T180000
 DTEND;TZID=Europe/London:20270209T193000
 SUMMARY:St Catharine's Political Economy Seminar - Professor Andrés Rodrí
@@ -153,7 +153,7 @@ DESCRIPTION:Speaker: Professor Andrés Rodríguez-Pose\, London School of E
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-274489@cambridge-events
-DTSTAMP:20261209T013446Z
+DTSTAMP:20261209T080232Z
 DTSTART;TZID=Europe/London:20270215T170000
 DTEND;TZID=Europe/London:20270215T190000
 SUMMARY:Between credibility and sovereignty: Britain and European monetary 
@@ -179,7 +179,7 @@ DESCRIPTION:Speaker: Dr Juliane Clegg\, University of Stuttgart\nFinancial
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-273981@cambridge-events
-DTSTAMP:20261209T013446Z
+DTSTAMP:20261209T080232Z
 DTSTART;TZID=Europe/London:20270216T163000
 DTEND;TZID=Europe/London:20270216T180000
 SUMMARY:The Salmon Industry in Alaska and Corporate Colonialism: Two Histor
@@ -193,7 +193,7 @@ DESCRIPTION:Speaker: Maximilien Zahnd (Law\, University of Warwick)\nScott
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-274527@cambridge-events
-DTSTAMP:20261209T013446Z
+DTSTAMP:20261209T080232Z
 DTSTART;TZID=Europe/London:20270225T160000
 DTEND;TZID=Europe/London:20270225T170000
 SUMMARY:Selection Events Shaping Serum Antibody Responses to Infection and 
@@ -221,7 +221,7 @@ DESCRIPTION:Speaker: Prof Oliver Bannard\, Professor of Adaptive Immunity\,
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-273872@cambridge-events
-DTSTAMP:20261209T013446Z
+DTSTAMP:20261209T080232Z
 DTSTART;TZID=Europe/London:20270309T160000
 DTEND;TZID=Europe/London:20270309T180000
 SUMMARY:Cold War - hot heritage? Making sense of the Cold War in the High N
