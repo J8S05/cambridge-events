@@ -25,8 +25,25 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:eb-2004057497924@cambridge-events
+DTSTAMP:20261209T135453Z
+DTSTART;TZID=Europe/London:20261215T173000
+DTEND;TZID=Europe/London:20261215T183000
+SUMMARY:Christmas Luminaria 2026
+LOCATION:St Catharine's College\, Trumpington Street\, Cambridge\, CB2 1RL
+URL:https://www.eventbrite.co.uk/e/christmas-luminaria-2026-tickets-2004057
+ 497924
+CATEGORIES:Law
+DESCRIPTION:St Catharine's College Girls' Choir\nTopics: Law\nDetails: http
+ s://www.eventbrite.co.uk/e/christmas-luminaria-2026-tickets-2004057497924\
+ nSign-up needed: https://www.eventbrite.co.uk/e/christmas-luminaria-2026-t
+ ickets-2004057497924\nExperience the wonder and mystery of Christmas at th
+ is unique event\, in the splendid surroundings of St Catharine's College M
+ ain Court.
+END:VEVENT
+BEGIN:VEVENT
 UID:jbs-pitch-judge-1-winter-2027@cambridge-events
-DTSTAMP:20261209T080232Z
+DTSTAMP:20261209T135453Z
 DTSTART;TZID=Europe/London:20270114T160000
 DTEND;TZID=Europe/London:20270114T173000
 SUMMARY:Pitch @ Judge #1 – Winter 2027
@@ -39,7 +56,7 @@ DESCRIPTION:Accelerate Cambridge On-campus events\nTopics: Law\, Entreprene
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-273975@cambridge-events
-DTSTAMP:20261209T080232Z
+DTSTAMP:20261209T135453Z
 DTSTART;TZID=Europe/London:20270119T140000
 DTEND;TZID=Europe/London:20270119T150000
 SUMMARY:Counterfeit Procedure: How 'Digital Arrest' Fraud Simulates the Sta
@@ -66,7 +83,7 @@ DESCRIPTION:Speaker: Shakti Avasthy\, Indian Police Service\nComputer Labor
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-273723@cambridge-events
-DTSTAMP:20261209T080232Z
+DTSTAMP:20261209T135453Z
 DTSTART;TZID=Europe/London:20270120T180000
 DTEND;TZID=Europe/London:20270120T193000
 SUMMARY:St Catharine's Political Economy Seminar -Professor Riccardo Cresce
@@ -92,7 +109,7 @@ DESCRIPTION:Speaker: Professor Riccardo Crescenzi \, London School of Econo
 END:VEVENT
 BEGIN:VEVENT
 UID:jbs-pitch-judge-2-winter-2027@cambridge-events
-DTSTAMP:20261209T080232Z
+DTSTAMP:20261209T135453Z
 DTSTART;TZID=Europe/London:20270128T160000
 DTEND;TZID=Europe/London:20270128T173000
 SUMMARY:Pitch @ Judge #2 – Winter 2027
@@ -104,8 +121,28 @@ DESCRIPTION:Accelerate Cambridge On-campus events\nTopics: Law\, Entreprene
  7/\nVentures pitching to be confirmed.
 END:VEVENT
 BEGIN:VEVENT
+UID:eb-2005878465487@cambridge-events
+DTSTAMP:20261209T135453Z
+DTSTART;TZID=Europe/London:20270205T160000
+DTEND;TZID=Europe/London:20270205T180000
+SUMMARY:Tort Law and Climate Change - Cambridge Seminar Series Law & Climat
+ e Crisis
+LOCATION:David Attenborough Building\, Pembroke Street\, Cambridge\, CB2 3Q
+ Z
+URL:https://www.eventbrite.co.uk/e/tort-law-and-climate-change-cambridge-se
+ minar-series-law-climate-crisis-tickets-2005878465487
+CATEGORIES:Law,Policy
+DESCRIPTION:The Centre for Climate Engagement at Hughes Hall\nHighlight: Se
+ nior figure speaking (Lord)\nTopics: Law\, Policy\nDetails: https://www.ev
+ entbrite.co.uk/e/tort-law-and-climate-change-cambridge-seminar-series-law-
+ climate-crisis-tickets-2005878465487\nSign-up needed: https://www.eventbri
+ te.co.uk/e/tort-law-and-climate-change-cambridge-seminar-series-law-climat
+ e-crisis-tickets-2005878465487\nIn this seminar\, Lord Philip Sales (UK Su
+ preme Court) examines tort law in the context of climate change.
+END:VEVENT
+BEGIN:VEVENT
 UID:jbs-pitch-judge-3-winter-2027@cambridge-events
-DTSTAMP:20261209T080232Z
+DTSTAMP:20261209T135453Z
 DTSTART;TZID=Europe/London:20270211T160000
 DTEND;TZID=Europe/London:20270211T173000
 SUMMARY:Pitch @ Judge #3 – Winter 2027
@@ -118,7 +155,7 @@ DESCRIPTION:Accelerate Cambridge On-campus events\nTopics: Law\, Entreprene
 END:VEVENT
 BEGIN:VEVENT
 UID:jbs-pitch-judge-4-winter-2027@cambridge-events
-DTSTAMP:20261209T080232Z
+DTSTAMP:20261209T135453Z
 DTSTART;TZID=Europe/London:20270225T160000
 DTEND;TZID=Europe/London:20270225T173000
 SUMMARY:Pitch @ Judge #4 – Winter 2027
@@ -130,8 +167,45 @@ DESCRIPTION:Accelerate Cambridge On-campus events\nTopics: Law\, Entreprene
  7/\nVentures pitching to be confirmed.
 END:VEVENT
 BEGIN:VEVENT
+UID:eb-2005644392368@cambridge-events
+DTSTAMP:20261209T135453Z
+DTSTART;TZID=Europe/London:20270226T160000
+DTEND;TZID=Europe/London:20270226T180000
+SUMMARY:Climate Change and Comparative Law - Seminar Series Law & Climate C
+ risis
+LOCATION:David Attenborough Building\, Pembroke Street\, Cambridge\, CB2 3Q
+ Z
+URL:https://www.eventbrite.co.uk/e/climate-change-and-comparative-law-semin
+ ar-series-law-climate-crisis-tickets-2005644392368
+CATEGORIES:Law,Policy
+DESCRIPTION:The Centre for Climate Engagement at Hughes Hall\nTopics: Law\,
+  Policy\nDetails: https://www.eventbrite.co.uk/e/climate-change-and-compar
+ ative-law-seminar-series-law-climate-crisis-tickets-2005644392368\nSign-up
+  needed: https://www.eventbrite.co.uk/e/climate-change-and-comparative-law
+ -seminar-series-law-climate-crisis-tickets-2005644392368\nIn this seminar\
+ , Dr Ivano Alogna examines the methodological and epistemological challeng
+ es that climate change poses for comparative law.
+END:VEVENT
+BEGIN:VEVENT
+UID:eb-2005785615771@cambridge-events
+DTSTAMP:20261209T135453Z
+DTSTART;TZID=Europe/London:20270311T130000
+DTEND;TZID=Europe/London:20270311T170000
+SUMMARY:Advancing Climate\, Nature and Land Governance
+LOCATION:University of Cambridge\, Trinity Lane\, Cambridge\, CB2 1TN
+URL:https://www.eventbrite.ca/e/advancing-climate-nature-and-land-governanc
+ e-tickets-2005785615771
+CATEGORIES:Law,International,Policy
+DESCRIPTION:The Centre for International Sustainable Development Law (CISDL
+ )\nTopics: Law\, International\, Policy\nDetails: https://www.eventbrite.c
+ a/e/advancing-climate-nature-and-land-governance-tickets-2005785615771\nSi
+ gn-up needed: https://www.eventbrite.ca/e/advancing-climate-nature-and-lan
+ d-governance-tickets-2005785615771\nAdvancing Climate\, Nature and Land Go
+ vernance: International Law and Policy Experts Roundtables
+END:VEVENT
+BEGIN:VEVENT
 UID:jbs-pitch-judge-5-winter-2027@cambridge-events
-DTSTAMP:20261209T080232Z
+DTSTAMP:20261209T135453Z
 DTSTART;TZID=Europe/London:20270311T160000
 DTEND;TZID=Europe/London:20270311T173000
 SUMMARY:Pitch @ Judge #5 – Winter 2027
@@ -141,5 +215,25 @@ CATEGORIES:Law,Entrepreneurship
 DESCRIPTION:Accelerate Cambridge On-campus events\nTopics: Law\, Entreprene
  urship\nDetails: https://www.jbs.cam.ac.uk/events/pitch-judge-5-winter-202
  7/\nVentures pitching to be confirmed.
+END:VEVENT
+BEGIN:VEVENT
+UID:eb-2006247933576@cambridge-events
+DTSTAMP:20261209T135453Z
+DTSTART;TZID=Europe/London:20270312T160000
+DTEND;TZID=Europe/London:20270312T180000
+SUMMARY:Climate Change and Human Rights Law -  Seminar Series Law & Climate
+  Crisis
+LOCATION:David Attenborough Building\, Pembroke Street\, Cambridge\, CB2 3Q
+ Z
+URL:https://www.eventbrite.co.uk/e/climate-change-and-human-rights-law-semi
+ nar-series-law-climate-crisis-tickets-2006247933576
+CATEGORIES:Law,Policy,Rights & Justice
+DESCRIPTION:The Centre for Climate Engagement at Hughes Hall\nTopics: Law\,
+  Policy\, Rights & Justice\nDetails: https://www.eventbrite.co.uk/e/climat
+ e-change-and-human-rights-law-seminar-series-law-climate-crisis-tickets-20
+ 06247933576\nSign-up needed: https://www.eventbrite.co.uk/e/climate-change
+ -and-human-rights-law-seminar-series-law-climate-crisis-tickets-2006247933
+ 576\nThis seminar features Professor Annalisa Savaresi (University of East
+ ern Finland\, University of Stirling)
 END:VEVENT
 END:VCALENDAR

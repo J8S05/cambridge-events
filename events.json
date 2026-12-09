@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T08:02",
+ "generated": "2026-12-09T13:54",
  "topics": [
   "Law",
   "Politics",
@@ -16,19 +16,19 @@
    "ok": true,
    "count": 0
   },
-  "POLIS (Politics & International Studies)": {
-   "ok": true,
-   "count": 0
-  },
   "EA Cambridge": {
    "ok": true,
    "count": 0
   },
-  "Faculty of Law": {
+  "King's E-Lab": {
+   "ok": true,
+   "count": 2
+  },
+  "POLIS (Politics & International Studies)": {
    "ok": true,
    "count": 0
   },
-  "Cambridge Enterprise": {
+  "Faculty of Law": {
    "ok": true,
    "count": 0
   },
@@ -40,33 +40,55 @@
    "ok": true,
    "count": 8
   },
-  "King's E-Lab": {
+  "Cambridge Enterprise": {
    "ok": true,
-   "count": 2
+   "count": 0
   },
   "Centre of Governance and Human Rights (CGHR)": {
    "ok": true,
    "count": 0
   },
-  "Bennett": {
-   "ok": true,
-   "count": 1
-  },
   "Centre for Geopolitics": {
    "ok": true,
    "count": 3
   },
-  "Eventbrite": {
+  "Bennett": {
    "ok": true,
-   "count": 0,
-   "note": "HTTP 405"
+   "count": 1
   },
   "talks.cam": {
    "ok": true,
    "count": 11
+  },
+  "Eventbrite": {
+   "ok": true,
+   "count": 12
   }
  },
  "events": [
+  {
+   "id": "eb-2005130424075",
+   "title": "Rethinking the Map: Ukraine, Crimea and Language-Based Studies",
+   "start": "2026-12-09T11:30",
+   "end": "2026-12-09T16:00",
+   "allDay": false,
+   "venue": "Fitzwilliam College, Storey's Way, Cambridge, CB3 0DG",
+   "speaker": "",
+   "organiser": "Cambridge Ukrainian Studies",
+   "series": "",
+   "description": "An in-person conference on Ukrainian and Crimean Studies and their prospects in the UK.",
+   "url": "https://www.eventbrite.co.uk/e/rethinking-the-map-ukraine-crimea-and-language-based-studies-tickets-2005130424075",
+   "source": "Eventbrite: Cambridge Ukrainian Studies",
+   "sourceGroup": "Eventbrite",
+   "booking": "https://www.eventbrite.co.uk/e/rethinking-the-map-ukraine-crimea-and-language-based-studies-tickets-2005130424075",
+   "topics": [
+    "International"
+   ],
+   "alsoListed": [],
+   "access": "register",
+   "highlight": false,
+   "highlightWhy": []
+  },
   {
    "id": "talks-273494",
    "title": "Grid-based state preparation methods and general resource estimation tools for quantum chemistry on quantum computers",
@@ -99,16 +121,21 @@
    "speaker": "",
    "organiser": "Centre for Geopolitics",
    "series": "",
-   "description": "",
+   "description": "Book talk: Ledford and Sargent on History’s Dead-Hand Grip and how policymakers use – and misuse – the ‘lessons’ of the past.",
    "url": "https://www.cfg.cam.ac.uk/events/historys-dead-hand-grip-joseph-ledford-and-daniel-j-sargent-book-talk/",
    "source": "Centre for Geopolitics",
    "sourceGroup": "Research centre",
-   "booking": null,
+   "booking": "https://www.eventbrite.co.uk/e/historys-dead-hand-grip-joseph-ledford-and-daniel-j-sargent-book-talk-tickets-2004581569436",
    "topics": [
     "International"
    ],
-   "alsoListed": [],
-   "access": "",
+   "alsoListed": [
+    {
+     "source": "Eventbrite: Centre for Geopolitics",
+     "url": "https://www.eventbrite.co.uk/e/historys-dead-hand-grip-joseph-ledford-and-daniel-j-sargent-book-talk-tickets-2004581569436"
+    }
+   ],
+   "access": "register",
    "accessNote": "",
    "highlight": false,
    "highlightWhy": []
@@ -133,7 +160,12 @@
     "International",
     "Entrepreneurship"
    ],
-   "alsoListed": [],
+   "alsoListed": [
+    {
+     "source": "Eventbrite: King's College Cambridge",
+     "url": "https://www.eventbrite.co.uk/e/food-security-and-innovation-with-henry-dimbleby-co-founder-of-leon-tickets-2005863418481"
+    }
+   ],
    "access": "register",
    "accessNote": "TICKETS: Register here !",
    "highlight": false,
@@ -160,6 +192,52 @@
    "alsoListed": [],
    "access": "",
    "accessNote": "",
+   "highlight": false,
+   "highlightWhy": []
+  },
+  {
+   "id": "eb-2004057497924",
+   "title": "Christmas Luminaria 2026",
+   "start": "2026-12-15T17:30",
+   "end": "2026-12-15T18:30",
+   "allDay": false,
+   "venue": "St Catharine's College, Trumpington Street, Cambridge, CB2 1RL",
+   "speaker": "",
+   "organiser": "St Catharine's College Girls' Choir",
+   "series": "",
+   "description": "Experience the wonder and mystery of Christmas at this unique event, in the splendid surroundings of St Catharine's College Main Court.",
+   "url": "https://www.eventbrite.co.uk/e/christmas-luminaria-2026-tickets-2004057497924",
+   "source": "Eventbrite: St Catharine's College Girls' Choir",
+   "sourceGroup": "Eventbrite",
+   "booking": "https://www.eventbrite.co.uk/e/christmas-luminaria-2026-tickets-2004057497924",
+   "topics": [
+    "Law"
+   ],
+   "alsoListed": [],
+   "access": "register",
+   "highlight": false,
+   "highlightWhy": []
+  },
+  {
+   "id": "eb-2003675707980",
+   "title": "Cambridge AI Academy: Build your own AI Agents",
+   "start": "2026-12-23T18:00",
+   "end": "2026-12-23T20:00",
+   "allDay": false,
+   "venue": "Hills Road Sixth Form College, Hills Road, Cambridge, CB2 8PE",
+   "speaker": "",
+   "organiser": "Marianna & Rifat",
+   "series": "",
+   "description": "Build your own AI agents over a coffee. Bring your laptop, work on projects and share ideas with consultants and entrepreneurs in Cambridge.",
+   "url": "https://www.eventbrite.co.uk/e/cambridge-ai-academy-build-your-own-ai-agents-tickets-2003675707980",
+   "source": "Eventbrite: Marianna & Rifat",
+   "sourceGroup": "Eventbrite",
+   "booking": "https://www.eventbrite.co.uk/e/cambridge-ai-academy-build-your-own-ai-agents-tickets-2003675707980",
+   "topics": [
+    "Entrepreneurship"
+   ],
+   "alsoListed": [],
+   "access": "register",
    "highlight": false,
    "highlightWhy": []
   },
@@ -265,6 +343,52 @@
    "highlightWhy": []
   },
   {
+   "id": "eb-2003211686078",
+   "title": "It's not drought, it's pillage",
+   "start": "2027-01-20T18:30",
+   "end": "2027-01-20T20:30",
+   "allDay": false,
+   "venue": "German Lutheran Church, 4 Shaftesbury Road, Cambridge, CB2 8BW",
+   "speaker": "",
+   "organiser": "Friends of the Cam",
+   "series": "",
+   "description": "What we can learn from exploring the links between environmental damage caused by Big Tech and water protest movements in Latin America.",
+   "url": "https://www.eventbrite.co.uk/e/its-not-drought-its-pillage-tickets-2003211686078",
+   "source": "Eventbrite: Friends of the Cam",
+   "sourceGroup": "Eventbrite",
+   "booking": "https://www.eventbrite.co.uk/e/its-not-drought-its-pillage-tickets-2003211686078",
+   "topics": [
+    "Politics"
+   ],
+   "alsoListed": [],
+   "access": "register",
+   "highlight": false,
+   "highlightWhy": []
+  },
+  {
+   "id": "eb-2005295974240",
+   "title": "Invent Your Entrepreneurial Self, at Innovate Cambridge",
+   "start": "2027-01-25T17:00",
+   "end": "2027-01-25T19:00",
+   "allDay": false,
+   "venue": "The Glasshouse, Innovate Cambridge, 100 Hills Road, Cambridge, CB2 1LQ",
+   "speaker": "",
+   "organiser": "Katy Tuncer",
+   "series": "",
+   "description": "Tips and stories from Katy Tuncer and Cambridge entrepreneurs as she introduces HUMANUP – the real founder's journey, told as a story.",
+   "url": "https://www.eventbrite.co.uk/e/invent-your-entrepreneurial-self-at-innovate-cambridge-tickets-2005295974240",
+   "source": "Eventbrite: Katy Tuncer",
+   "sourceGroup": "Eventbrite",
+   "booking": "https://www.eventbrite.co.uk/e/invent-your-entrepreneurial-self-at-innovate-cambridge-tickets-2005295974240",
+   "topics": [
+    "Entrepreneurship"
+   ],
+   "alsoListed": [],
+   "access": "register",
+   "highlight": false,
+   "highlightWhy": []
+  },
+  {
    "id": "jbs-eei-the-behavioural-economics-of-social-media-bans",
    "title": "The behavioural economics of social media bans",
    "start": "2027-01-28T12:30",
@@ -363,6 +487,55 @@
    "accessNote": "",
    "highlight": false,
    "highlightWhy": []
+  },
+  {
+   "id": "eb-1992566728724",
+   "title": "Banff Mountain Film Festival - Cambridge - 2 February 2027",
+   "start": "2027-02-02T19:30",
+   "end": "2027-02-02T22:15",
+   "allDay": false,
+   "venue": "West Road Concert Hall, 11 West Road, Cambridge, CB3 9DP",
+   "speaker": "",
+   "organiser": "Snowline Media - Banff & Ocean Film Festivals",
+   "series": "",
+   "description": "The Banff Mountain Film Festival (Red Film Programme) features a thrilling selection of films from the most captivating places on earth!",
+   "url": "https://www.eventbrite.co.uk/e/banff-mountain-film-festival-cambridge-2-february-2027-tickets-1992566728724",
+   "source": "Eventbrite: Snowline Media - Banff & Ocean Film Festivals",
+   "sourceGroup": "Eventbrite",
+   "booking": "https://www.eventbrite.co.uk/e/banff-mountain-film-festival-cambridge-2-february-2027-tickets-1992566728724",
+   "topics": [
+    "Politics"
+   ],
+   "alsoListed": [],
+   "access": "register",
+   "highlight": false,
+   "highlightWhy": []
+  },
+  {
+   "id": "eb-2005878465487",
+   "title": "Tort Law and Climate Change - Cambridge Seminar Series Law & Climate Crisis",
+   "start": "2027-02-05T16:00",
+   "end": "2027-02-05T18:00",
+   "allDay": false,
+   "venue": "David Attenborough Building, Pembroke Street, Cambridge, CB2 3QZ",
+   "speaker": "",
+   "organiser": "The Centre for Climate Engagement at Hughes Hall",
+   "series": "",
+   "description": "In this seminar, Lord Philip Sales (UK Supreme Court) examines tort law in the context of climate change.",
+   "url": "https://www.eventbrite.co.uk/e/tort-law-and-climate-change-cambridge-seminar-series-law-climate-crisis-tickets-2005878465487",
+   "source": "Eventbrite: The Centre for Climate Engagement at Hughes Hall",
+   "sourceGroup": "Eventbrite",
+   "booking": "https://www.eventbrite.co.uk/e/tort-law-and-climate-change-cambridge-seminar-series-law-climate-crisis-tickets-2005878465487",
+   "topics": [
+    "Law",
+    "Policy"
+   ],
+   "alsoListed": [],
+   "access": "register",
+   "highlight": true,
+   "highlightWhy": [
+    "Senior figure speaking (Lord)"
+   ]
   },
   {
    "id": "talks-273737",
@@ -563,6 +736,30 @@
    ]
   },
   {
+   "id": "eb-2005644392368",
+   "title": "Climate Change and Comparative Law - Seminar Series Law & Climate Crisis",
+   "start": "2027-02-26T16:00",
+   "end": "2027-02-26T18:00",
+   "allDay": false,
+   "venue": "David Attenborough Building, Pembroke Street, Cambridge, CB2 3QZ",
+   "speaker": "",
+   "organiser": "The Centre for Climate Engagement at Hughes Hall",
+   "series": "",
+   "description": "In this seminar, Dr Ivano Alogna examines the methodological and epistemological challenges that climate change poses for comparative law.",
+   "url": "https://www.eventbrite.co.uk/e/climate-change-and-comparative-law-seminar-series-law-climate-crisis-tickets-2005644392368",
+   "source": "Eventbrite: The Centre for Climate Engagement at Hughes Hall",
+   "sourceGroup": "Eventbrite",
+   "booking": "https://www.eventbrite.co.uk/e/climate-change-and-comparative-law-seminar-series-law-climate-crisis-tickets-2005644392368",
+   "topics": [
+    "Law",
+    "Policy"
+   ],
+   "alsoListed": [],
+   "access": "register",
+   "highlight": false,
+   "highlightWhy": []
+  },
+  {
    "id": "talks-274399",
    "title": "Writing Policy Impact into Funding Applications",
    "start": "2027-03-04T09:00",
@@ -637,6 +834,31 @@
    "highlightWhy": []
   },
   {
+   "id": "eb-2005785615771",
+   "title": "Advancing Climate, Nature and Land Governance",
+   "start": "2027-03-11T13:00",
+   "end": "2027-03-11T17:00",
+   "allDay": false,
+   "venue": "University of Cambridge, Trinity Lane, Cambridge, CB2 1TN",
+   "speaker": "",
+   "organiser": "The Centre for International Sustainable Development Law (CISDL)",
+   "series": "",
+   "description": "Advancing Climate, Nature and Land Governance: International Law and Policy Experts Roundtables",
+   "url": "https://www.eventbrite.ca/e/advancing-climate-nature-and-land-governance-tickets-2005785615771",
+   "source": "Eventbrite: The Centre for International Sustainable Development Law (CISDL)",
+   "sourceGroup": "Eventbrite",
+   "booking": "https://www.eventbrite.ca/e/advancing-climate-nature-and-land-governance-tickets-2005785615771",
+   "topics": [
+    "Law",
+    "International",
+    "Policy"
+   ],
+   "alsoListed": [],
+   "access": "register",
+   "highlight": false,
+   "highlightWhy": []
+  },
+  {
    "id": "jbs-pitch-judge-5-winter-2027",
    "title": "Pitch @ Judge #5 – Winter 2027",
    "start": "2027-03-11T16:00",
@@ -658,6 +880,31 @@
    "alsoListed": [],
    "access": "",
    "accessNote": "",
+   "highlight": false,
+   "highlightWhy": []
+  },
+  {
+   "id": "eb-2006247933576",
+   "title": "Climate Change and Human Rights Law -  Seminar Series Law & Climate Crisis",
+   "start": "2027-03-12T16:00",
+   "end": "2027-03-12T18:00",
+   "allDay": false,
+   "venue": "David Attenborough Building, Pembroke Street, Cambridge, CB2 3QZ",
+   "speaker": "",
+   "organiser": "The Centre for Climate Engagement at Hughes Hall",
+   "series": "",
+   "description": "This seminar features Professor Annalisa Savaresi (University of Eastern Finland, University of Stirling)",
+   "url": "https://www.eventbrite.co.uk/e/climate-change-and-human-rights-law-seminar-series-law-climate-crisis-tickets-2006247933576",
+   "source": "Eventbrite: The Centre for Climate Engagement at Hughes Hall",
+   "sourceGroup": "Eventbrite",
+   "booking": "https://www.eventbrite.co.uk/e/climate-change-and-human-rights-law-seminar-series-law-climate-crisis-tickets-2006247933576",
+   "topics": [
+    "Law",
+    "Policy",
+    "Rights & Justice"
+   ],
+   "alsoListed": [],
+   "access": "register",
    "highlight": false,
    "highlightWhy": []
   },

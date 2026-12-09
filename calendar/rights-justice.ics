@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:talks-274399@cambridge-events
-DTSTAMP:20261209T080232Z
+DTSTAMP:20261209T135453Z
 DTSTART;TZID=Europe/London:20270304T090000
 DTEND;TZID=Europe/London:20270304T123000
 SUMMARY:Writing Policy Impact into Funding Applications
@@ -48,5 +48,25 @@ DESCRIPTION:Speaker: CSaP\nCambridge Reproduction\nTopics: Policy\, Rights
  agement\, learn how research can contribute to policy development\, and ga
  in tools for incorporating policy impact into project design from the outs
  et.\n The wor
+END:VEVENT
+BEGIN:VEVENT
+UID:eb-2006247933576@cambridge-events
+DTSTAMP:20261209T135453Z
+DTSTART;TZID=Europe/London:20270312T160000
+DTEND;TZID=Europe/London:20270312T180000
+SUMMARY:Climate Change and Human Rights Law -  Seminar Series Law & Climate
+  Crisis
+LOCATION:David Attenborough Building\, Pembroke Street\, Cambridge\, CB2 3Q
+ Z
+URL:https://www.eventbrite.co.uk/e/climate-change-and-human-rights-law-semi
+ nar-series-law-climate-crisis-tickets-2006247933576
+CATEGORIES:Law,Policy,Rights & Justice
+DESCRIPTION:The Centre for Climate Engagement at Hughes Hall\nTopics: Law\,
+  Policy\, Rights & Justice\nDetails: https://www.eventbrite.co.uk/e/climat
+ e-change-and-human-rights-law-seminar-series-law-climate-crisis-tickets-20
+ 06247933576\nSign-up needed: https://www.eventbrite.co.uk/e/climate-change
+ -and-human-rights-law-seminar-series-law-climate-crisis-tickets-2006247933
+ 576\nThis seminar features Professor Annalisa Savaresi (University of East
+ ern Finland\, University of Stirling)
 END:VEVENT
 END:VCALENDAR
