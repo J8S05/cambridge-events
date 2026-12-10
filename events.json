@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T14:01",
+ "generated": "2026-12-10T19:43",
  "topics": [
   "Law",
   "Politics",
@@ -16,15 +16,11 @@
    "ok": true,
    "count": 0
   },
-  "POLIS (Politics & International Studies)": {
+  "Judge Business School": {
    "ok": true,
-   "count": 0
+   "count": 8
   },
   "Institute of Criminology": {
-   "ok": true,
-   "count": 0
-  },
-  "EA Cambridge": {
    "ok": true,
    "count": 0
   },
@@ -32,13 +28,17 @@
    "ok": true,
    "count": 0
   },
+  "EA Cambridge": {
+   "ok": true,
+   "count": 0
+  },
   "King's E-Lab": {
    "ok": true,
-   "count": 2
+   "count": 1
   },
-  "Judge Business School": {
+  "POLIS (Politics & International Studies)": {
    "ok": true,
-   "count": 8
+   "count": 0
   },
   "Cambridge Enterprise": {
    "ok": true,
@@ -52,14 +52,14 @@
    "ok": true,
    "count": 2
   },
-  "Centre for Geopolitics": {
-   "ok": true,
-   "count": 4
-  },
   "Eventbrite": {
    "ok": true,
    "count": 0,
    "note": "HTTP 405"
+  },
+  "Centre for Geopolitics": {
+   "ok": true,
+   "count": 5
   },
   "talks.cam": {
    "ok": true,
@@ -110,32 +110,6 @@
    "alsoListed": [],
    "access": "",
    "accessNote": "",
-   "highlight": false,
-   "highlightWhy": []
-  },
-  {
-   "id": "elab-6b087f41842ab15edaff34f1",
-   "title": "Food Security and Innovation with Henry Dimbleby (Co-Founder of LEON)",
-   "start": "2026-12-10T17:30",
-   "end": "2026-12-10T18:30",
-   "allDay": false,
-   "venue": "King's College, King's Parade",
-   "speaker": "",
-   "organiser": "King's Entrepreneurship Lab (King's E-Lab)",
-   "series": "",
-   "description": "Join us for our final fireside of the year with Henry Dimbleby, who set out to prove that fast food could be good food when he co-founded LEON, and he has spent the years since trying to change how Britain eats, first as a government adviser and author of the National Food Strategy, and now as an investor.",
-   "url": "https://www.kingselab.org/all-events/henry-dimbleby",
-   "source": "King's E-Lab",
-   "sourceGroup": "Entrepreneurship",
-   "booking": "https://www.eventbrite.co.uk/e/2005863418481?aff=oddtdtcreator",
-   "topics": [
-    "Politics",
-    "International",
-    "Entrepreneurship"
-   ],
-   "alsoListed": [],
-   "access": "register",
-   "accessNote": "TICKETS: Register here !",
    "highlight": false,
    "highlightWhy": []
   },
@@ -707,6 +681,30 @@
    "topics": [
     "Law",
     "Entrepreneurship"
+   ],
+   "alsoListed": [],
+   "access": "",
+   "accessNote": "",
+   "highlight": false,
+   "highlightWhy": []
+  },
+  {
+   "id": "centre-2027-baltic-symposium-1975-helsinki-accords-and-the-baltic",
+   "title": "2027 Baltic Symposium: ‘1975 Helsinki Accords and the Baltic’",
+   "start": "2027-04-08T09:00",
+   "end": "2027-04-08T18:30",
+   "allDay": false,
+   "venue": "",
+   "speaker": "",
+   "organiser": "Centre for Geopolitics",
+   "series": "",
+   "description": "",
+   "url": "https://www.cfg.cam.ac.uk/events/2027-baltic-symposium-1975-helsinki-accords-and-the-baltic/",
+   "source": "Centre for Geopolitics",
+   "sourceGroup": "Research centre",
+   "booking": null,
+   "topics": [
+    "International"
    ],
    "alsoListed": [],
    "access": "",

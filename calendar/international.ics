@@ -27,7 +27,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:centre-historys-dead-hand-grip-joseph-ledford-and-daniel-j-sargent-book
  -talk@cambridge-events
-DTSTAMP:20261210T140152Z
+DTSTAMP:20261210T194301Z
 DTSTART;TZID=Europe/London:20261210T160000
 DTEND;TZID=Europe/London:20261210T173000
 SUMMARY:‘History’s Dead-Hand Grip’: Joseph Ledford and Daniel J. Sarg
@@ -40,27 +40,8 @@ DESCRIPTION:Centre for Geopolitics\nTopics: International\nDetails: https:/
  l-j-sargent-book-talk/
 END:VEVENT
 BEGIN:VEVENT
-UID:elab-6b087f41842ab15edaff34f1@cambridge-events
-DTSTAMP:20261210T140152Z
-DTSTART;TZID=Europe/London:20261210T173000
-DTEND;TZID=Europe/London:20261210T183000
-SUMMARY:Food Security and Innovation with Henry Dimbleby (Co-Founder of LEO
- N)
-LOCATION:King's College\, King's Parade
-URL:https://www.kingselab.org/all-events/henry-dimbleby
-CATEGORIES:Politics,International,Entrepreneurship
-DESCRIPTION:King's Entrepreneurship Lab (King's E-Lab)\nTopics: Politics\, 
- International\, Entrepreneurship\nDetails: https://www.kingselab.org/all-e
- vents/henry-dimbleby\nSign-up needed: https://www.eventbrite.co.uk/e/20058
- 63418481?aff=oddtdtcreator\nJoin us for our final fireside of the year wit
- h Henry Dimbleby\, who set out to prove that fast food could be good food 
- when he co-founded LEON\, and he has spent the years since trying to chang
- e how Britain eats\, first as a government adviser and author of the Natio
- nal Food Strategy\, and now as an investor.
-END:VEVENT
-BEGIN:VEVENT
 UID:centre-book-presentation-global-taiwan@cambridge-events
-DTSTAMP:20261210T140152Z
+DTSTAMP:20261210T194301Z
 DTSTART;TZID=Europe/London:20261215T120000
 DTEND;TZID=Europe/London:20261215T130000
 SUMMARY:Global Taiwan: From Pax Americana to US–China strategic competiti
@@ -73,7 +54,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:centre-race-for-the-next-un-secretary-general-will-a-woman-lead-the-uns
  -next-cha@cambridge-events
-DTSTAMP:20261210T140152Z
+DTSTAMP:20261210T194301Z
 DTSTART;TZID=Europe/London:20261215T193000
 DTEND;TZID=Europe/London:20261215T210000
 SUMMARY:Race for the next UN Secretary-General: Will a woman lead the UN’
@@ -88,7 +69,7 @@ DESCRIPTION:Centre for Geopolitics\nHighlight: Senior figure speaking (Secr
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-273975@cambridge-events
-DTSTAMP:20261210T140152Z
+DTSTAMP:20261210T194301Z
 DTSTART;TZID=Europe/London:20270119T140000
 DTEND;TZID=Europe/London:20270119T150000
 SUMMARY:Counterfeit Procedure: How 'Digital Arrest' Fraud Simulates the Sta
@@ -116,7 +97,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:centre-chinas-ai-governance-political-narratives-and-geopolitical-ambit
  ions@cambridge-events
-DTSTAMP:20261210T140152Z
+DTSTAMP:20261210T194301Z
 DTSTART;TZID=Europe/London:20270128T140000
 DTEND;TZID=Europe/London:20270128T153000
 SUMMARY:China’s AI governance: Political narratives and geopolitical ambi
@@ -130,7 +111,7 @@ DESCRIPTION:Centre for Geopolitics\nTopics: Politics\, International\, Poli
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-274488@cambridge-events
-DTSTAMP:20261210T140152Z
+DTSTAMP:20261210T194301Z
 DTSTART;TZID=Europe/London:20270201T170000
 DTEND;TZID=Europe/London:20270201T190000
 SUMMARY:How the UK navigated the 1973 oil shock through debt\, diplomacy an
@@ -156,7 +137,7 @@ DESCRIPTION:Speaker: James Sladden\, University of Cambridge\nFinancial His
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-273981@cambridge-events
-DTSTAMP:20261210T140152Z
+DTSTAMP:20261210T194301Z
 DTSTART;TZID=Europe/London:20270216T163000
 DTEND;TZID=Europe/London:20270216T180000
 SUMMARY:The Salmon Industry in Alaska and Corporate Colonialism: Two Histor
@@ -170,7 +151,7 @@ DESCRIPTION:Speaker: Maximilien Zahnd (Law\, University of Warwick)\nScott
 END:VEVENT
 BEGIN:VEVENT
 UID:elab-6b02f9c9af04e33bd3f411ce@cambridge-events
-DTSTAMP:20261210T140152Z
+DTSTAMP:20261210T194301Z
 DTSTART;TZID=Europe/London:20270225T173000
 DTEND;TZID=Europe/London:20270225T183000
 SUMMARY:Building the Future: Technology and Innovation with Kathleen Fisher
@@ -188,7 +169,7 @@ DESCRIPTION:King's Entrepreneurship Lab (King's E-Lab)\nHighlight: Senior f
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-273872@cambridge-events
-DTSTAMP:20261210T140152Z
+DTSTAMP:20261210T194301Z
 DTSTART;TZID=Europe/London:20270309T160000
 DTEND;TZID=Europe/London:20270309T180000
 SUMMARY:Cold War - hot heritage? Making sense of the Cold War in the High N
@@ -200,5 +181,19 @@ DESCRIPTION:Speaker: Holger Nehring (History & Heritage\, University of Sti
  rling)\nScott Polar Research Institute - HCEP (Histories\, Cultures\, Envi
  ronments and Politics) Research Seminars\nTopics: Politics\, International
  \nDetails: https://talks.cam.ac.uk/talk/index/273872/
+END:VEVENT
+BEGIN:VEVENT
+UID:centre-2027-baltic-symposium-1975-helsinki-accords-and-the-baltic@cambr
+ idge-events
+DTSTAMP:20261210T194301Z
+DTSTART;TZID=Europe/London:20270408T090000
+DTEND;TZID=Europe/London:20270408T183000
+SUMMARY:2027 Baltic Symposium: ‘1975 Helsinki Accords and the Baltic’
+URL:https://www.cfg.cam.ac.uk/events/2027-baltic-symposium-1975-helsinki-ac
+ cords-and-the-baltic/
+CATEGORIES:International
+DESCRIPTION:Centre for Geopolitics\nTopics: International\nDetails: https:/
+ /www.cfg.cam.ac.uk/events/2027-baltic-symposium-1975-helsinki-accords-and-
+ the-baltic/
 END:VEVENT
 END:VCALENDAR

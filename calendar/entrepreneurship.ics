@@ -25,27 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:elab-6b087f41842ab15edaff34f1@cambridge-events
-DTSTAMP:20261210T140152Z
-DTSTART;TZID=Europe/London:20261210T173000
-DTEND;TZID=Europe/London:20261210T183000
-SUMMARY:Food Security and Innovation with Henry Dimbleby (Co-Founder of LEO
- N)
-LOCATION:King's College\, King's Parade
-URL:https://www.kingselab.org/all-events/henry-dimbleby
-CATEGORIES:Politics,International,Entrepreneurship
-DESCRIPTION:King's Entrepreneurship Lab (King's E-Lab)\nTopics: Politics\, 
- International\, Entrepreneurship\nDetails: https://www.kingselab.org/all-e
- vents/henry-dimbleby\nSign-up needed: https://www.eventbrite.co.uk/e/20058
- 63418481?aff=oddtdtcreator\nJoin us for our final fireside of the year wit
- h Henry Dimbleby\, who set out to prove that fast food could be good food 
- when he co-founded LEON\, and he has spent the years since trying to chang
- e how Britain eats\, first as a government adviser and author of the Natio
- nal Food Strategy\, and now as an investor.
-END:VEVENT
-BEGIN:VEVENT
 UID:jbs-pitch-judge-1-winter-2027@cambridge-events
-DTSTAMP:20261210T140152Z
+DTSTAMP:20261210T194301Z
 DTSTART;TZID=Europe/London:20270114T160000
 DTEND;TZID=Europe/London:20270114T173000
 SUMMARY:Pitch @ Judge #1 – Winter 2027
@@ -58,7 +39,7 @@ DESCRIPTION:Accelerate Cambridge On-campus events\nTopics: Law\, Entreprene
 END:VEVENT
 BEGIN:VEVENT
 UID:jbs-pitch-judge-2-winter-2027@cambridge-events
-DTSTAMP:20261210T140152Z
+DTSTAMP:20261210T194301Z
 DTSTART;TZID=Europe/London:20270128T160000
 DTEND;TZID=Europe/London:20270128T173000
 SUMMARY:Pitch @ Judge #2 – Winter 2027
@@ -71,7 +52,7 @@ DESCRIPTION:Accelerate Cambridge On-campus events\nTopics: Law\, Entreprene
 END:VEVENT
 BEGIN:VEVENT
 UID:jbs-pitch-judge-3-winter-2027@cambridge-events
-DTSTAMP:20261210T140152Z
+DTSTAMP:20261210T194301Z
 DTSTART;TZID=Europe/London:20270211T160000
 DTEND;TZID=Europe/London:20270211T173000
 SUMMARY:Pitch @ Judge #3 – Winter 2027
@@ -84,7 +65,7 @@ DESCRIPTION:Accelerate Cambridge On-campus events\nTopics: Law\, Entreprene
 END:VEVENT
 BEGIN:VEVENT
 UID:jbs-pitch-judge-4-winter-2027@cambridge-events
-DTSTAMP:20261210T140152Z
+DTSTAMP:20261210T194301Z
 DTSTART;TZID=Europe/London:20270225T160000
 DTEND;TZID=Europe/London:20270225T173000
 SUMMARY:Pitch @ Judge #4 – Winter 2027
@@ -97,7 +78,7 @@ DESCRIPTION:Accelerate Cambridge On-campus events\nTopics: Law\, Entreprene
 END:VEVENT
 BEGIN:VEVENT
 UID:elab-6b02f9c9af04e33bd3f411ce@cambridge-events
-DTSTAMP:20261210T140152Z
+DTSTAMP:20261210T194301Z
 DTSTART;TZID=Europe/London:20270225T173000
 DTEND;TZID=Europe/London:20270225T183000
 SUMMARY:Building the Future: Technology and Innovation with Kathleen Fisher
@@ -115,7 +96,7 @@ DESCRIPTION:King's Entrepreneurship Lab (King's E-Lab)\nHighlight: Senior f
 END:VEVENT
 BEGIN:VEVENT
 UID:jbs-frontier-tech-female-founders-day@cambridge-events
-DTSTAMP:20261210T140152Z
+DTSTAMP:20261210T194301Z
 DTSTART;TZID=Europe/London:20270308T084500
 DTEND;TZID=Europe/London:20270308T173000
 SUMMARY:Frontier Tech Female Founders Day
@@ -132,7 +113,7 @@ DESCRIPTION:Accelerate Cambridge Entrepreneurship events\nTopics: Entrepren
 END:VEVENT
 BEGIN:VEVENT
 UID:jbs-pitch-judge-5-winter-2027@cambridge-events
-DTSTAMP:20261210T140152Z
+DTSTAMP:20261210T194301Z
 DTSTART;TZID=Europe/London:20270311T160000
 DTEND;TZID=Europe/London:20270311T173000
 SUMMARY:Pitch @ Judge #5 – Winter 2027
