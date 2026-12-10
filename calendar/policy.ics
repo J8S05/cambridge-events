@@ -25,47 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:talks-274394@cambridge-events
-DTSTAMP:20261210T015459Z
-DTSTART;TZID=Europe/London:20270114T141500
-DTEND;TZID=Europe/London:20270114T150000
-SUMMARY:Working with Government and Policy Makers
-LOCATION:Seminar Room 1\, Newton Institute
-URL:https://talks.cam.ac.uk/talk/index/274394/
-CATEGORIES:Politics,Policy
-DESCRIPTION:Speaker: Julia Gog (University of Cambridge)\nIsaac Newton Inst
- itute Seminar Series\nTopics: Politics\, Policy\nDetails: https://talks.ca
- m.ac.uk/talk/index/274394/
-END:VEVENT
-BEGIN:VEVENT
-UID:talks-273723@cambridge-events
-DTSTAMP:20261210T015459Z
-DTSTART;TZID=Europe/London:20270120T180000
-DTEND;TZID=Europe/London:20270120T193000
-SUMMARY:St Catharine's Political Economy Seminar -Professor Riccardo Cresce
- nzi - Title tbc
-LOCATION:The Ramsden Room\, St Catharine's College
-URL:https://talks.cam.ac.uk/talk/index/273723/
-CATEGORIES:Law,Politics,Policy
-DESCRIPTION:Speaker: Professor Riccardo Crescenzi \, London School of Econo
- mics\nSt Catharine's Political Economy Seminar Series\nTopics: Law\, Polit
- ics\, Policy\nDetails: https://talks.cam.ac.uk/talk/index/273723/\nSpeaker
- : -Professor Riccardo Crescenzi \n Talk Title: tbc\n Time: 18:00 -19:30 \n
-  Location: Ramsden room\, St Catharine's College \n The seminar series is 
- supported by the Cambridge Political Economy Society and the Economics and
-  Policy Group at the Cambridge Judge Business School. \n\n Talk Overview: 
- tbc\n\n Speaker Overview: \n Riccardo Crescenzi is a Professor of Economic
-  Geography at the London School of Economics and Political Science (LSE)\,
-  UK. He has been a European Research Council (ERC) grant holder\, leading 
- a major five-year research project on foreign direct investment (FDI)\, gl
- obal value chains (GVCs) and their territorial impacts across the globe. H
- e is currently the LSE Principal Investigator of a large collaborative res
- earch project funded by Horizon Europe and UK Research and Innovation (UKR
- I) on inequalities in the era of global megatrends.
-END:VEVENT
-BEGIN:VEVENT
 UID:jbs-eei-the-behavioural-economics-of-social-media-bans@cambridge-events
-DTSTAMP:20261210T015459Z
+DTSTAMP:20261210T082050Z
 DTSTART;TZID=Europe/London:20270128T123000
 DTEND;TZID=Europe/London:20270128T140000
 SUMMARY:The behavioural economics of social media bans
@@ -82,7 +43,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:centre-chinas-ai-governance-political-narratives-and-geopolitical-ambit
  ions@cambridge-events
-DTSTAMP:20261210T015459Z
+DTSTAMP:20261210T082050Z
 DTSTART;TZID=Europe/London:20270128T140000
 DTEND;TZID=Europe/London:20270128T153000
 SUMMARY:China’s AI governance: Political narratives and geopolitical ambi
@@ -95,9 +56,29 @@ DESCRIPTION:Centre for Geopolitics\nTopics: Politics\, International\, Poli
  al-narratives-and-geopolitical-ambitions/
 END:VEVENT
 BEGIN:VEVENT
+UID:eb-2005878465487@cambridge-events
+DTSTAMP:20261210T082050Z
+DTSTART;TZID=Europe/London:20270205T160000
+DTEND;TZID=Europe/London:20270205T180000
+SUMMARY:Tort Law and Climate Change - Cambridge Seminar Series Law & Climat
+ e Crisis
+LOCATION:David Attenborough Building\, Pembroke Street\, Cambridge\, CB2 3Q
+ Z
+URL:https://www.eventbrite.co.uk/e/tort-law-and-climate-change-cambridge-se
+ minar-series-law-climate-crisis-tickets-2005878465487
+CATEGORIES:Law,Policy
+DESCRIPTION:The Centre for Climate Engagement at Hughes Hall\nHighlight: Se
+ nior figure speaking (Lord)\nTopics: Law\, Policy\nDetails: https://www.ev
+ entbrite.co.uk/e/tort-law-and-climate-change-cambridge-seminar-series-law-
+ climate-crisis-tickets-2005878465487\nSign-up needed: https://www.eventbri
+ te.co.uk/e/tort-law-and-climate-change-cambridge-seminar-series-law-climat
+ e-crisis-tickets-2005878465487\nIn this seminar\, Lord Philip Sales (UK Su
+ preme Court) examines tort law in the context of climate change.
+END:VEVENT
+BEGIN:VEVENT
 UID:jbs-storytelling-and-behavioural-change-in-the-age-of-ai@cambridge-even
  ts
-DTSTAMP:20261210T015459Z
+DTSTAMP:20261210T082050Z
 DTSTART;TZID=Europe/London:20270225T164500
 DTEND;TZID=Europe/London:20270225T180000
 SUMMARY:Storytelling and behavioural change in the age of AI
@@ -112,33 +93,28 @@ DESCRIPTION:El-Erian Institute of Behavioural Economics and Policy events O
   change in a shifting\, AI-driven world.
 END:VEVENT
 BEGIN:VEVENT
-UID:talks-274399@cambridge-events
-DTSTAMP:20261210T015459Z
-DTSTART;TZID=Europe/London:20270304T090000
-DTEND;TZID=Europe/London:20270304T123000
-SUMMARY:Writing Policy Impact into Funding Applications
-LOCATION:West Hub\, JJ Thomson Ave\, Cambridge CB3 0US
-URL:https://talks.cam.ac.uk/talk/index/274399/
-CATEGORIES:Policy,Rights & Justice
-DESCRIPTION:Speaker: CSaP\nCambridge Reproduction\nTopics: Policy\, Rights 
- & Justice\nDetails: https://talks.cam.ac.uk/talk/index/274399/\nA workshop
-  from CSaP and Cambridge Reproduction\n Join the Centre for Science and Po
- licy (CSaP) and Cambridge Reproduction's Policy and Reproductive Justice T
- heme for an interactive workshop exploring how researchers can identify\, 
- develop and communicate the policy relevance of their work.\n Funders incr
- easingly expect researchers to demonstrate how their research may inform p
- olicy\, influence practice\, or contribute to societal outcomes. This work
- shop will help participants understand what policy impact looks like in pr
- actice and how to effectively articulate policy pathways and outcomes with
- in funding applications.\n Through practical examples\, case studies and i
- nteractive discussion\, participants will explore approaches to policy eng
- agement\, learn how research can contribute to policy development\, and ga
- in tools for incorporating policy impact into project design from the outs
- et.\n The wor
+UID:eb-2005644392368@cambridge-events
+DTSTAMP:20261210T082050Z
+DTSTART;TZID=Europe/London:20270226T160000
+DTEND;TZID=Europe/London:20270226T180000
+SUMMARY:Climate Change and Comparative Law - Seminar Series Law & Climate C
+ risis
+LOCATION:David Attenborough Building\, Pembroke Street\, Cambridge\, CB2 3Q
+ Z
+URL:https://www.eventbrite.co.uk/e/climate-change-and-comparative-law-semin
+ ar-series-law-climate-crisis-tickets-2005644392368
+CATEGORIES:Law,Policy
+DESCRIPTION:The Centre for Climate Engagement at Hughes Hall\nTopics: Law\,
+  Policy\nDetails: https://www.eventbrite.co.uk/e/climate-change-and-compar
+ ative-law-seminar-series-law-climate-crisis-tickets-2005644392368\nSign-up
+  needed: https://www.eventbrite.co.uk/e/climate-change-and-comparative-law
+ -seminar-series-law-climate-crisis-tickets-2005644392368\nIn this seminar\
+ , Dr Ivano Alogna examines the methodological and epistemological challeng
+ es that climate change poses for comparative law.
 END:VEVENT
 BEGIN:VEVENT
 UID:bennett-why-dont-we-just-do-it@cambridge-events
-DTSTAMP:20261210T015459Z
+DTSTAMP:20261210T082050Z
 DTSTART;TZID=Europe/London:20270310T180000
 DTEND;TZID=Europe/London:20270310T190000
 SUMMARY:Why don’t we just do it?
@@ -155,8 +131,45 @@ DESCRIPTION:Bennett School of Public Policy\nHighlight: Senior figure speak
   do to reclaim control of our health and the planet’s.
 END:VEVENT
 BEGIN:VEVENT
+UID:eb-2005785615771@cambridge-events
+DTSTAMP:20261210T082050Z
+DTSTART;TZID=Europe/London:20270311T130000
+DTEND;TZID=Europe/London:20270311T170000
+SUMMARY:Advancing Climate\, Nature and Land Governance
+LOCATION:University of Cambridge\, Trinity Lane\, Cambridge\, CB2 1TN
+URL:https://www.eventbrite.ca/e/advancing-climate-nature-and-land-governanc
+ e-tickets-2005785615771
+CATEGORIES:Law,International,Policy
+DESCRIPTION:The Centre for International Sustainable Development Law (CISDL
+ )\nTopics: Law\, International\, Policy\nDetails: https://www.eventbrite.c
+ a/e/advancing-climate-nature-and-land-governance-tickets-2005785615771\nSi
+ gn-up needed: https://www.eventbrite.ca/e/advancing-climate-nature-and-lan
+ d-governance-tickets-2005785615771\nAdvancing Climate\, Nature and Land Go
+ vernance: International Law and Policy Experts Roundtables
+END:VEVENT
+BEGIN:VEVENT
+UID:eb-2006247933576@cambridge-events
+DTSTAMP:20261210T082050Z
+DTSTART;TZID=Europe/London:20270312T160000
+DTEND;TZID=Europe/London:20270312T180000
+SUMMARY:Climate Change and Human Rights Law -  Seminar Series Law & Climate
+  Crisis
+LOCATION:David Attenborough Building\, Pembroke Street\, Cambridge\, CB2 3Q
+ Z
+URL:https://www.eventbrite.co.uk/e/climate-change-and-human-rights-law-semi
+ nar-series-law-climate-crisis-tickets-2006247933576
+CATEGORIES:Law,Policy,Rights & Justice
+DESCRIPTION:The Centre for Climate Engagement at Hughes Hall\nTopics: Law\,
+  Policy\, Rights & Justice\nDetails: https://www.eventbrite.co.uk/e/climat
+ e-change-and-human-rights-law-seminar-series-law-climate-crisis-tickets-20
+ 06247933576\nSign-up needed: https://www.eventbrite.co.uk/e/climate-change
+ -and-human-rights-law-seminar-series-law-climate-crisis-tickets-2006247933
+ 576\nThis seminar features Professor Annalisa Savaresi (University of East
+ ern Finland\, University of Stirling)
+END:VEVENT
+BEGIN:VEVENT
 UID:bennett-annual-conference-2027@cambridge-events
-DTSTAMP:20261210T015459Z
+DTSTAMP:20261210T082050Z
 DTSTART;TZID=Europe/London:20270408T094500
 DTEND;TZID=Europe/London:20270408T183000
 SUMMARY:Bennett School of Public Policy Annual Conference 2027

@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:elab-6b087f41842ab15edaff34f1@cambridge-events
-DTSTAMP:20261210T015459Z
+DTSTAMP:20261210T082050Z
 DTSTART;TZID=Europe/London:20261210T173000
 DTEND;TZID=Europe/London:20261210T183000
 SUMMARY:Food Security and Innovation with Henry Dimbleby (Co-Founder of LEO
@@ -44,48 +44,43 @@ DESCRIPTION:King's Entrepreneurship Lab (King's E-Lab)\nTopics: Politics\,
  nal Food Strategy\, and now as an investor.
 END:VEVENT
 BEGIN:VEVENT
-UID:talks-274394@cambridge-events
-DTSTAMP:20261210T015459Z
-DTSTART;TZID=Europe/London:20270114T141500
-DTEND;TZID=Europe/London:20270114T150000
-SUMMARY:Working with Government and Policy Makers
-LOCATION:Seminar Room 1\, Newton Institute
-URL:https://talks.cam.ac.uk/talk/index/274394/
-CATEGORIES:Politics,Policy
-DESCRIPTION:Speaker: Julia Gog (University of Cambridge)\nIsaac Newton Inst
- itute Seminar Series\nTopics: Politics\, Policy\nDetails: https://talks.ca
- m.ac.uk/talk/index/274394/
+UID:eb-2004895868513@cambridge-events
+DTSTAMP:20261210T082050Z
+DTSTART;TZID=Europe/London:20261217T173000
+DTEND;TZID=Europe/London:20261217T190000
+SUMMARY:An Evening with Max Czollek: Reading & Discussion
+LOCATION:Milton Road Library\, Ascham Road\, Cambridge\, CB4 2BD
+URL:https://www.eventbrite.co.uk/e/an-evening-with-max-czollek-reading-disc
+ ussion-tickets-2004895868513
+CATEGORIES:Politics
+DESCRIPTION:Filiz Yildirim\nTopics: Politics\nDetails: https://www.eventbri
+ te.co.uk/e/an-evening-with-max-czollek-reading-discussion-tickets-20048958
+ 68513\nSign-up needed: https://www.eventbrite.co.uk/e/an-evening-with-max-
+ czollek-reading-discussion-tickets-2004895868513\nJoin us for an evening w
+ ith writer and political theorist Max Czollek\, one of the most incisive v
+ oices in Germany on memory and belonging
 END:VEVENT
 BEGIN:VEVENT
-UID:talks-273723@cambridge-events
-DTSTAMP:20261210T015459Z
-DTSTART;TZID=Europe/London:20270120T180000
-DTEND;TZID=Europe/London:20270120T193000
-SUMMARY:St Catharine's Political Economy Seminar -Professor Riccardo Cresce
- nzi - Title tbc
-LOCATION:The Ramsden Room\, St Catharine's College
-URL:https://talks.cam.ac.uk/talk/index/273723/
-CATEGORIES:Law,Politics,Policy
-DESCRIPTION:Speaker: Professor Riccardo Crescenzi \, London School of Econo
- mics\nSt Catharine's Political Economy Seminar Series\nTopics: Law\, Polit
- ics\, Policy\nDetails: https://talks.cam.ac.uk/talk/index/273723/\nSpeaker
- : -Professor Riccardo Crescenzi \n Talk Title: tbc\n Time: 18:00 -19:30 \n
-  Location: Ramsden room\, St Catharine's College \n The seminar series is 
- supported by the Cambridge Political Economy Society and the Economics and
-  Policy Group at the Cambridge Judge Business School. \n\n Talk Overview: 
- tbc\n\n Speaker Overview: \n Riccardo Crescenzi is a Professor of Economic
-  Geography at the London School of Economics and Political Science (LSE)\,
-  UK. He has been a European Research Council (ERC) grant holder\, leading 
- a major five-year research project on foreign direct investment (FDI)\, gl
- obal value chains (GVCs) and their territorial impacts across the globe. H
- e is currently the LSE Principal Investigator of a large collaborative res
- earch project funded by Horizon Europe and UK Research and Innovation (UKR
- I) on inequalities in the era of global megatrends.
+UID:eb-2003211686078@cambridge-events
+DTSTAMP:20261210T082050Z
+DTSTART;TZID=Europe/London:20270120T183000
+DTEND;TZID=Europe/London:20270120T203000
+SUMMARY:It's not drought\, it's pillage
+LOCATION:German Lutheran Church\, 4 Shaftesbury Road\, Cambridge\, CB2 8BW
+URL:https://www.eventbrite.co.uk/e/its-not-drought-its-pillage-tickets-2003
+ 211686078
+CATEGORIES:Politics
+DESCRIPTION:Friends of the Cam\nTopics: Politics\nDetails: https://www.even
+ tbrite.co.uk/e/its-not-drought-its-pillage-tickets-2003211686078\nSign-up 
+ needed: https://www.eventbrite.co.uk/e/its-not-drought-its-pillage-tickets
+ -2003211686078\nWhat we can learn from exploring the links between environ
+ mental damage caused by Big Tech and water protest movements in Latin Amer
+ ica.
 END:VEVENT
 BEGIN:VEVENT
 UID:centre-chinas-ai-governance-political-narratives-and-geopolitical-ambit
  ions@cambridge-events
-DTSTAMP:20261210T015459Z
+DTSTAMP:20261210T082050Z
 DTSTART;TZID=Europe/London:20270128T140000
 DTEND;TZID=Europe/London:20270128T153000
 SUMMARY:China’s AI governance: Political narratives and geopolitical ambi
@@ -96,142 +91,5 @@ CATEGORIES:Politics,International,Policy
 DESCRIPTION:Centre for Geopolitics\nTopics: Politics\, International\, Poli
  cy\nDetails: https://www.cfg.cam.ac.uk/events/chinas-ai-governance-politic
  al-narratives-and-geopolitical-ambitions/
-END:VEVENT
-BEGIN:VEVENT
-UID:talks-274488@cambridge-events
-DTSTAMP:20261210T015459Z
-DTSTART;TZID=Europe/London:20270201T170000
-DTEND;TZID=Europe/London:20270201T190000
-SUMMARY:How the UK navigated the 1973 oil shock through debt\, diplomacy an
- d the Eurodollar market
-LOCATION:Bradfield Room\, Darwin College
-URL:https://talks.cam.ac.uk/talk/index/274488/
-CATEGORIES:Politics,International
-DESCRIPTION:Speaker: James Sladden\, University of Cambridge\nFinancial His
- tory Seminar\nTopics: Politics\, International\nDetails: https://talks.cam
- .ac.uk/talk/index/274488/\nThis talk charts the lead up to\, and the after
- math of\, the 1973 oil shock and how the British government navigated its 
- impact up until 1978. The talk explores four stories. First\, prompted by 
- an assessment from the Joint Intelligence Committee\, how Whitehall and th
- e Bank of England thought about the financial surpluses that the oil produ
- cing countries of the Middle East were accumulating in the early 1970s. Se
- cond\, the British government’s debt strategy in the wake of the oil sho
- ck - borrowing until the revenues from North Sea oil came online. Part of 
- that borrowing strategy was the ‘Central Bank Network’\, a discreet re
- lationship between the Bank of England\, HM Treasury and the Saudi Arabian
-  Monetary Authority (SAMA)\, through which SAMA lent directly to UK public
-  bodies. Third\, the talk explores the diplomatic efforts to navigate the 
- crisis which challenged the power of the industrialise
-END:VEVENT
-BEGIN:VEVENT
-UID:talks-273737@cambridge-events
-DTSTAMP:20261210T015459Z
-DTSTART;TZID=Europe/London:20270209T180000
-DTEND;TZID=Europe/London:20270209T193000
-SUMMARY:St Catharine's Political Economy Seminar - Professor Andrés Rodrí
- guez-Pose  -The two geographies of artificial intelligence: AI invention\,
-  AI use and regional economic performance in Europe- title tbc
-LOCATION:The Ramsden Room\, St Catharine's College
-URL:https://talks.cam.ac.uk/talk/index/273737/
-CATEGORIES:Politics
-DESCRIPTION:Speaker: Professor Andrés Rodríguez-Pose\, London School of E
- conomics\nSt Catharine's Political Economy Seminar Series\nTopics: Politic
- s\nDetails: https://talks.cam.ac.uk/talk/index/273737/\nSpeaker: Professor
-  Andrés Rodríguez-Pose\n Talk Title: The two geographies of artificial i
- ntelligence: AI invention\, AI use and regional economic performance in Eu
- rope\n Time: 18:00 -19:30 \n Location: Ramsden room\, St Catharine's Colle
- ge \n The seminar series is supported by the Cambridge Political Economy S
- ociety and the Economics and Policy Group at the Cambridge Judge Business 
- School. \n\n Talk Overview: :\n Artificial intelligence (AI) is expected t
- o raise economic performance. Much less is known about where in Europe its
-  economic returns land. This article distinguishes between AI invention 
- —the creation of new AI technologies— and AI use —their deployment i
- n production— and asks which of the two is associated with regional econ
- omic performance. AI invention is measured through AI patent applications 
- and AI use through AI labor demand\, the number of AI-skill mentions per 1
- \,000 online job 
-END:VEVENT
-BEGIN:VEVENT
-UID:talks-274489@cambridge-events
-DTSTAMP:20261210T015459Z
-DTSTART;TZID=Europe/London:20270215T170000
-DTEND;TZID=Europe/London:20270215T190000
-SUMMARY:Between credibility and sovereignty: Britain and European monetary 
- cooperation\, 1979–92
-LOCATION:Bradfield Room\, Darwin College
-URL:https://talks.cam.ac.uk/talk/index/274489/
-CATEGORIES:Politics
-DESCRIPTION:Speaker: Dr Juliane Clegg\, University of Stuttgart\nFinancial 
- History Seminar\nTopics: Politics\nDetails: https://talks.cam.ac.uk/talk/i
- ndex/274489/\nWhat could Britain gain by linking sterling more closely to 
- other European currencies? This question was at the centre of the British 
- debate on participation in the Exchange Rate Mechanism (ERM) of the Europe
- an Monetary System from 1979 onwards. The talk traces this debate up to 19
- 92\, examining the interplay between monetary and European policy objectiv
- es. Drawing on extensive archival research in Britain and Germany\, it con
- siders the British government\, the Bank of England and other political an
- d economic actors.\n The study challenges the conventional distinction bet
- ween economic and political motives. It shows how closely monetary\, Europ
- ean and party-political considerations were intertwined\, how arguments we
- re deployed strategically\, and how their relative weight shifted. While t
- he initial focus was on price stability and the credibility of monetary po
- licy\, national sovereignty came t
-END:VEVENT
-BEGIN:VEVENT
-UID:talks-273981@cambridge-events
-DTSTAMP:20261210T015459Z
-DTSTART;TZID=Europe/London:20270216T163000
-DTEND;TZID=Europe/London:20270216T180000
-SUMMARY:The Salmon Industry in Alaska and Corporate Colonialism: Two Histor
- ical Case Studies
-URL:https://talks.cam.ac.uk/talk/index/273981/
-CATEGORIES:Politics,International
-DESCRIPTION:Speaker: Maximilien Zahnd (Law\, University of Warwick)\nScott 
- Polar Research Institute - HCEP (Histories\, Cultures\, Environments and P
- olitics) Research Seminars\nTopics: Politics\, International\nDetails: htt
- ps://talks.cam.ac.uk/talk/index/273981/
-END:VEVENT
-BEGIN:VEVENT
-UID:talks-274527@cambridge-events
-DTSTAMP:20261210T015459Z
-DTSTART;TZID=Europe/London:20270225T160000
-DTEND;TZID=Europe/London:20270225T170000
-SUMMARY:Selection Events Shaping Serum Antibody Responses to Infection and 
- Immunisation
-LOCATION:Lecture Theatre\, Jeffrey Cheah Biomedical Centre\, Cambridge Biom
- edical Campus
-URL:https://talks.cam.ac.uk/talk/index/274527/
-CATEGORIES:Politics
-DESCRIPTION:Speaker: Prof Oliver Bannard\, Professor of Adaptive Immunity\,
-  Nuffield Department of Medicine\, University of Oxford\nCambridge Immunol
- ogy Network Seminar Series\nTopics: Politics\nDetails: https://talks.cam.a
- c.uk/talk/index/274527/\nThis Cambridge Immunology Network Seminar will ta
- ke place on Thursday 25th February 2027 \, starting at 4:00pm \, in the Gr
- ound Floor Lecture Theatre\, JCBC\, Cambridge\n Title: Selection Events Sh
- aping Serum Antibody Responses to Infection and Immunisation\n Speaker : P
- rof Oliver Bannard\, Professor of Adaptive Immunity\, Nuffield Department 
- of Medicine\, University of Oxford\n Abstract: Germinal centres (GCs) are 
- specialised\, transient structures that form in secondary lymphoid organs 
- during immune responses. Within GCs\, B cells undergo antibody affinity ma
- turation through the coupled processes of somatic hypermutation\, affinity
- -based selection\, and clonal expansion. Although these affinity-maturing 
- B cells do not themselves provide long-term immunity\, they give rise to m
- emory B cells and antibody-secreting plasma cells that underpin durable hu
- moral immune protection. In this talk\, I will discus
-END:VEVENT
-BEGIN:VEVENT
-UID:talks-273872@cambridge-events
-DTSTAMP:20261210T015459Z
-DTSTART;TZID=Europe/London:20270309T160000
-DTEND;TZID=Europe/London:20270309T180000
-SUMMARY:Cold War - hot heritage? Making sense of the Cold War in the High N
- orth
-LOCATION:Scott Polar Research Institute\, Lecture Theatre
-URL:https://talks.cam.ac.uk/talk/index/273872/
-CATEGORIES:Politics,International
-DESCRIPTION:Speaker: Holger Nehring (History & Heritage\, University of Sti
- rling)\nScott Polar Research Institute - HCEP (Histories\, Cultures\, Envi
- ronments and Politics) Research Seminars\nTopics: Politics\, International
- \nDetails: https://talks.cam.ac.uk/talk/index/273872/
 END:VEVENT
 END:VCALENDAR
