@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T08:20",
+ "generated": "2026-12-10T14:01",
  "topics": [
   "Law",
   "Politics",
@@ -16,14 +16,6 @@
    "ok": true,
    "count": 0
   },
-  "EA Cambridge": {
-   "ok": true,
-   "count": 0
-  },
-  "King's E-Lab": {
-   "ok": true,
-   "count": 2
-  },
   "POLIS (Politics & International Studies)": {
    "ok": true,
    "count": 0
@@ -32,9 +24,17 @@
    "ok": true,
    "count": 0
   },
+  "EA Cambridge": {
+   "ok": true,
+   "count": 0
+  },
   "Faculty of Law": {
    "ok": true,
    "count": 0
+  },
+  "King's E-Lab": {
+   "ok": true,
+   "count": 2
   },
   "Judge Business School": {
    "ok": true,
@@ -58,14 +58,37 @@
   },
   "Eventbrite": {
    "ok": true,
-   "count": 12
+   "count": 0,
+   "note": "HTTP 405"
   },
   "talks.cam": {
    "ok": true,
-   "count": 0
+   "count": 11
   }
  },
  "events": [
+  {
+   "id": "talks-273494",
+   "title": "Grid-based state preparation methods and general resource estimation tools for quantum chemistry on quantum computers",
+   "start": "2026-12-10T12:30",
+   "end": "2026-12-10T14:00",
+   "allDay": false,
+   "venue": "Todd-Hamied Room, Department of Chemistry, Cambridge",
+   "speaker": "Annina Lieberherr (Cornell University)",
+   "organiser": "Lila Cadi-Tazi",
+   "series": "Quantum Computing for Quantum Chemistry",
+   "description": "Many fault-tolerant algorithms assume that some suitable initial state can be encoded on a quantum computer with high fidelity. In the first part of my talk I will present a recently developed tensor network state preparation method that can be used to prepare multivariate functions, with applications to grid-based quantum chemistry and finance. In the second part of my talk, I will talk about resource estimation for fault-tolerant algorithms, and the software package QUICHE for resource estimation.",
+   "url": "https://talks.cam.ac.uk/talk/index/273494/",
+   "source": "talks.cam: Quantum Computing for Quantum Chemistry",
+   "sourceGroup": "talks.cam",
+   "booking": null,
+   "topics": [],
+   "alsoListed": [],
+   "access": "",
+   "accessNote": "",
+   "highlight": false,
+   "highlightWhy": []
+  },
   {
    "id": "centre-historys-dead-hand-grip-joseph-ledford-and-daniel-j-sargent-book-talk",
    "title": "‘History’s Dead-Hand Grip’: Joseph Ledford and Daniel J. Sargent (book talk)",
@@ -76,21 +99,16 @@
    "speaker": "",
    "organiser": "Centre for Geopolitics",
    "series": "",
-   "description": "Book talk: Ledford and Sargent on History’s Dead-Hand Grip and how policymakers use – and misuse – the ‘lessons’ of the past.",
+   "description": "",
    "url": "https://www.cfg.cam.ac.uk/events/historys-dead-hand-grip-joseph-ledford-and-daniel-j-sargent-book-talk/",
    "source": "Centre for Geopolitics",
    "sourceGroup": "Research centre",
-   "booking": "https://www.eventbrite.co.uk/e/historys-dead-hand-grip-joseph-ledford-and-daniel-j-sargent-book-talk-tickets-2004581569436",
+   "booking": null,
    "topics": [
     "International"
    ],
-   "alsoListed": [
-    {
-     "source": "Eventbrite: Centre for Geopolitics",
-     "url": "https://www.eventbrite.co.uk/e/historys-dead-hand-grip-joseph-ledford-and-daniel-j-sargent-book-talk-tickets-2004581569436"
-    }
-   ],
-   "access": "register",
+   "alsoListed": [],
+   "access": "",
    "accessNote": "",
    "highlight": false,
    "highlightWhy": []
@@ -115,12 +133,7 @@
     "International",
     "Entrepreneurship"
    ],
-   "alsoListed": [
-    {
-     "source": "Eventbrite: King's College Cambridge",
-     "url": "https://www.eventbrite.co.uk/e/food-security-and-innovation-with-henry-dimbleby-co-founder-of-leon-tickets-2005863418481"
-    }
-   ],
+   "alsoListed": [],
    "access": "register",
    "accessNote": "TICKETS: Register here !",
    "highlight": false,
@@ -151,29 +164,6 @@
    "highlightWhy": []
   },
   {
-   "id": "eb-2004057497924",
-   "title": "Christmas Luminaria 2026",
-   "start": "2026-12-15T17:30",
-   "end": "2026-12-15T18:30",
-   "allDay": false,
-   "venue": "St Catharine's College, Trumpington Street, Cambridge, CB2 1RL",
-   "speaker": "",
-   "organiser": "St Catharine's College Girls' Choir",
-   "series": "",
-   "description": "Experience the wonder and mystery of Christmas at this unique event, in the splendid surroundings of St Catharine's College Main Court.",
-   "url": "https://www.eventbrite.co.uk/e/christmas-luminaria-2026-tickets-2004057497924",
-   "source": "Eventbrite: St Catharine's College Girls' Choir",
-   "sourceGroup": "Eventbrite",
-   "booking": "https://www.eventbrite.co.uk/e/christmas-luminaria-2026-tickets-2004057497924",
-   "topics": [
-    "Law"
-   ],
-   "alsoListed": [],
-   "access": "register",
-   "highlight": false,
-   "highlightWhy": []
-  },
-  {
    "id": "centre-race-for-the-next-un-secretary-general-will-a-woman-lead-the-uns-next-chapter",
    "title": "Race for the next UN Secretary-General: Will a woman lead the UN’s next chapter?",
    "start": "2026-12-15T19:30",
@@ -200,48 +190,27 @@
    ]
   },
   {
-   "id": "eb-2004895868513",
-   "title": "An Evening with Max Czollek: Reading & Discussion",
-   "start": "2026-12-17T17:30",
-   "end": "2026-12-17T19:00",
+   "id": "talks-274394",
+   "title": "Working with Government and Policy Makers",
+   "start": "2027-01-14T14:15",
+   "end": "2027-01-14T15:00",
    "allDay": false,
-   "venue": "Milton Road Library, Ascham Road, Cambridge, CB4 2BD",
-   "speaker": "",
-   "organiser": "Filiz Yildirim",
-   "series": "",
-   "description": "Join us for an evening with writer and political theorist Max Czollek, one of the most incisive voices in Germany on memory and belonging",
-   "url": "https://www.eventbrite.co.uk/e/an-evening-with-max-czollek-reading-discussion-tickets-2004895868513",
-   "source": "Eventbrite: Filiz Yildirim",
-   "sourceGroup": "Eventbrite",
-   "booking": "https://www.eventbrite.co.uk/e/an-evening-with-max-czollek-reading-discussion-tickets-2004895868513",
+   "venue": "Seminar Room 1, Newton Institute",
+   "speaker": "Julia Gog (University of Cambridge)",
+   "organiser": "Robert Barczyk",
+   "series": "Isaac Newton Institute Seminar Series",
+   "description": "",
+   "url": "https://talks.cam.ac.uk/talk/index/274394/",
+   "source": "talks.cam: Isaac Newton Institute Seminar Series",
+   "sourceGroup": "talks.cam",
+   "booking": null,
    "topics": [
-    "Politics"
+    "Politics",
+    "Policy"
    ],
    "alsoListed": [],
-   "access": "register",
-   "highlight": false,
-   "highlightWhy": []
-  },
-  {
-   "id": "eb-2003675707980",
-   "title": "Cambridge AI Academy: Build your own AI Agents",
-   "start": "2026-12-23T18:00",
-   "end": "2026-12-23T20:00",
-   "allDay": false,
-   "venue": "Hills Road Sixth Form College, Hills Road, Cambridge, CB2 8PE",
-   "speaker": "",
-   "organiser": "Marianna & Rifat",
-   "series": "",
-   "description": "Build your own AI agents over a coffee. Bring your laptop, work on projects and share ideas with consultants and entrepreneurs in Cambridge.",
-   "url": "https://www.eventbrite.co.uk/e/cambridge-ai-academy-build-your-own-ai-agents-tickets-2003675707980",
-   "source": "Eventbrite: Marianna & Rifat",
-   "sourceGroup": "Eventbrite",
-   "booking": "https://www.eventbrite.co.uk/e/cambridge-ai-academy-build-your-own-ai-agents-tickets-2003675707980",
-   "topics": [
-    "Entrepreneurship"
-   ],
-   "alsoListed": [],
-   "access": "register",
+   "access": "",
+   "accessNote": "",
    "highlight": false,
    "highlightWhy": []
   },
@@ -271,75 +240,53 @@
    "highlightWhy": []
   },
   {
-   "id": "eb-2003211686078",
-   "title": "It's not drought, it's pillage",
-   "start": "2027-01-20T18:30",
-   "end": "2027-01-20T20:30",
+   "id": "talks-273975",
+   "title": "Counterfeit Procedure: How 'Digital Arrest' Fraud Simulates the State",
+   "start": "2027-01-19T14:00",
+   "end": "2027-01-19T15:00",
    "allDay": false,
-   "venue": "German Lutheran Church, 4 Shaftesbury Road, Cambridge, CB2 8BW",
-   "speaker": "",
-   "organiser": "Friends of the Cam",
-   "series": "",
-   "description": "What we can learn from exploring the links between environmental damage caused by Big Tech and water protest movements in Latin America.",
-   "url": "https://www.eventbrite.co.uk/e/its-not-drought-its-pillage-tickets-2003211686078",
-   "source": "Eventbrite: Friends of the Cam",
-   "sourceGroup": "Eventbrite",
-   "booking": "https://www.eventbrite.co.uk/e/its-not-drought-its-pillage-tickets-2003211686078",
+   "venue": "Webinar & Lecture Theatre 2, Computer Laboratory, William Gates Building",
+   "speaker": "Shakti Avasthy, Indian Police Service",
+   "organiser": "Alexandre Pauwels",
+   "series": "Computer Laboratory Security Seminar",
+   "description": "In the fraud known in India as 'digital arrest', victims are told by people posing as officers of several state agencies that they are under investigation, shown forged orders of the country's highest court, held under continuous video 'custody' for days, and instructed to move their savings into a 'supervised' account for verification. Recorded complaints rose from about 40,000 in 2022 to over 120,000 in 2024. This talk argues that the offence is not impersonation but institutional simulation: what the operators reproduce is not a person but the procedural form by which a state proceeds against a citizen - inter-agency referral, documentary authority, staged adjudication, custody - closely enough that compliance follows from recognising the procedure rather than believing any individual. Victims who verify are captured by the act of verifying. Drawing on one case reconstructed from the investigative record of a police commissionerate in India's National Capital Region, and six comparator cases from the public record, the talk sets out the architecture, the inversion of the burden of proof that makes it durable, and why the single most effective state intervention observed was not an arrest campaign but a public statement of a procedure the state never uses. It closes on the uncomfortable corollary: because the fraud borrows real authority rather than inventing it, its power rises with the capability of the state it imitates.\n Shakti Mohan Avasthy is an officer of the Indian ",
+   "url": "https://talks.cam.ac.uk/talk/index/273975/",
+   "source": "talks.cam: Computer Laboratory Security Seminar",
+   "sourceGroup": "talks.cam",
+   "booking": null,
    "topics": [
-    "Politics"
+    "Law",
+    "International"
    ],
    "alsoListed": [],
-   "access": "register",
+   "access": "",
+   "accessNote": "",
    "highlight": false,
    "highlightWhy": []
   },
   {
-   "id": "eb-2004774391171",
-   "title": "Mackenzie Stuart Lecture 2027",
-   "start": "2027-01-22T17:30",
-   "end": "2027-01-22T18:30",
+   "id": "talks-273723",
+   "title": "St Catharine's Political Economy Seminar -Professor Riccardo Crescenzi - Title tbc",
+   "start": "2027-01-20T18:00",
+   "end": "2027-01-20T19:30",
    "allDay": false,
-   "venue": "Faculty of Law, 10 W Rd, South Cambridgeshire, CB3 9DZ",
-   "speaker": "",
-   "organiser": "Centre for European Legal Studies",
-   "series": "",
-   "description": "CELS hosts an annual public lecture in honour of Lord Mackenzie-Stuart, the first British Judge to be President of the Court of Justice.",
-   "url": "https://www.eventbrite.co.uk/e/mackenzie-stuart-lecture-2027-tickets-2004774391171",
-   "source": "Eventbrite: Centre for European Legal Studies",
-   "sourceGroup": "Eventbrite",
-   "booking": "https://www.eventbrite.co.uk/e/mackenzie-stuart-lecture-2027-tickets-2004774391171",
+   "venue": "The Ramsden Room, St Catharine's College",
+   "speaker": "Professor Riccardo Crescenzi , London School of Economics",
+   "organiser": "Philippa Millerchip",
+   "series": "St Catharine's Political Economy Seminar Series",
+   "description": "Speaker: -Professor Riccardo Crescenzi \n Talk Title: tbc\n Time: 18:00 -19:30 \n Location: Ramsden room, St Catharine's College \n The seminar series is supported by the Cambridge Political Economy Society and the Economics and Policy Group at the Cambridge Judge Business School. \n\n Talk Overview: tbc\n\n Speaker Overview: \n Riccardo Crescenzi is a Professor of Economic Geography at the London School of Economics and Political Science (LSE), UK. He has been a European Research Council (ERC) grant holder, leading a major five-year research project on foreign direct investment (FDI), global value chains (GVCs) and their territorial impacts across the globe. He is currently the LSE Principal Investigator of a large collaborative research project funded by Horizon Europe and UK Research and Innovation (UKRI) on inequalities in the era of global megatrends.",
+   "url": "https://talks.cam.ac.uk/talk/index/273723/",
+   "source": "talks.cam: St Catharine's Political Economy Seminar Series",
+   "sourceGroup": "talks.cam",
+   "booking": null,
    "topics": [
     "Law",
-    "Rights & Justice"
+    "Politics",
+    "Policy"
    ],
    "alsoListed": [],
-   "access": "register",
-   "highlight": true,
-   "highlightWhy": [
-    "Named public lecture",
-    "Senior figure speaking (Lord)"
-   ]
-  },
-  {
-   "id": "eb-2005295974240",
-   "title": "Invent Your Entrepreneurial Self, at Innovate Cambridge",
-   "start": "2027-01-25T17:00",
-   "end": "2027-01-25T19:00",
-   "allDay": false,
-   "venue": "The Glasshouse, Innovate Cambridge, 100 Hills Road, Cambridge, CB2 1LQ",
-   "speaker": "",
-   "organiser": "Katy Tuncer",
-   "series": "",
-   "description": "Tips and stories from Katy Tuncer and Cambridge entrepreneurs as she introduces HUMANUP – the real founder's journey, told as a story.",
-   "url": "https://www.eventbrite.co.uk/e/invent-your-entrepreneurial-self-at-innovate-cambridge-tickets-2005295974240",
-   "source": "Eventbrite: Katy Tuncer",
-   "sourceGroup": "Eventbrite",
-   "booking": "https://www.eventbrite.co.uk/e/invent-your-entrepreneurial-self-at-innovate-cambridge-tickets-2005295974240",
-   "topics": [
-    "Entrepreneurship"
-   ],
-   "alsoListed": [],
-   "access": "register",
+   "access": "",
+   "accessNote": "",
    "highlight": false,
    "highlightWhy": []
   },
@@ -419,30 +366,53 @@
    "highlightWhy": []
   },
   {
-   "id": "eb-2005878465487",
-   "title": "Tort Law and Climate Change - Cambridge Seminar Series Law & Climate Crisis",
-   "start": "2027-02-05T16:00",
-   "end": "2027-02-05T18:00",
+   "id": "talks-274488",
+   "title": "How the UK navigated the 1973 oil shock through debt, diplomacy and the Eurodollar market",
+   "start": "2027-02-01T17:00",
+   "end": "2027-02-01T19:00",
    "allDay": false,
-   "venue": "David Attenborough Building, Pembroke Street, Cambridge, CB2 3QZ",
-   "speaker": "",
-   "organiser": "The Centre for Climate Engagement at Hughes Hall",
-   "series": "",
-   "description": "In this seminar, Lord Philip Sales (UK Supreme Court) examines tort law in the context of climate change.",
-   "url": "https://www.eventbrite.co.uk/e/tort-law-and-climate-change-cambridge-seminar-series-law-climate-crisis-tickets-2005878465487",
-   "source": "Eventbrite: The Centre for Climate Engagement at Hughes Hall",
-   "sourceGroup": "Eventbrite",
-   "booking": "https://www.eventbrite.co.uk/e/tort-law-and-climate-change-cambridge-seminar-series-law-climate-crisis-tickets-2005878465487",
+   "venue": "Bradfield Room, Darwin College",
+   "speaker": "James Sladden, University of Cambridge",
+   "organiser": "Duncan Needham",
+   "series": "Financial History Seminar",
+   "description": "This talk charts the lead up to, and the aftermath of, the 1973 oil shock and how the British government navigated its impact up until 1978. The talk explores four stories. First, prompted by an assessment from the Joint Intelligence Committee, how Whitehall and the Bank of England thought about the financial surpluses that the oil producing countries of the Middle East were accumulating in the early 1970s. Second, the British government’s debt strategy in the wake of the oil shock - borrowing until the revenues from North Sea oil came online. Part of that borrowing strategy was the ‘Central Bank Network’, a discreet relationship between the Bank of England, HM Treasury and the Saudi Arabian Monetary Authority (SAMA), through which SAMA lent directly to UK public bodies. Third, the talk explores the diplomatic efforts to navigate the crisis which challenged the power of the industrialised West. Finally, it reexamines the role of the Eurodollar market and how it moved from niche market to a core part of the international financial system. This created both opportunities and tensions for the UK.",
+   "url": "https://talks.cam.ac.uk/talk/index/274488/",
+   "source": "talks.cam: Financial History Seminar",
+   "sourceGroup": "talks.cam",
+   "booking": null,
    "topics": [
-    "Law",
-    "Policy"
+    "Politics",
+    "International"
    ],
    "alsoListed": [],
-   "access": "register",
-   "highlight": true,
-   "highlightWhy": [
-    "Senior figure speaking (Lord)"
-   ]
+   "access": "",
+   "accessNote": "",
+   "highlight": false,
+   "highlightWhy": []
+  },
+  {
+   "id": "talks-273737",
+   "title": "St Catharine's Political Economy Seminar - Professor Andrés Rodríguez-Pose  -The two geographies of artificial intelligence: AI invention, AI use and regional economic performance in Europe- title tbc",
+   "start": "2027-02-09T18:00",
+   "end": "2027-02-09T19:30",
+   "allDay": false,
+   "venue": "The Ramsden Room, St Catharine's College",
+   "speaker": "Professor Andrés Rodríguez-Pose, London School of Economics",
+   "organiser": "Philippa Millerchip",
+   "series": "St Catharine's Political Economy Seminar Series",
+   "description": "Speaker: Professor Andrés Rodríguez-Pose\n Talk Title: The two geographies of artificial intelligence: AI invention, AI use and regional economic performance in Europe\n Time: 18:00 -19:30 \n Location: Ramsden room, St Catharine's College \n The seminar series is supported by the Cambridge Political Economy Society and the Economics and Policy Group at the Cambridge Judge Business School. \n\n Talk Overview: :\n Artificial intelligence (AI) is expected to raise economic performance. Much less is known about where in Europe its economic returns land. This article distinguishes between AI invention —the creation of new AI technologies— and AI use —their deployment in production— and asks which of the two is associated with regional economic performance. AI invention is measured through AI patent applications and AI use through AI labor demand, the number of AI-skill mentions per 1,000 online job advertisements, drawn from Cedefop’s Skills-OVATE data and validated against firm-level adoption. Because hiring and growth are jointly determined, regional AI labor demand is instrumented with a shift-share prediction based on pre-period industrial structure and national trends in AI hiring by sector. Estimates for 191 European NUTS-2 regions over 2022–2024 reveal a clear asymmetry. Regions with higher AI labor demand grew faster in GDP per capita and labor productivity, with no detectable change in employment. AI patenting shows no association with growth. The two geographies barely overlap:",
+   "url": "https://talks.cam.ac.uk/talk/index/273737/",
+   "source": "talks.cam: St Catharine's Political Economy Seminar Series",
+   "sourceGroup": "talks.cam",
+   "booking": null,
+   "topics": [
+    "Politics"
+   ],
+   "alsoListed": [],
+   "access": "",
+   "accessNote": "",
+   "highlight": false,
+   "highlightWhy": []
   },
   {
    "id": "jbs-pitch-judge-3-winter-2027",
@@ -462,6 +432,79 @@
    "topics": [
     "Law",
     "Entrepreneurship"
+   ],
+   "alsoListed": [],
+   "access": "",
+   "accessNote": "",
+   "highlight": false,
+   "highlightWhy": []
+  },
+  {
+   "id": "talks-274489",
+   "title": "Between credibility and sovereignty: Britain and European monetary cooperation, 1979–92",
+   "start": "2027-02-15T17:00",
+   "end": "2027-02-15T19:00",
+   "allDay": false,
+   "venue": "Bradfield Room, Darwin College",
+   "speaker": "Dr Juliane Clegg, University of Stuttgart",
+   "organiser": "Duncan Needham",
+   "series": "Financial History Seminar",
+   "description": "What could Britain gain by linking sterling more closely to other European currencies? This question was at the centre of the British debate on participation in the Exchange Rate Mechanism (ERM) of the European Monetary System from 1979 onwards. The talk traces this debate up to 1992, examining the interplay between monetary and European policy objectives. Drawing on extensive archival research in Britain and Germany, it considers the British government, the Bank of England and other political and economic actors.\n The study challenges the conventional distinction between economic and political motives. It shows how closely monetary, European and party-political considerations were intertwined, how arguments were deployed strategically, and how their relative weight shifted. While the initial focus was on price stability and the credibility of monetary policy, national sovereignty came to the fore as plans for Economic and Monetary Union took shape.\n The debate also revealed different understandings of sovereignty. Some actors saw ERM membership, or even participation in a monetary union, as a means of expanding rather than restricting Britain’s room for manoeuvre and thus regaining sovereignty. These findings challenge interpretations of British exceptionalism by highlighting the diversity of arguments and showing that the pursuit of national sovereignty did not necessarily entail opposition to European cooperation and integration.",
+   "url": "https://talks.cam.ac.uk/talk/index/274489/",
+   "source": "talks.cam: Financial History Seminar",
+   "sourceGroup": "talks.cam",
+   "booking": null,
+   "topics": [
+    "Politics"
+   ],
+   "alsoListed": [],
+   "access": "",
+   "accessNote": "",
+   "highlight": false,
+   "highlightWhy": []
+  },
+  {
+   "id": "talks-273981",
+   "title": "The Salmon Industry in Alaska and Corporate Colonialism: Two Historical Case Studies",
+   "start": "2027-02-16T16:30",
+   "end": "2027-02-16T18:00",
+   "allDay": false,
+   "venue": "",
+   "speaker": "Maximilien Zahnd (Law, University of Warwick)",
+   "organiser": "Elizabeth Walsh",
+   "series": "Scott Polar Research Institute - HCEP (Histories, Cultures, Environments and Politics) Research Seminars",
+   "description": "",
+   "url": "https://talks.cam.ac.uk/talk/index/273981/",
+   "source": "talks.cam: Scott Polar Research Institute - HCEP (Histories, Cultures, Environments and Politics) Research Seminars",
+   "sourceGroup": "talks.cam",
+   "booking": null,
+   "topics": [
+    "Politics",
+    "International"
+   ],
+   "alsoListed": [],
+   "access": "",
+   "accessNote": "",
+   "highlight": false,
+   "highlightWhy": []
+  },
+  {
+   "id": "talks-274527",
+   "title": "Selection Events Shaping Serum Antibody Responses to Infection and Immunisation",
+   "start": "2027-02-25T16:00",
+   "end": "2027-02-25T17:00",
+   "allDay": false,
+   "venue": "Lecture Theatre, Jeffrey Cheah Biomedical Centre, Cambridge Biomedical Campus",
+   "speaker": "Prof Oliver Bannard, Professor of Adaptive Immunity, Nuffield Department of Medicine, University of Oxford",
+   "organiser": "Liat Churley",
+   "series": "Cambridge Immunology Network Seminar Series",
+   "description": "This Cambridge Immunology Network Seminar will take place on Thursday 25th February 2027 , starting at 4:00pm , in the Ground Floor Lecture Theatre, JCBC, Cambridge\n Title: Selection Events Shaping Serum Antibody Responses to Infection and Immunisation\n Speaker : Prof Oliver Bannard, Professor of Adaptive Immunity, Nuffield Department of Medicine, University of Oxford\n Abstract: Germinal centres (GCs) are specialised, transient structures that form in secondary lymphoid organs during immune responses. Within GCs, B cells undergo antibody affinity maturation through the coupled processes of somatic hypermutation, affinity-based selection, and clonal expansion. Although these affinity-maturing B cells do not themselves provide long-term immunity, they give rise to memory B cells and antibody-secreting plasma cells that underpin durable humoral immune protection. In this talk, I will discuss recent findings that shed light on the mechanisms governing B-cell selection within GCs.\n Host : Professor James Thaventhiran, CITIID, Cambridge\n Refreshments will be available following the seminar.",
+   "url": "https://talks.cam.ac.uk/talk/index/274527/",
+   "source": "talks.cam: Cambridge Immunology Network Seminar Series",
+   "sourceGroup": "talks.cam",
+   "booking": null,
+   "topics": [
+    "Politics"
    ],
    "alsoListed": [],
    "access": "",
@@ -546,26 +589,27 @@
    ]
   },
   {
-   "id": "eb-2005644392368",
-   "title": "Climate Change and Comparative Law - Seminar Series Law & Climate Crisis",
-   "start": "2027-02-26T16:00",
-   "end": "2027-02-26T18:00",
+   "id": "talks-274399",
+   "title": "Writing Policy Impact into Funding Applications",
+   "start": "2027-03-04T09:00",
+   "end": "2027-03-04T12:30",
    "allDay": false,
-   "venue": "David Attenborough Building, Pembroke Street, Cambridge, CB2 3QZ",
-   "speaker": "",
-   "organiser": "The Centre for Climate Engagement at Hughes Hall",
-   "series": "",
-   "description": "In this seminar, Dr Ivano Alogna examines the methodological and epistemological challenges that climate change poses for comparative law.",
-   "url": "https://www.eventbrite.co.uk/e/climate-change-and-comparative-law-seminar-series-law-climate-crisis-tickets-2005644392368",
-   "source": "Eventbrite: The Centre for Climate Engagement at Hughes Hall",
-   "sourceGroup": "Eventbrite",
-   "booking": "https://www.eventbrite.co.uk/e/climate-change-and-comparative-law-seminar-series-law-climate-crisis-tickets-2005644392368",
+   "venue": "West Hub, JJ Thomson Ave, Cambridge CB3 0US",
+   "speaker": "CSaP",
+   "organiser": "Tamsin Smyth",
+   "series": "Cambridge Reproduction",
+   "description": "A workshop from CSaP and Cambridge Reproduction\n Join the Centre for Science and Policy (CSaP) and Cambridge Reproduction's Policy and Reproductive Justice Theme for an interactive workshop exploring how researchers can identify, develop and communicate the policy relevance of their work.\n Funders increasingly expect researchers to demonstrate how their research may inform policy, influence practice, or contribute to societal outcomes. This workshop will help participants understand what policy impact looks like in practice and how to effectively articulate policy pathways and outcomes within funding applications.\n Through practical examples, case studies and interactive discussion, participants will explore approaches to policy engagement, learn how research can contribute to policy development, and gain tools for incorporating policy impact into project design from the outset.\n The workshop will cover: \n Understanding policy impact and why it matters to funders\n Identifying relevant policy audiences, stakeholders and opportunities for engagement\n Developing realistic and credible pathways to policy outcomes\n Articulating policy relevance and impact effectively in grant applications\n Learning from examples of successful policy engagement in reproductive research and beyond\n The session is open to researchers at all career stages and from all disciplines, from those new to policy engagement to those looking to strengthen the policy dimensions of their funding applications and",
+   "url": "https://talks.cam.ac.uk/talk/index/274399/",
+   "source": "talks.cam: Cambridge Reproduction",
+   "sourceGroup": "talks.cam",
+   "booking": null,
    "topics": [
-    "Law",
-    "Policy"
+    "Policy",
+    "Rights & Justice"
    ],
    "alsoListed": [],
-   "access": "register",
+   "access": "",
+   "accessNote": "",
    "highlight": false,
    "highlightWhy": []
   },
@@ -590,6 +634,31 @@
    "alsoListed": [],
    "access": "register",
    "accessNote": "Registration required",
+   "highlight": false,
+   "highlightWhy": []
+  },
+  {
+   "id": "talks-273872",
+   "title": "Cold War - hot heritage? Making sense of the Cold War in the High North",
+   "start": "2027-03-09T16:00",
+   "end": "2027-03-09T18:00",
+   "allDay": false,
+   "venue": "Scott Polar Research Institute, Lecture Theatre",
+   "speaker": "Holger Nehring (History & Heritage, University of Stirling)",
+   "organiser": "Elizabeth Walsh",
+   "series": "Scott Polar Research Institute - HCEP (Histories, Cultures, Environments and Politics) Research Seminars",
+   "description": "",
+   "url": "https://talks.cam.ac.uk/talk/index/273872/",
+   "source": "talks.cam: Scott Polar Research Institute - HCEP (Histories, Cultures, Environments and Politics) Research Seminars",
+   "sourceGroup": "talks.cam",
+   "booking": null,
+   "topics": [
+    "Politics",
+    "International"
+   ],
+   "alsoListed": [],
+   "access": "",
+   "accessNote": "",
    "highlight": false,
    "highlightWhy": []
   },
@@ -621,31 +690,6 @@
    ]
   },
   {
-   "id": "eb-2005785615771",
-   "title": "Advancing Climate, Nature and Land Governance",
-   "start": "2027-03-11T13:00",
-   "end": "2027-03-11T17:00",
-   "allDay": false,
-   "venue": "University of Cambridge, Trinity Lane, Cambridge, CB2 1TN",
-   "speaker": "",
-   "organiser": "The Centre for International Sustainable Development Law (CISDL)",
-   "series": "",
-   "description": "Advancing Climate, Nature and Land Governance: International Law and Policy Experts Roundtables",
-   "url": "https://www.eventbrite.ca/e/advancing-climate-nature-and-land-governance-tickets-2005785615771",
-   "source": "Eventbrite: The Centre for International Sustainable Development Law (CISDL)",
-   "sourceGroup": "Eventbrite",
-   "booking": "https://www.eventbrite.ca/e/advancing-climate-nature-and-land-governance-tickets-2005785615771",
-   "topics": [
-    "Law",
-    "International",
-    "Policy"
-   ],
-   "alsoListed": [],
-   "access": "register",
-   "highlight": false,
-   "highlightWhy": []
-  },
-  {
    "id": "jbs-pitch-judge-5-winter-2027",
    "title": "Pitch @ Judge #5 – Winter 2027",
    "start": "2027-03-11T16:00",
@@ -667,31 +711,6 @@
    "alsoListed": [],
    "access": "",
    "accessNote": "",
-   "highlight": false,
-   "highlightWhy": []
-  },
-  {
-   "id": "eb-2006247933576",
-   "title": "Climate Change and Human Rights Law -  Seminar Series Law & Climate Crisis",
-   "start": "2027-03-12T16:00",
-   "end": "2027-03-12T18:00",
-   "allDay": false,
-   "venue": "David Attenborough Building, Pembroke Street, Cambridge, CB2 3QZ",
-   "speaker": "",
-   "organiser": "The Centre for Climate Engagement at Hughes Hall",
-   "series": "",
-   "description": "This seminar features Professor Annalisa Savaresi (University of Eastern Finland, University of Stirling)",
-   "url": "https://www.eventbrite.co.uk/e/climate-change-and-human-rights-law-seminar-series-law-climate-crisis-tickets-2006247933576",
-   "source": "Eventbrite: The Centre for Climate Engagement at Hughes Hall",
-   "sourceGroup": "Eventbrite",
-   "booking": "https://www.eventbrite.co.uk/e/climate-change-and-human-rights-law-seminar-series-law-climate-crisis-tickets-2006247933576",
-   "topics": [
-    "Law",
-    "Policy",
-    "Rights & Justice"
-   ],
-   "alsoListed": [],
-   "access": "register",
    "highlight": false,
    "highlightWhy": []
   },
