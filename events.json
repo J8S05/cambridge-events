@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T19:18",
+ "generated": "2026-12-10T01:54",
  "topics": [
   "Law",
   "Politics",
@@ -20,23 +20,15 @@
    "ok": true,
    "count": 0
   },
-  "King's E-Lab": {
-   "ok": true,
-   "count": 2
-  },
-  "Bennett": {
-   "ok": true,
-   "count": 0
-  },
-  "Centre of Governance and Human Rights (CGHR)": {
-   "ok": true,
-   "count": 0
-  },
   "Institute of Criminology": {
    "ok": true,
    "count": 0
   },
-  "POLIS (Politics & International Studies)": {
+  "King's E-Lab": {
+   "ok": true,
+   "count": 2
+  },
+  "Faculty of Law": {
    "ok": true,
    "count": 0
   },
@@ -44,21 +36,30 @@
    "ok": true,
    "count": 0
   },
+  "POLIS (Politics & International Studies)": {
+   "ok": true,
+   "count": 0
+  },
   "Judge Business School": {
    "ok": true,
    "count": 8
   },
-  "Faculty of Law": {
+  "Centre of Governance and Human Rights (CGHR)": {
    "ok": true,
    "count": 0
+  },
+  "Bennett": {
+   "ok": true,
+   "count": 2
+  },
+  "Eventbrite": {
+   "ok": true,
+   "count": 0,
+   "note": "HTTP 405"
   },
   "Centre for Geopolitics": {
    "ok": true,
    "count": 4
-  },
-  "Eventbrite": {
-   "ok": true,
-   "count": 10
   },
   "talks.cam": {
    "ok": true,
@@ -98,21 +99,16 @@
    "speaker": "",
    "organiser": "Centre for Geopolitics",
    "series": "",
-   "description": "Book talk: Ledford and Sargent on History’s Dead-Hand Grip and how policymakers use – and misuse – the ‘lessons’ of the past.",
+   "description": "",
    "url": "https://www.cfg.cam.ac.uk/events/historys-dead-hand-grip-joseph-ledford-and-daniel-j-sargent-book-talk/",
    "source": "Centre for Geopolitics",
    "sourceGroup": "Research centre",
-   "booking": "https://www.eventbrite.co.uk/e/historys-dead-hand-grip-joseph-ledford-and-daniel-j-sargent-book-talk-tickets-2004581569436",
+   "booking": null,
    "topics": [
     "International"
    ],
-   "alsoListed": [
-    {
-     "source": "Eventbrite: Centre for Geopolitics",
-     "url": "https://www.eventbrite.co.uk/e/historys-dead-hand-grip-joseph-ledford-and-daniel-j-sargent-book-talk-tickets-2004581569436"
-    }
-   ],
-   "access": "register",
+   "alsoListed": [],
+   "access": "",
    "accessNote": "",
    "highlight": false,
    "highlightWhy": []
@@ -137,12 +133,7 @@
     "International",
     "Entrepreneurship"
    ],
-   "alsoListed": [
-    {
-     "source": "Eventbrite: King's College Cambridge",
-     "url": "https://www.eventbrite.co.uk/e/food-security-and-innovation-with-henry-dimbleby-co-founder-of-leon-tickets-2005863418481"
-    }
-   ],
+   "alsoListed": [],
    "access": "register",
    "accessNote": "TICKETS: Register here !",
    "highlight": false,
@@ -197,29 +188,6 @@
    "highlightWhy": [
     "Senior figure speaking (Secretary-General)"
    ]
-  },
-  {
-   "id": "eb-2003675707980",
-   "title": "Cambridge AI Academy: Build your own AI Agents",
-   "start": "2026-12-23T18:00",
-   "end": "2026-12-23T20:00",
-   "allDay": false,
-   "venue": "Hills Road Sixth Form College, Hills Road, Cambridge, CB2 8PE",
-   "speaker": "",
-   "organiser": "Marianna & Rifat",
-   "series": "",
-   "description": "Build your own AI agents over a coffee. Bring your laptop, work on projects and share ideas with consultants and entrepreneurs in Cambridge.",
-   "url": "https://www.eventbrite.co.uk/e/cambridge-ai-academy-build-your-own-ai-agents-tickets-2003675707980",
-   "source": "Eventbrite: Marianna & Rifat",
-   "sourceGroup": "Eventbrite",
-   "booking": "https://www.eventbrite.co.uk/e/cambridge-ai-academy-build-your-own-ai-agents-tickets-2003675707980",
-   "topics": [
-    "Entrepreneurship"
-   ],
-   "alsoListed": [],
-   "access": "register",
-   "highlight": false,
-   "highlightWhy": []
   },
   {
    "id": "talks-274394",
@@ -323,79 +291,6 @@
    "highlightWhy": []
   },
   {
-   "id": "eb-2003211686078",
-   "title": "It's not drought, it's pillage",
-   "start": "2027-01-20T18:30",
-   "end": "2027-01-20T20:30",
-   "allDay": false,
-   "venue": "German Lutheran Church, 4 Shaftesbury Road, Cambridge, CB2 8BW",
-   "speaker": "",
-   "organiser": "Friends of the Cam",
-   "series": "",
-   "description": "What we can learn from exploring the links between environmental damage caused by Big Tech and water protest movements in Latin America.",
-   "url": "https://www.eventbrite.co.uk/e/its-not-drought-its-pillage-tickets-2003211686078",
-   "source": "Eventbrite: Friends of the Cam",
-   "sourceGroup": "Eventbrite",
-   "booking": "https://www.eventbrite.co.uk/e/its-not-drought-its-pillage-tickets-2003211686078",
-   "topics": [
-    "Politics"
-   ],
-   "alsoListed": [],
-   "access": "register",
-   "highlight": false,
-   "highlightWhy": []
-  },
-  {
-   "id": "eb-2004774391171",
-   "title": "Mackenzie Stuart Lecture 2027",
-   "start": "2027-01-22T17:30",
-   "end": "2027-01-22T18:30",
-   "allDay": false,
-   "venue": "Faculty of Law, 10 W Rd, South Cambridgeshire, CB3 9DZ",
-   "speaker": "",
-   "organiser": "Centre for European Legal Studies",
-   "series": "",
-   "description": "CELS hosts an annual public lecture in honour of Lord Mackenzie-Stuart, the first British Judge to be President of the Court of Justice.",
-   "url": "https://www.eventbrite.co.uk/e/mackenzie-stuart-lecture-2027-tickets-2004774391171",
-   "source": "Eventbrite: Centre for European Legal Studies",
-   "sourceGroup": "Eventbrite",
-   "booking": "https://www.eventbrite.co.uk/e/mackenzie-stuart-lecture-2027-tickets-2004774391171",
-   "topics": [
-    "Law",
-    "Rights & Justice"
-   ],
-   "alsoListed": [],
-   "access": "register",
-   "highlight": true,
-   "highlightWhy": [
-    "Named public lecture",
-    "Senior figure speaking (Lord)"
-   ]
-  },
-  {
-   "id": "eb-2005295974240",
-   "title": "Invent Your Entrepreneurial Self, at Innovate Cambridge",
-   "start": "2027-01-25T17:00",
-   "end": "2027-01-25T19:00",
-   "allDay": false,
-   "venue": "The Glasshouse, Innovate Cambridge, 100 Hills Road, Cambridge, CB2 1LQ",
-   "speaker": "",
-   "organiser": "Katy Tuncer",
-   "series": "",
-   "description": "Tips and stories from Katy Tuncer and Cambridge entrepreneurs as she introduces HUMANUP – the real founder's journey, told as a story.",
-   "url": "https://www.eventbrite.co.uk/e/invent-your-entrepreneurial-self-at-innovate-cambridge-tickets-2005295974240",
-   "source": "Eventbrite: Katy Tuncer",
-   "sourceGroup": "Eventbrite",
-   "booking": "https://www.eventbrite.co.uk/e/invent-your-entrepreneurial-self-at-innovate-cambridge-tickets-2005295974240",
-   "topics": [
-    "Entrepreneurship"
-   ],
-   "alsoListed": [],
-   "access": "register",
-   "highlight": false,
-   "highlightWhy": []
-  },
-  {
    "id": "jbs-eei-the-behavioural-economics-of-social-media-bans",
    "title": "The behavioural economics of social media bans",
    "start": "2027-01-28T12:30",
@@ -494,32 +389,6 @@
    "accessNote": "",
    "highlight": false,
    "highlightWhy": []
-  },
-  {
-   "id": "eb-2005878465487",
-   "title": "Tort Law and Climate Change - Cambridge Seminar Series Law & Climate Crisis",
-   "start": "2027-02-05T16:00",
-   "end": "2027-02-05T18:00",
-   "allDay": false,
-   "venue": "David Attenborough Building, Pembroke Street, Cambridge, CB2 3QZ",
-   "speaker": "",
-   "organiser": "The Centre for Climate Engagement at Hughes Hall",
-   "series": "",
-   "description": "In this seminar, Lord Philip Sales (UK Supreme Court) examines tort law in the context of climate change.",
-   "url": "https://www.eventbrite.co.uk/e/tort-law-and-climate-change-cambridge-seminar-series-law-climate-crisis-tickets-2005878465487",
-   "source": "Eventbrite: The Centre for Climate Engagement at Hughes Hall",
-   "sourceGroup": "Eventbrite",
-   "booking": "https://www.eventbrite.co.uk/e/tort-law-and-climate-change-cambridge-seminar-series-law-climate-crisis-tickets-2005878465487",
-   "topics": [
-    "Law",
-    "Policy"
-   ],
-   "alsoListed": [],
-   "access": "register",
-   "highlight": true,
-   "highlightWhy": [
-    "Senior figure speaking (Lord)"
-   ]
   },
   {
    "id": "talks-273737",
@@ -720,30 +589,6 @@
    ]
   },
   {
-   "id": "eb-2005644392368",
-   "title": "Climate Change and Comparative Law - Seminar Series Law & Climate Crisis",
-   "start": "2027-02-26T16:00",
-   "end": "2027-02-26T18:00",
-   "allDay": false,
-   "venue": "David Attenborough Building, Pembroke Street, Cambridge, CB2 3QZ",
-   "speaker": "",
-   "organiser": "The Centre for Climate Engagement at Hughes Hall",
-   "series": "",
-   "description": "In this seminar, Dr Ivano Alogna examines the methodological and epistemological challenges that climate change poses for comparative law.",
-   "url": "https://www.eventbrite.co.uk/e/climate-change-and-comparative-law-seminar-series-law-climate-crisis-tickets-2005644392368",
-   "source": "Eventbrite: The Centre for Climate Engagement at Hughes Hall",
-   "sourceGroup": "Eventbrite",
-   "booking": "https://www.eventbrite.co.uk/e/climate-change-and-comparative-law-seminar-series-law-climate-crisis-tickets-2005644392368",
-   "topics": [
-    "Law",
-    "Policy"
-   ],
-   "alsoListed": [],
-   "access": "register",
-   "highlight": false,
-   "highlightWhy": []
-  },
-  {
    "id": "talks-274399",
    "title": "Writing Policy Impact into Funding Applications",
    "start": "2027-03-04T09:00",
@@ -818,29 +663,31 @@
    "highlightWhy": []
   },
   {
-   "id": "eb-2005785615771",
-   "title": "Advancing Climate, Nature and Land Governance",
-   "start": "2027-03-11T13:00",
-   "end": "2027-03-11T17:00",
+   "id": "bennett-why-dont-we-just-do-it",
+   "title": "Why don’t we just do it?",
+   "start": "2027-03-10T18:00",
+   "end": "2027-03-10T19:00",
    "allDay": false,
-   "venue": "University of Cambridge, Trinity Lane, Cambridge, CB2 1TN",
+   "venue": "Yusuf Hamied Centre Christ's College St",
    "speaker": "",
-   "organiser": "The Centre for International Sustainable Development Law (CISDL)",
+   "organiser": "Bennett School of Public Policy",
    "series": "",
-   "description": "Advancing Climate, Nature and Land Governance: International Law and Policy Experts Roundtables",
-   "url": "https://www.eventbrite.ca/e/advancing-climate-nature-and-land-governance-tickets-2005785615771",
-   "source": "Eventbrite: The Centre for International Sustainable Development Law (CISDL)",
-   "sourceGroup": "Eventbrite",
-   "booking": "https://www.eventbrite.ca/e/advancing-climate-nature-and-land-governance-tickets-2005785615771",
+   "description": "Join Professor Dame Theresa Marteau and Baroness Sally Morgan as they explore why we know how to be healthier yet struggle to act, how powerful industries and institutions stand in the way, and what we can do to reclaim control of our health and the planet’s.",
+   "url": "https://www.bennettschool.cam.ac.uk/events/why-dont-we-just-do-it/",
+   "source": "Bennett School of Public Policy",
+   "sourceGroup": "Department",
+   "booking": "https://www.bennettschool.cam.ac.uk/events/why-dont-we-just-do-it/Booking opens in February 2027",
    "topics": [
-    "Law",
-    "International",
     "Policy"
    ],
    "alsoListed": [],
    "access": "register",
-   "highlight": false,
-   "highlightWhy": []
+   "accessNote": "Book Your Place",
+   "highlight": true,
+   "highlightWhy": [
+    "Senior figure speaking (Dame)",
+    "Senior academic"
+   ]
   },
   {
    "id": "jbs-pitch-judge-5-winter-2027",
@@ -868,27 +715,26 @@
    "highlightWhy": []
   },
   {
-   "id": "eb-2006247933576",
-   "title": "Climate Change and Human Rights Law -  Seminar Series Law & Climate Crisis",
-   "start": "2027-03-12T16:00",
-   "end": "2027-03-12T18:00",
+   "id": "bennett-annual-conference-2027",
+   "title": "Bennett School of Public Policy Annual Conference 2027",
+   "start": "2027-04-08T09:45",
+   "end": "2027-04-08T18:30",
    "allDay": false,
-   "venue": "David Attenborough Building, Pembroke Street, Cambridge, CB2 3QZ",
+   "venue": "Churchill College University of Cambridge Storey's Way Cambr",
    "speaker": "",
-   "organiser": "The Centre for Climate Engagement at Hughes Hall",
+   "organiser": "Bennett School of Public Policy",
    "series": "",
-   "description": "This seminar features Professor Annalisa Savaresi (University of Eastern Finland, University of Stirling)",
-   "url": "https://www.eventbrite.co.uk/e/climate-change-and-human-rights-law-seminar-series-law-climate-crisis-tickets-2006247933576",
-   "source": "Eventbrite: The Centre for Climate Engagement at Hughes Hall",
-   "sourceGroup": "Eventbrite",
-   "booking": "https://www.eventbrite.co.uk/e/climate-change-and-human-rights-law-seminar-series-law-climate-crisis-tickets-2006247933576",
+   "description": "Save the date.",
+   "url": "https://www.bennettschool.cam.ac.uk/events/annual-conference-2027/",
+   "source": "Bennett School of Public Policy",
+   "sourceGroup": "Department",
+   "booking": "https://www.bennettschool.cam.ac.uk/events/annual-conference-2027/Booking opens in early 2027",
    "topics": [
-    "Law",
-    "Policy",
-    "Rights & Justice"
+    "Policy"
    ],
    "alsoListed": [],
    "access": "register",
+   "accessNote": "Book Your Place",
    "highlight": false,
    "highlightWhy": []
   }
