@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:talks-274394@cambridge-events
-DTSTAMP:20261211T015523Z
+DTSTAMP:20261211T080301Z
 DTSTART;TZID=Europe/London:20270114T141500
 DTEND;TZID=Europe/London:20270114T150000
 SUMMARY:Working with Government and Policy Makers
@@ -39,7 +39,7 @@ DESCRIPTION:Speaker: Julia Gog (University of Cambridge)\nIsaac Newton Inst
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-273723@cambridge-events
-DTSTAMP:20261211T015523Z
+DTSTAMP:20261211T080301Z
 DTSTART;TZID=Europe/London:20270120T180000
 DTEND;TZID=Europe/London:20270120T193000
 SUMMARY:St Catharine's Political Economy Seminar -Professor Riccardo Cresce
@@ -65,7 +65,7 @@ DESCRIPTION:Speaker: Professor Riccardo Crescenzi \, London School of Econo
 END:VEVENT
 BEGIN:VEVENT
 UID:jbs-eei-the-behavioural-economics-of-social-media-bans@cambridge-events
-DTSTAMP:20261211T015523Z
+DTSTAMP:20261211T080301Z
 DTSTART;TZID=Europe/London:20270128T123000
 DTEND;TZID=Europe/London:20270128T140000
 SUMMARY:The behavioural economics of social media bans
@@ -82,7 +82,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:centre-chinas-ai-governance-political-narratives-and-geopolitical-ambit
  ions@cambridge-events
-DTSTAMP:20261211T015523Z
+DTSTAMP:20261211T080301Z
 DTSTART;TZID=Europe/London:20270128T140000
 DTEND;TZID=Europe/London:20270128T153000
 SUMMARY:China’s AI governance: Political narratives and geopolitical ambi
@@ -97,7 +97,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jbs-storytelling-and-behavioural-change-in-the-age-of-ai@cambridge-even
  ts
-DTSTAMP:20261211T015523Z
+DTSTAMP:20261211T080301Z
 DTSTART;TZID=Europe/London:20270225T164500
 DTEND;TZID=Europe/London:20270225T180000
 SUMMARY:Storytelling and behavioural change in the age of AI
@@ -113,7 +113,7 @@ DESCRIPTION:El-Erian Institute of Behavioural Economics and Policy events O
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-274399@cambridge-events
-DTSTAMP:20261211T015523Z
+DTSTAMP:20261211T080301Z
 DTSTART;TZID=Europe/London:20270304T090000
 DTEND;TZID=Europe/London:20270304T123000
 SUMMARY:Writing Policy Impact into Funding Applications
@@ -138,7 +138,7 @@ DESCRIPTION:Speaker: CSaP\nCambridge Reproduction\nTopics: Policy\, Rights
 END:VEVENT
 BEGIN:VEVENT
 UID:bennett-why-dont-we-just-do-it@cambridge-events
-DTSTAMP:20261211T015523Z
+DTSTAMP:20261211T080301Z
 DTSTART;TZID=Europe/London:20270310T180000
 DTEND;TZID=Europe/London:20270310T190000
 SUMMARY:Why don’t we just do it?
@@ -156,7 +156,7 @@ DESCRIPTION:Bennett School of Public Policy\nHighlight: Senior figure speak
 END:VEVENT
 BEGIN:VEVENT
 UID:bennett-annual-conference-2027@cambridge-events
-DTSTAMP:20261211T015523Z
+DTSTAMP:20261211T080301Z
 DTSTART;TZID=Europe/London:20270408T094500
 DTEND;TZID=Europe/London:20270408T183000
 SUMMARY:Bennett School of Public Policy Annual Conference 2027

@@ -27,7 +27,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:centre-race-for-the-next-un-secretary-general-will-a-woman-lead-the-uns
  -next-cha@cambridge-events
-DTSTAMP:20261211T015523Z
+DTSTAMP:20261211T080301Z
 DTSTART;TZID=Europe/London:20261215T193000
 DTEND;TZID=Europe/London:20261215T210000
 SUMMARY:Race for the next UN Secretary-General: Will a woman lead the UN’
@@ -42,7 +42,7 @@ DESCRIPTION:Centre for Geopolitics\nHighlight: Senior figure speaking (Secr
 END:VEVENT
 BEGIN:VEVENT
 UID:elab-6b02f9c9af04e33bd3f411ce@cambridge-events
-DTSTAMP:20261211T015523Z
+DTSTAMP:20261211T080301Z
 DTSTART;TZID=Europe/London:20270225T173000
 DTEND;TZID=Europe/London:20270225T183000
 SUMMARY:Building the Future: Technology and Innovation with Kathleen Fisher
@@ -60,7 +60,7 @@ DESCRIPTION:King's Entrepreneurship Lab (King's E-Lab)\nHighlight: Senior f
 END:VEVENT
 BEGIN:VEVENT
 UID:bennett-why-dont-we-just-do-it@cambridge-events
-DTSTAMP:20261211T015523Z
+DTSTAMP:20261211T080301Z
 DTSTART;TZID=Europe/London:20270310T180000
 DTEND;TZID=Europe/London:20270310T190000
 SUMMARY:Why don’t we just do it?
