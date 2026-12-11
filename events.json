@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T19:43",
+ "generated": "2026-12-11T01:55",
  "topics": [
   "Law",
   "Politics",
@@ -20,7 +20,7 @@
    "ok": true,
    "count": 8
   },
-  "Institute of Criminology": {
+  "Cambridge Enterprise": {
    "ok": true,
    "count": 0
   },
@@ -28,7 +28,7 @@
    "ok": true,
    "count": 0
   },
-  "EA Cambridge": {
+  "POLIS (Politics & International Studies)": {
    "ok": true,
    "count": 0
   },
@@ -36,11 +36,11 @@
    "ok": true,
    "count": 1
   },
-  "POLIS (Politics & International Studies)": {
+  "EA Cambridge": {
    "ok": true,
    "count": 0
   },
-  "Cambridge Enterprise": {
+  "Institute of Criminology": {
    "ok": true,
    "count": 0
   },
@@ -52,14 +52,14 @@
    "ok": true,
    "count": 2
   },
+  "Centre for Geopolitics": {
+   "ok": true,
+   "count": 4
+  },
   "Eventbrite": {
    "ok": true,
    "count": 0,
    "note": "HTTP 405"
-  },
-  "Centre for Geopolitics": {
-   "ok": true,
-   "count": 5
   },
   "talks.cam": {
    "ok": true,
@@ -83,30 +83,6 @@
    "sourceGroup": "talks.cam",
    "booking": null,
    "topics": [],
-   "alsoListed": [],
-   "access": "",
-   "accessNote": "",
-   "highlight": false,
-   "highlightWhy": []
-  },
-  {
-   "id": "centre-historys-dead-hand-grip-joseph-ledford-and-daniel-j-sargent-book-talk",
-   "title": "‘History’s Dead-Hand Grip’: Joseph Ledford and Daniel J. Sargent (book talk)",
-   "start": "2026-12-10T16:00",
-   "end": "2026-12-10T17:30",
-   "allDay": false,
-   "venue": "",
-   "speaker": "",
-   "organiser": "Centre for Geopolitics",
-   "series": "",
-   "description": "",
-   "url": "https://www.cfg.cam.ac.uk/events/historys-dead-hand-grip-joseph-ledford-and-daniel-j-sargent-book-talk/",
-   "source": "Centre for Geopolitics",
-   "sourceGroup": "Research centre",
-   "booking": null,
-   "topics": [
-    "International"
-   ],
    "alsoListed": [],
    "access": "",
    "accessNote": "",
