@@ -25,27 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:talks-273494@cambridge-events
-DTSTAMP:20261211T080301Z
-DTSTART;TZID=Europe/London:20261210T123000
-DTEND;TZID=Europe/London:20261210T140000
-SUMMARY:Grid-based state preparation methods and general resource estimatio
- n tools for quantum chemistry on quantum computers
-LOCATION:Todd-Hamied Room\, Department of Chemistry\, Cambridge
-URL:https://talks.cam.ac.uk/talk/index/273494/
-DESCRIPTION:Speaker: Annina Lieberherr (Cornell University)\nQuantum Comput
- ing for Quantum Chemistry\nDetails: https://talks.cam.ac.uk/talk/index/273
- 494/\nMany fault-tolerant algorithms assume that some suitable initial sta
- te can be encoded on a quantum computer with high fidelity. In the first p
- art of my talk I will present a recently developed tensor network state pr
- eparation method that can be used to prepare multivariate functions\, with
-  applications to grid-based quantum chemistry and finance. In the second p
- art of my talk\, I will talk about resource estimation for fault-tolerant 
- algorithms\, and the software package QUICHE for resource estimation.
-END:VEVENT
-BEGIN:VEVENT
 UID:centre-book-presentation-global-taiwan@cambridge-events
-DTSTAMP:20261211T080301Z
+DTSTAMP:20261211T140635Z
 DTSTART;TZID=Europe/London:20261215T120000
 DTEND;TZID=Europe/London:20261215T130000
 SUMMARY:Global Taiwan: From Pax Americana to US–China strategic competiti
@@ -58,7 +39,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:centre-race-for-the-next-un-secretary-general-will-a-woman-lead-the-uns
  -next-cha@cambridge-events
-DTSTAMP:20261211T080301Z
+DTSTAMP:20261211T140635Z
 DTSTART;TZID=Europe/London:20261215T193000
 DTEND;TZID=Europe/London:20261215T210000
 SUMMARY:Race for the next UN Secretary-General: Will a woman lead the UN’
@@ -72,21 +53,8 @@ DESCRIPTION:Centre for Geopolitics\nHighlight: Senior figure speaking (Secr
  xt-chapter/
 END:VEVENT
 BEGIN:VEVENT
-UID:talks-274394@cambridge-events
-DTSTAMP:20261211T080301Z
-DTSTART;TZID=Europe/London:20270114T141500
-DTEND;TZID=Europe/London:20270114T150000
-SUMMARY:Working with Government and Policy Makers
-LOCATION:Seminar Room 1\, Newton Institute
-URL:https://talks.cam.ac.uk/talk/index/274394/
-CATEGORIES:Politics,Policy
-DESCRIPTION:Speaker: Julia Gog (University of Cambridge)\nIsaac Newton Inst
- itute Seminar Series\nTopics: Politics\, Policy\nDetails: https://talks.ca
- m.ac.uk/talk/index/274394/
-END:VEVENT
-BEGIN:VEVENT
 UID:jbs-pitch-judge-1-winter-2027@cambridge-events
-DTSTAMP:20261211T080301Z
+DTSTAMP:20261211T140635Z
 DTSTART;TZID=Europe/London:20270114T160000
 DTEND;TZID=Europe/London:20270114T173000
 SUMMARY:Pitch @ Judge #1 – Winter 2027
@@ -99,7 +67,7 @@ DESCRIPTION:Accelerate Cambridge On-campus events\nTopics: Law\, Entreprene
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-273975@cambridge-events
-DTSTAMP:20261211T080301Z
+DTSTAMP:20261211T140635Z
 DTSTART;TZID=Europe/London:20270119T140000
 DTEND;TZID=Europe/London:20270119T150000
 SUMMARY:Counterfeit Procedure: How 'Digital Arrest' Fraud Simulates the Sta
@@ -125,34 +93,8 @@ DESCRIPTION:Speaker: Shakti Avasthy\, Indian Police Service\nComputer Labor
  erifying. Drawing on one case reconstructed from the 
 END:VEVENT
 BEGIN:VEVENT
-UID:talks-273723@cambridge-events
-DTSTAMP:20261211T080301Z
-DTSTART;TZID=Europe/London:20270120T180000
-DTEND;TZID=Europe/London:20270120T193000
-SUMMARY:St Catharine's Political Economy Seminar -Professor Riccardo Cresce
- nzi - Title tbc
-LOCATION:The Ramsden Room\, St Catharine's College
-URL:https://talks.cam.ac.uk/talk/index/273723/
-CATEGORIES:Law,Politics,Policy
-DESCRIPTION:Speaker: Professor Riccardo Crescenzi \, London School of Econo
- mics\nSt Catharine's Political Economy Seminar Series\nTopics: Law\, Polit
- ics\, Policy\nDetails: https://talks.cam.ac.uk/talk/index/273723/\nSpeaker
- : -Professor Riccardo Crescenzi \n Talk Title: tbc\n Time: 18:00 -19:30 \n
-  Location: Ramsden room\, St Catharine's College \n The seminar series is 
- supported by the Cambridge Political Economy Society and the Economics and
-  Policy Group at the Cambridge Judge Business School. \n\n Talk Overview: 
- tbc\n\n Speaker Overview: \n Riccardo Crescenzi is a Professor of Economic
-  Geography at the London School of Economics and Political Science (LSE)\,
-  UK. He has been a European Research Council (ERC) grant holder\, leading 
- a major five-year research project on foreign direct investment (FDI)\, gl
- obal value chains (GVCs) and their territorial impacts across the globe. H
- e is currently the LSE Principal Investigator of a large collaborative res
- earch project funded by Horizon Europe and UK Research and Innovation (UKR
- I) on inequalities in the era of global megatrends.
-END:VEVENT
-BEGIN:VEVENT
 UID:jbs-eei-the-behavioural-economics-of-social-media-bans@cambridge-events
-DTSTAMP:20261211T080301Z
+DTSTAMP:20261211T140635Z
 DTSTART;TZID=Europe/London:20270128T123000
 DTEND;TZID=Europe/London:20270128T140000
 SUMMARY:The behavioural economics of social media bans
@@ -169,7 +111,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:centre-chinas-ai-governance-political-narratives-and-geopolitical-ambit
  ions@cambridge-events
-DTSTAMP:20261211T080301Z
+DTSTAMP:20261211T140635Z
 DTSTART;TZID=Europe/London:20270128T140000
 DTEND;TZID=Europe/London:20270128T153000
 SUMMARY:China’s AI governance: Political narratives and geopolitical ambi
@@ -183,7 +125,7 @@ DESCRIPTION:Centre for Geopolitics\nTopics: Politics\, International\, Poli
 END:VEVENT
 BEGIN:VEVENT
 UID:jbs-pitch-judge-2-winter-2027@cambridge-events
-DTSTAMP:20261211T080301Z
+DTSTAMP:20261211T140635Z
 DTSTART;TZID=Europe/London:20270128T160000
 DTEND;TZID=Europe/London:20270128T173000
 SUMMARY:Pitch @ Judge #2 – Winter 2027
@@ -195,62 +137,8 @@ DESCRIPTION:Accelerate Cambridge On-campus events\nTopics: Law\, Entreprene
  7/\nVentures pitching to be confirmed.
 END:VEVENT
 BEGIN:VEVENT
-UID:talks-274488@cambridge-events
-DTSTAMP:20261211T080301Z
-DTSTART;TZID=Europe/London:20270201T170000
-DTEND;TZID=Europe/London:20270201T190000
-SUMMARY:How the UK navigated the 1973 oil shock through debt\, diplomacy an
- d the Eurodollar market
-LOCATION:Bradfield Room\, Darwin College
-URL:https://talks.cam.ac.uk/talk/index/274488/
-CATEGORIES:Politics,International
-DESCRIPTION:Speaker: James Sladden\, University of Cambridge\nFinancial His
- tory Seminar\nTopics: Politics\, International\nDetails: https://talks.cam
- .ac.uk/talk/index/274488/\nThis talk charts the lead up to\, and the after
- math of\, the 1973 oil shock and how the British government navigated its 
- impact up until 1978. The talk explores four stories. First\, prompted by 
- an assessment from the Joint Intelligence Committee\, how Whitehall and th
- e Bank of England thought about the financial surpluses that the oil produ
- cing countries of the Middle East were accumulating in the early 1970s. Se
- cond\, the British government’s debt strategy in the wake of the oil sho
- ck - borrowing until the revenues from North Sea oil came online. Part of 
- that borrowing strategy was the ‘Central Bank Network’\, a discreet re
- lationship between the Bank of England\, HM Treasury and the Saudi Arabian
-  Monetary Authority (SAMA)\, through which SAMA lent directly to UK public
-  bodies. Third\, the talk explores the diplomatic efforts to navigate the 
- crisis which challenged the power of the industrialise
-END:VEVENT
-BEGIN:VEVENT
-UID:talks-273737@cambridge-events
-DTSTAMP:20261211T080301Z
-DTSTART;TZID=Europe/London:20270209T180000
-DTEND;TZID=Europe/London:20270209T193000
-SUMMARY:St Catharine's Political Economy Seminar - Professor Andrés Rodrí
- guez-Pose  -The two geographies of artificial intelligence: AI invention\,
-  AI use and regional economic performance in Europe- title tbc
-LOCATION:The Ramsden Room\, St Catharine's College
-URL:https://talks.cam.ac.uk/talk/index/273737/
-CATEGORIES:Politics
-DESCRIPTION:Speaker: Professor Andrés Rodríguez-Pose\, London School of E
- conomics\nSt Catharine's Political Economy Seminar Series\nTopics: Politic
- s\nDetails: https://talks.cam.ac.uk/talk/index/273737/\nSpeaker: Professor
-  Andrés Rodríguez-Pose\n Talk Title: The two geographies of artificial i
- ntelligence: AI invention\, AI use and regional economic performance in Eu
- rope\n Time: 18:00 -19:30 \n Location: Ramsden room\, St Catharine's Colle
- ge \n The seminar series is supported by the Cambridge Political Economy S
- ociety and the Economics and Policy Group at the Cambridge Judge Business 
- School. \n\n Talk Overview: :\n Artificial intelligence (AI) is expected t
- o raise economic performance. Much less is known about where in Europe its
-  economic returns land. This article distinguishes between AI invention 
- —the creation of new AI technologies— and AI use —their deployment i
- n production— and asks which of the two is associated with regional econ
- omic performance. AI invention is measured through AI patent applications 
- and AI use through AI labor demand\, the number of AI-skill mentions per 1
- \,000 online job 
-END:VEVENT
-BEGIN:VEVENT
 UID:jbs-pitch-judge-3-winter-2027@cambridge-events
-DTSTAMP:20261211T080301Z
+DTSTAMP:20261211T140635Z
 DTSTART;TZID=Europe/London:20270211T160000
 DTEND;TZID=Europe/London:20270211T173000
 SUMMARY:Pitch @ Judge #3 – Winter 2027
@@ -262,34 +150,8 @@ DESCRIPTION:Accelerate Cambridge On-campus events\nTopics: Law\, Entreprene
  7/\nVentures pitching to be confirmed.
 END:VEVENT
 BEGIN:VEVENT
-UID:talks-274489@cambridge-events
-DTSTAMP:20261211T080301Z
-DTSTART;TZID=Europe/London:20270215T170000
-DTEND;TZID=Europe/London:20270215T190000
-SUMMARY:Between credibility and sovereignty: Britain and European monetary 
- cooperation\, 1979–92
-LOCATION:Bradfield Room\, Darwin College
-URL:https://talks.cam.ac.uk/talk/index/274489/
-CATEGORIES:Politics
-DESCRIPTION:Speaker: Dr Juliane Clegg\, University of Stuttgart\nFinancial 
- History Seminar\nTopics: Politics\nDetails: https://talks.cam.ac.uk/talk/i
- ndex/274489/\nWhat could Britain gain by linking sterling more closely to 
- other European currencies? This question was at the centre of the British 
- debate on participation in the Exchange Rate Mechanism (ERM) of the Europe
- an Monetary System from 1979 onwards. The talk traces this debate up to 19
- 92\, examining the interplay between monetary and European policy objectiv
- es. Drawing on extensive archival research in Britain and Germany\, it con
- siders the British government\, the Bank of England and other political an
- d economic actors.\n The study challenges the conventional distinction bet
- ween economic and political motives. It shows how closely monetary\, Europ
- ean and party-political considerations were intertwined\, how arguments we
- re deployed strategically\, and how their relative weight shifted. While t
- he initial focus was on price stability and the credibility of monetary po
- licy\, national sovereignty came t
-END:VEVENT
-BEGIN:VEVENT
 UID:talks-273981@cambridge-events
-DTSTAMP:20261211T080301Z
+DTSTAMP:20261211T140635Z
 DTSTART;TZID=Europe/London:20270216T163000
 DTEND;TZID=Europe/London:20270216T180000
 SUMMARY:The Salmon Industry in Alaska and Corporate Colonialism: Two Histor
@@ -302,36 +164,8 @@ DESCRIPTION:Speaker: Maximilien Zahnd (Law\, University of Warwick)\nScott
  ps://talks.cam.ac.uk/talk/index/273981/
 END:VEVENT
 BEGIN:VEVENT
-UID:talks-274527@cambridge-events
-DTSTAMP:20261211T080301Z
-DTSTART;TZID=Europe/London:20270225T160000
-DTEND;TZID=Europe/London:20270225T170000
-SUMMARY:Selection Events Shaping Serum Antibody Responses to Infection and 
- Immunisation
-LOCATION:Lecture Theatre\, Jeffrey Cheah Biomedical Centre\, Cambridge Biom
- edical Campus
-URL:https://talks.cam.ac.uk/talk/index/274527/
-CATEGORIES:Politics
-DESCRIPTION:Speaker: Prof Oliver Bannard\, Professor of Adaptive Immunity\,
-  Nuffield Department of Medicine\, University of Oxford\nCambridge Immunol
- ogy Network Seminar Series\nTopics: Politics\nDetails: https://talks.cam.a
- c.uk/talk/index/274527/\nThis Cambridge Immunology Network Seminar will ta
- ke place on Thursday 25th February 2027 \, starting at 4:00pm \, in the Gr
- ound Floor Lecture Theatre\, JCBC\, Cambridge\n Title: Selection Events Sh
- aping Serum Antibody Responses to Infection and Immunisation\n Speaker : P
- rof Oliver Bannard\, Professor of Adaptive Immunity\, Nuffield Department 
- of Medicine\, University of Oxford\n Abstract: Germinal centres (GCs) are 
- specialised\, transient structures that form in secondary lymphoid organs 
- during immune responses. Within GCs\, B cells undergo antibody affinity ma
- turation through the coupled processes of somatic hypermutation\, affinity
- -based selection\, and clonal expansion. Although these affinity-maturing 
- B cells do not themselves provide long-term immunity\, they give rise to m
- emory B cells and antibody-secreting plasma cells that underpin durable hu
- moral immune protection. In this talk\, I will discus
-END:VEVENT
-BEGIN:VEVENT
 UID:jbs-pitch-judge-4-winter-2027@cambridge-events
-DTSTAMP:20261211T080301Z
+DTSTAMP:20261211T140635Z
 DTSTART;TZID=Europe/London:20270225T160000
 DTEND;TZID=Europe/London:20270225T173000
 SUMMARY:Pitch @ Judge #4 – Winter 2027
@@ -345,7 +179,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jbs-storytelling-and-behavioural-change-in-the-age-of-ai@cambridge-even
  ts
-DTSTAMP:20261211T080301Z
+DTSTAMP:20261211T140635Z
 DTSTART;TZID=Europe/London:20270225T164500
 DTEND;TZID=Europe/London:20270225T180000
 SUMMARY:Storytelling and behavioural change in the age of AI
@@ -361,7 +195,7 @@ DESCRIPTION:El-Erian Institute of Behavioural Economics and Policy events O
 END:VEVENT
 BEGIN:VEVENT
 UID:elab-6b02f9c9af04e33bd3f411ce@cambridge-events
-DTSTAMP:20261211T080301Z
+DTSTAMP:20261211T140635Z
 DTSTART;TZID=Europe/London:20270225T173000
 DTEND;TZID=Europe/London:20270225T183000
 SUMMARY:Building the Future: Technology and Innovation with Kathleen Fisher
@@ -378,33 +212,8 @@ DESCRIPTION:King's Entrepreneurship Lab (King's E-Lab)\nHighlight: Senior f
  how ambitious ideas become impactful solutions.
 END:VEVENT
 BEGIN:VEVENT
-UID:talks-274399@cambridge-events
-DTSTAMP:20261211T080301Z
-DTSTART;TZID=Europe/London:20270304T090000
-DTEND;TZID=Europe/London:20270304T123000
-SUMMARY:Writing Policy Impact into Funding Applications
-LOCATION:West Hub\, JJ Thomson Ave\, Cambridge CB3 0US
-URL:https://talks.cam.ac.uk/talk/index/274399/
-CATEGORIES:Policy,Rights & Justice
-DESCRIPTION:Speaker: CSaP\nCambridge Reproduction\nTopics: Policy\, Rights 
- & Justice\nDetails: https://talks.cam.ac.uk/talk/index/274399/\nA workshop
-  from CSaP and Cambridge Reproduction\n Join the Centre for Science and Po
- licy (CSaP) and Cambridge Reproduction's Policy and Reproductive Justice T
- heme for an interactive workshop exploring how researchers can identify\, 
- develop and communicate the policy relevance of their work.\n Funders incr
- easingly expect researchers to demonstrate how their research may inform p
- olicy\, influence practice\, or contribute to societal outcomes. This work
- shop will help participants understand what policy impact looks like in pr
- actice and how to effectively articulate policy pathways and outcomes with
- in funding applications.\n Through practical examples\, case studies and i
- nteractive discussion\, participants will explore approaches to policy eng
- agement\, learn how research can contribute to policy development\, and ga
- in tools for incorporating policy impact into project design from the outs
- et.\n The wor
-END:VEVENT
-BEGIN:VEVENT
 UID:jbs-frontier-tech-female-founders-day@cambridge-events
-DTSTAMP:20261211T080301Z
+DTSTAMP:20261211T140635Z
 DTSTART;TZID=Europe/London:20270308T084500
 DTEND;TZID=Europe/London:20270308T173000
 SUMMARY:Frontier Tech Female Founders Day
@@ -421,7 +230,7 @@ DESCRIPTION:Accelerate Cambridge Entrepreneurship events\nTopics: Entrepren
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-273872@cambridge-events
-DTSTAMP:20261211T080301Z
+DTSTAMP:20261211T140635Z
 DTSTART;TZID=Europe/London:20270309T160000
 DTEND;TZID=Europe/London:20270309T180000
 SUMMARY:Cold War - hot heritage? Making sense of the Cold War in the High N
@@ -436,7 +245,7 @@ DESCRIPTION:Speaker: Holger Nehring (History & Heritage\, University of Sti
 END:VEVENT
 BEGIN:VEVENT
 UID:bennett-why-dont-we-just-do-it@cambridge-events
-DTSTAMP:20261211T080301Z
+DTSTAMP:20261211T140635Z
 DTSTART;TZID=Europe/London:20270310T180000
 DTEND;TZID=Europe/London:20270310T190000
 SUMMARY:Why don’t we just do it?
@@ -454,7 +263,7 @@ DESCRIPTION:Bennett School of Public Policy\nHighlight: Senior figure speak
 END:VEVENT
 BEGIN:VEVENT
 UID:jbs-pitch-judge-5-winter-2027@cambridge-events
-DTSTAMP:20261211T080301Z
+DTSTAMP:20261211T140635Z
 DTSTART;TZID=Europe/London:20270311T160000
 DTEND;TZID=Europe/London:20270311T173000
 SUMMARY:Pitch @ Judge #5 – Winter 2027
@@ -468,7 +277,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:centre-2027-baltic-symposium-1975-helsinki-accords-and-the-baltic@cambr
  idge-events
-DTSTAMP:20261211T080301Z
+DTSTAMP:20261211T140635Z
 DTSTART;TZID=Europe/London:20270408T090000
 DTEND;TZID=Europe/London:20270408T183000
 SUMMARY:2027 Baltic Symposium: ‘1975 Helsinki Accords and the Baltic’
@@ -481,7 +290,7 @@ DESCRIPTION:Centre for Geopolitics\nTopics: International\nDetails: https:/
 END:VEVENT
 BEGIN:VEVENT
 UID:bennett-annual-conference-2027@cambridge-events
-DTSTAMP:20261211T080301Z
+DTSTAMP:20261211T140635Z
 DTSTART;TZID=Europe/London:20270408T094500
 DTEND;TZID=Europe/London:20270408T183000
 SUMMARY:Bennett School of Public Policy Annual Conference 2027
