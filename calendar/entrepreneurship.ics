@@ -25,8 +25,25 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:eb-2003675707980@cambridge-events
+DTSTAMP:20261211T194005Z
+DTSTART;TZID=Europe/London:20261223T180000
+DTEND;TZID=Europe/London:20261223T200000
+SUMMARY:Cambridge AI Academy: Build your own AI Agents
+LOCATION:Hills Road Sixth Form College\, Hills Road\, Cambridge\, CB2 8PE
+URL:https://www.eventbrite.co.uk/e/cambridge-ai-academy-build-your-own-ai-a
+ gents-tickets-2003675707980
+CATEGORIES:Entrepreneurship
+DESCRIPTION:Marianna & Rifat\nTopics: Entrepreneurship\nDetails: https://ww
+ w.eventbrite.co.uk/e/cambridge-ai-academy-build-your-own-ai-agents-tickets
+ -2003675707980\nSign-up needed: https://www.eventbrite.co.uk/e/cambridge-a
+ i-academy-build-your-own-ai-agents-tickets-2003675707980\nBuild your own A
+ I agents over a coffee. Bring your laptop\, work on projects and share ide
+ as with consultants and entrepreneurs in Cambridge.
+END:VEVENT
+BEGIN:VEVENT
 UID:jbs-pitch-judge-1-winter-2027@cambridge-events
-DTSTAMP:20261211T140635Z
+DTSTAMP:20261211T194005Z
 DTSTART;TZID=Europe/London:20270114T160000
 DTEND;TZID=Europe/London:20270114T173000
 SUMMARY:Pitch @ Judge #1 – Winter 2027
@@ -38,8 +55,26 @@ DESCRIPTION:Accelerate Cambridge On-campus events\nTopics: Law\, Entreprene
  7/\nVentures pitching to be confirmed.
 END:VEVENT
 BEGIN:VEVENT
+UID:eb-2005295974240@cambridge-events
+DTSTAMP:20261211T194005Z
+DTSTART;TZID=Europe/London:20270125T170000
+DTEND;TZID=Europe/London:20270125T190000
+SUMMARY:Invent Your Entrepreneurial Self\, at Innovate Cambridge
+LOCATION:The Glasshouse\, Innovate Cambridge\, 100 Hills Road\, Cambridge\,
+  CB2 1LQ
+URL:https://www.eventbrite.co.uk/e/invent-your-entrepreneurial-self-at-inno
+ vate-cambridge-tickets-2005295974240
+CATEGORIES:Entrepreneurship
+DESCRIPTION:Katy Tuncer\nTopics: Entrepreneurship\nDetails: https://www.eve
+ ntbrite.co.uk/e/invent-your-entrepreneurial-self-at-innovate-cambridge-tic
+ kets-2005295974240\nSign-up needed: https://www.eventbrite.co.uk/e/invent-
+ your-entrepreneurial-self-at-innovate-cambridge-tickets-2005295974240\nTip
+ s and stories from Katy Tuncer and Cambridge entrepreneurs as she introduc
+ es HUMANUP – the real founder's journey\, told as a story.
+END:VEVENT
+BEGIN:VEVENT
 UID:jbs-pitch-judge-2-winter-2027@cambridge-events
-DTSTAMP:20261211T140635Z
+DTSTAMP:20261211T194005Z
 DTSTART;TZID=Europe/London:20270128T160000
 DTEND;TZID=Europe/London:20270128T173000
 SUMMARY:Pitch @ Judge #2 – Winter 2027
@@ -52,7 +87,7 @@ DESCRIPTION:Accelerate Cambridge On-campus events\nTopics: Law\, Entreprene
 END:VEVENT
 BEGIN:VEVENT
 UID:jbs-pitch-judge-3-winter-2027@cambridge-events
-DTSTAMP:20261211T140635Z
+DTSTAMP:20261211T194005Z
 DTSTART;TZID=Europe/London:20270211T160000
 DTEND;TZID=Europe/London:20270211T173000
 SUMMARY:Pitch @ Judge #3 – Winter 2027
@@ -65,7 +100,7 @@ DESCRIPTION:Accelerate Cambridge On-campus events\nTopics: Law\, Entreprene
 END:VEVENT
 BEGIN:VEVENT
 UID:jbs-pitch-judge-4-winter-2027@cambridge-events
-DTSTAMP:20261211T140635Z
+DTSTAMP:20261211T194005Z
 DTSTART;TZID=Europe/London:20270225T160000
 DTEND;TZID=Europe/London:20270225T173000
 SUMMARY:Pitch @ Judge #4 – Winter 2027
@@ -78,7 +113,7 @@ DESCRIPTION:Accelerate Cambridge On-campus events\nTopics: Law\, Entreprene
 END:VEVENT
 BEGIN:VEVENT
 UID:elab-6b02f9c9af04e33bd3f411ce@cambridge-events
-DTSTAMP:20261211T140635Z
+DTSTAMP:20261211T194005Z
 DTSTART;TZID=Europe/London:20270225T173000
 DTEND;TZID=Europe/London:20270225T183000
 SUMMARY:Building the Future: Technology and Innovation with Kathleen Fisher
@@ -96,7 +131,7 @@ DESCRIPTION:King's Entrepreneurship Lab (King's E-Lab)\nHighlight: Senior f
 END:VEVENT
 BEGIN:VEVENT
 UID:jbs-frontier-tech-female-founders-day@cambridge-events
-DTSTAMP:20261211T140635Z
+DTSTAMP:20261211T194005Z
 DTSTART;TZID=Europe/London:20270308T084500
 DTEND;TZID=Europe/London:20270308T173000
 SUMMARY:Frontier Tech Female Founders Day
@@ -113,7 +148,7 @@ DESCRIPTION:Accelerate Cambridge Entrepreneurship events\nTopics: Entrepren
 END:VEVENT
 BEGIN:VEVENT
 UID:jbs-pitch-judge-5-winter-2027@cambridge-events
-DTSTAMP:20261211T140635Z
+DTSTAMP:20261211T194005Z
 DTSTART;TZID=Europe/London:20270311T160000
 DTEND;TZID=Europe/London:20270311T173000
 SUMMARY:Pitch @ Judge #5 – Winter 2027

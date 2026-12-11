@@ -27,7 +27,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:centre-race-for-the-next-un-secretary-general-will-a-woman-lead-the-uns
  -next-cha@cambridge-events
-DTSTAMP:20261211T140635Z
+DTSTAMP:20261211T194005Z
 DTSTART;TZID=Europe/London:20261215T193000
 DTEND;TZID=Europe/London:20261215T210000
 SUMMARY:Race for the next UN Secretary-General: Will a woman lead the UN’
@@ -41,8 +41,46 @@ DESCRIPTION:Centre for Geopolitics\nHighlight: Senior figure speaking (Secr
  xt-chapter/
 END:VEVENT
 BEGIN:VEVENT
+UID:eb-2004774391171@cambridge-events
+DTSTAMP:20261211T194005Z
+DTSTART;TZID=Europe/London:20270122T173000
+DTEND;TZID=Europe/London:20270122T183000
+SUMMARY:Mackenzie Stuart Lecture 2027
+LOCATION:Faculty of Law\, 10 W Rd\, South Cambridgeshire\, CB3 9DZ
+URL:https://www.eventbrite.co.uk/e/mackenzie-stuart-lecture-2027-tickets-20
+ 04774391171
+CATEGORIES:Law,Rights & Justice
+DESCRIPTION:Centre for European Legal Studies\nHighlight: Named public lect
+ ure\; Senior figure speaking (Lord)\nTopics: Law\, Rights & Justice\nDetai
+ ls: https://www.eventbrite.co.uk/e/mackenzie-stuart-lecture-2027-tickets-2
+ 004774391171\nSign-up needed: https://www.eventbrite.co.uk/e/mackenzie-stu
+ art-lecture-2027-tickets-2004774391171\nCELS hosts an annual public lectur
+ e in honour of Lord Mackenzie-Stuart\, the first British Judge to be Presi
+ dent of the Court of Justice.
+END:VEVENT
+BEGIN:VEVENT
+UID:eb-2005878465487@cambridge-events
+DTSTAMP:20261211T194005Z
+DTSTART;TZID=Europe/London:20270205T160000
+DTEND;TZID=Europe/London:20270205T180000
+SUMMARY:Tort Law and Climate Change - Cambridge Seminar Series Law & Climat
+ e Crisis
+LOCATION:David Attenborough Building\, Pembroke Street\, Cambridge\, CB2 3Q
+ Z
+URL:https://www.eventbrite.co.uk/e/tort-law-and-climate-change-cambridge-se
+ minar-series-law-climate-crisis-tickets-2005878465487
+CATEGORIES:Law,Policy
+DESCRIPTION:The Centre for Climate Engagement at Hughes Hall\nHighlight: Se
+ nior figure speaking (Lord)\nTopics: Law\, Policy\nDetails: https://www.ev
+ entbrite.co.uk/e/tort-law-and-climate-change-cambridge-seminar-series-law-
+ climate-crisis-tickets-2005878465487\nSign-up needed: https://www.eventbri
+ te.co.uk/e/tort-law-and-climate-change-cambridge-seminar-series-law-climat
+ e-crisis-tickets-2005878465487\nIn this seminar\, Lord Philip Sales (UK Su
+ preme Court) examines tort law in the context of climate change.
+END:VEVENT
+BEGIN:VEVENT
 UID:elab-6b02f9c9af04e33bd3f411ce@cambridge-events
-DTSTAMP:20261211T140635Z
+DTSTAMP:20261211T194005Z
 DTSTART;TZID=Europe/London:20270225T173000
 DTEND;TZID=Europe/London:20270225T183000
 SUMMARY:Building the Future: Technology and Innovation with Kathleen Fisher
@@ -60,7 +98,7 @@ DESCRIPTION:King's Entrepreneurship Lab (King's E-Lab)\nHighlight: Senior f
 END:VEVENT
 BEGIN:VEVENT
 UID:bennett-why-dont-we-just-do-it@cambridge-events
-DTSTAMP:20261211T140635Z
+DTSTAMP:20261211T194005Z
 DTSTART;TZID=Europe/London:20270310T180000
 DTEND;TZID=Europe/London:20270310T190000
 SUMMARY:Why don’t we just do it?
