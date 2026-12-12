@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:eb-2004057497924@cambridge-events
-DTSTAMP:20261211T194005Z
+DTSTAMP:20261212T015230Z
 DTSTART;TZID=Europe/London:20261215T173000
 DTEND;TZID=Europe/London:20261215T183000
 SUMMARY:Christmas Luminaria 2026
@@ -43,7 +43,7 @@ DESCRIPTION:St Catharine's College Girls' Choir\nTopics: Law\nDetails: http
 END:VEVENT
 BEGIN:VEVENT
 UID:jbs-pitch-judge-1-winter-2027@cambridge-events
-DTSTAMP:20261211T194005Z
+DTSTAMP:20261212T015230Z
 DTSTART;TZID=Europe/London:20270114T160000
 DTEND;TZID=Europe/London:20270114T173000
 SUMMARY:Pitch @ Judge #1 – Winter 2027
@@ -56,7 +56,7 @@ DESCRIPTION:Accelerate Cambridge On-campus events\nTopics: Law\, Entreprene
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-273975@cambridge-events
-DTSTAMP:20261211T194005Z
+DTSTAMP:20261212T015230Z
 DTSTART;TZID=Europe/London:20270119T140000
 DTEND;TZID=Europe/London:20270119T150000
 SUMMARY:Counterfeit Procedure: How 'Digital Arrest' Fraud Simulates the Sta
@@ -83,7 +83,7 @@ DESCRIPTION:Speaker: Shakti Avasthy\, Indian Police Service\nComputer Labor
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-273723@cambridge-events
-DTSTAMP:20261211T194005Z
+DTSTAMP:20261212T015230Z
 DTSTART;TZID=Europe/London:20270120T180000
 DTEND;TZID=Europe/London:20270120T193000
 SUMMARY:St Catharine's Political Economy Seminar -Professor Riccardo Cresce
@@ -109,7 +109,7 @@ DESCRIPTION:Speaker: Professor Riccardo Crescenzi \, London School of Econo
 END:VEVENT
 BEGIN:VEVENT
 UID:eb-2004774391171@cambridge-events
-DTSTAMP:20261211T194005Z
+DTSTAMP:20261212T015230Z
 DTSTART;TZID=Europe/London:20270122T173000
 DTEND;TZID=Europe/London:20270122T183000
 SUMMARY:Mackenzie Stuart Lecture 2027
@@ -127,7 +127,7 @@ DESCRIPTION:Centre for European Legal Studies\nHighlight: Named public lect
 END:VEVENT
 BEGIN:VEVENT
 UID:jbs-pitch-judge-2-winter-2027@cambridge-events
-DTSTAMP:20261211T194005Z
+DTSTAMP:20261212T015230Z
 DTSTART;TZID=Europe/London:20270128T160000
 DTEND;TZID=Europe/London:20270128T173000
 SUMMARY:Pitch @ Judge #2 – Winter 2027
@@ -140,7 +140,7 @@ DESCRIPTION:Accelerate Cambridge On-campus events\nTopics: Law\, Entreprene
 END:VEVENT
 BEGIN:VEVENT
 UID:eb-2005878465487@cambridge-events
-DTSTAMP:20261211T194005Z
+DTSTAMP:20261212T015230Z
 DTSTART;TZID=Europe/London:20270205T160000
 DTEND;TZID=Europe/London:20270205T180000
 SUMMARY:Tort Law and Climate Change - Cambridge Seminar Series Law & Climat
@@ -160,7 +160,7 @@ DESCRIPTION:The Centre for Climate Engagement at Hughes Hall\nHighlight: Se
 END:VEVENT
 BEGIN:VEVENT
 UID:jbs-pitch-judge-3-winter-2027@cambridge-events
-DTSTAMP:20261211T194005Z
+DTSTAMP:20261212T015230Z
 DTSTART;TZID=Europe/London:20270211T160000
 DTEND;TZID=Europe/London:20270211T173000
 SUMMARY:Pitch @ Judge #3 – Winter 2027
@@ -173,7 +173,7 @@ DESCRIPTION:Accelerate Cambridge On-campus events\nTopics: Law\, Entreprene
 END:VEVENT
 BEGIN:VEVENT
 UID:eb-2006509111767@cambridge-events
-DTSTAMP:20261211T194005Z
+DTSTAMP:20261212T015230Z
 DTSTART;TZID=Europe/London:20270219T160000
 DTEND;TZID=Europe/London:20270219T180000
 SUMMARY:Climate Change and AI Law - Cambridge Seminar Series Law & Climate 
@@ -192,7 +192,7 @@ DESCRIPTION:The Centre for Climate Engagement at Hughes Hall\nTopics: Law\,
 END:VEVENT
 BEGIN:VEVENT
 UID:jbs-pitch-judge-4-winter-2027@cambridge-events
-DTSTAMP:20261211T194005Z
+DTSTAMP:20261212T015230Z
 DTSTART;TZID=Europe/London:20270225T160000
 DTEND;TZID=Europe/London:20270225T173000
 SUMMARY:Pitch @ Judge #4 – Winter 2027
@@ -205,7 +205,7 @@ DESCRIPTION:Accelerate Cambridge On-campus events\nTopics: Law\, Entreprene
 END:VEVENT
 BEGIN:VEVENT
 UID:eb-2005644392368@cambridge-events
-DTSTAMP:20261211T194005Z
+DTSTAMP:20261212T015230Z
 DTSTART;TZID=Europe/London:20270226T160000
 DTEND;TZID=Europe/London:20270226T180000
 SUMMARY:Climate Change and Comparative Law - Seminar Series Law & Climate C
@@ -225,7 +225,7 @@ DESCRIPTION:The Centre for Climate Engagement at Hughes Hall\nTopics: Law\,
 END:VEVENT
 BEGIN:VEVENT
 UID:eb-2005785615771@cambridge-events
-DTSTAMP:20261211T194005Z
+DTSTAMP:20261212T015230Z
 DTSTART;TZID=Europe/London:20270311T130000
 DTEND;TZID=Europe/London:20270311T170000
 SUMMARY:Advancing Climate\, Nature and Land Governance
@@ -242,7 +242,7 @@ DESCRIPTION:The Centre for International Sustainable Development Law (CISDL
 END:VEVENT
 BEGIN:VEVENT
 UID:jbs-pitch-judge-5-winter-2027@cambridge-events
-DTSTAMP:20261211T194005Z
+DTSTAMP:20261212T015230Z
 DTSTART;TZID=Europe/London:20270311T160000
 DTEND;TZID=Europe/London:20270311T173000
 SUMMARY:Pitch @ Judge #5 – Winter 2027
@@ -255,7 +255,7 @@ DESCRIPTION:Accelerate Cambridge On-campus events\nTopics: Law\, Entreprene
 END:VEVENT
 BEGIN:VEVENT
 UID:eb-2006247933576@cambridge-events
-DTSTAMP:20261211T194005Z
+DTSTAMP:20261212T015230Z
 DTSTART;TZID=Europe/London:20270312T160000
 DTEND;TZID=Europe/London:20270312T180000
 SUMMARY:Climate Change and Human Rights Law -  Seminar Series Law & Climate

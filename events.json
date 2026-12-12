@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T19:40",
+ "generated": "2026-12-12T01:52",
  "topics": [
   "Law",
   "Politics",
@@ -16,19 +16,11 @@
    "ok": true,
    "count": 0
   },
-  "EA Cambridge": {
-   "ok": true,
-   "count": 0
-  },
   "Faculty of Law": {
    "ok": true,
    "count": 0
   },
-  "Judge Business School": {
-   "ok": true,
-   "count": 8
-  },
-  "Cambridge Enterprise": {
+  "POLIS (Politics & International Studies)": {
    "ok": true,
    "count": 0
   },
@@ -36,15 +28,23 @@
    "ok": true,
    "count": 0
   },
+  "EA Cambridge": {
+   "ok": true,
+   "count": 0
+  },
+  "Cambridge Enterprise": {
+   "ok": true,
+   "count": 0
+  },
+  "Judge Business School": {
+   "ok": true,
+   "count": 8
+  },
   "King's E-Lab": {
    "ok": true,
    "count": 1
   },
   "Centre of Governance and Human Rights (CGHR)": {
-   "ok": true,
-   "count": 0
-  },
-  "POLIS (Politics & International Studies)": {
    "ok": true,
    "count": 0
   },
@@ -58,36 +58,14 @@
   },
   "Eventbrite": {
    "ok": true,
-   "count": 11
+   "count": 12
   },
   "talks.cam": {
    "ok": true,
-   "count": 11
+   "count": 10
   }
  },
  "events": [
-  {
-   "id": "talks-273494",
-   "title": "Grid-based state preparation methods and general resource estimation tools for quantum chemistry on quantum computers",
-   "start": "2026-12-10T12:30",
-   "end": "2026-12-10T14:00",
-   "allDay": false,
-   "venue": "Todd-Hamied Room, Department of Chemistry, Cambridge",
-   "speaker": "Annina Lieberherr (Cornell University)",
-   "organiser": "Lila Cadi-Tazi",
-   "series": "Quantum Computing for Quantum Chemistry",
-   "description": "Many fault-tolerant algorithms assume that some suitable initial state can be encoded on a quantum computer with high fidelity. In the first part of my talk I will present a recently developed tensor network state preparation method that can be used to prepare multivariate functions, with applications to grid-based quantum chemistry and finance. In the second part of my talk, I will talk about resource estimation for fault-tolerant algorithms, and the software package QUICHE for resource estimation.",
-   "url": "https://talks.cam.ac.uk/talk/index/273494/",
-   "source": "talks.cam: Quantum Computing for Quantum Chemistry",
-   "sourceGroup": "talks.cam",
-   "booking": null,
-   "topics": [],
-   "alsoListed": [],
-   "access": "",
-   "accessNote": "",
-   "highlight": false,
-   "highlightWhy": []
-  },
   {
    "id": "centre-book-presentation-global-taiwan",
    "title": "Global Taiwan: From Pax Americana to US–China strategic competition",
@@ -160,6 +138,29 @@
    "highlightWhy": [
     "Senior figure speaking (Secretary-General)"
    ]
+  },
+  {
+   "id": "eb-2004895868513",
+   "title": "An Evening with Max Czollek: Reading & Discussion",
+   "start": "2026-12-17T17:30",
+   "end": "2026-12-17T19:00",
+   "allDay": false,
+   "venue": "Milton Road Library, Ascham Road, Cambridge, CB4 2BD",
+   "speaker": "",
+   "organiser": "Filiz Yildirim",
+   "series": "",
+   "description": "Join us for an evening with writer and political theorist Max Czollek, one of the most incisive voices in Germany on memory and belonging",
+   "url": "https://www.eventbrite.co.uk/e/an-evening-with-max-czollek-reading-discussion-tickets-2004895868513",
+   "source": "Eventbrite: Filiz Yildirim",
+   "sourceGroup": "Eventbrite",
+   "booking": "https://www.eventbrite.co.uk/e/an-evening-with-max-czollek-reading-discussion-tickets-2004895868513",
+   "topics": [
+    "Politics"
+   ],
+   "alsoListed": [],
+   "access": "register",
+   "highlight": false,
+   "highlightWhy": []
   },
   {
    "id": "eb-2003675707980",
