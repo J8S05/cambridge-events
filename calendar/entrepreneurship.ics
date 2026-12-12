@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:eb-2003675707980@cambridge-events
-DTSTAMP:20261212T015230Z
+DTSTAMP:20261212T074959Z
 DTSTART;TZID=Europe/London:20261223T180000
 DTEND;TZID=Europe/London:20261223T200000
 SUMMARY:Cambridge AI Academy: Build your own AI Agents
@@ -43,7 +43,7 @@ DESCRIPTION:Marianna & Rifat\nTopics: Entrepreneurship\nDetails: https://ww
 END:VEVENT
 BEGIN:VEVENT
 UID:jbs-pitch-judge-1-winter-2027@cambridge-events
-DTSTAMP:20261212T015230Z
+DTSTAMP:20261212T074959Z
 DTSTART;TZID=Europe/London:20270114T160000
 DTEND;TZID=Europe/London:20270114T173000
 SUMMARY:Pitch @ Judge #1 – Winter 2027
@@ -56,7 +56,7 @@ DESCRIPTION:Accelerate Cambridge On-campus events\nTopics: Law\, Entreprene
 END:VEVENT
 BEGIN:VEVENT
 UID:eb-2005295974240@cambridge-events
-DTSTAMP:20261212T015230Z
+DTSTAMP:20261212T074959Z
 DTSTART;TZID=Europe/London:20270125T170000
 DTEND;TZID=Europe/London:20270125T190000
 SUMMARY:Invent Your Entrepreneurial Self\, at Innovate Cambridge
@@ -74,7 +74,7 @@ DESCRIPTION:Katy Tuncer\nTopics: Entrepreneurship\nDetails: https://www.eve
 END:VEVENT
 BEGIN:VEVENT
 UID:jbs-pitch-judge-2-winter-2027@cambridge-events
-DTSTAMP:20261212T015230Z
+DTSTAMP:20261212T074959Z
 DTSTART;TZID=Europe/London:20270128T160000
 DTEND;TZID=Europe/London:20270128T173000
 SUMMARY:Pitch @ Judge #2 – Winter 2027
@@ -87,7 +87,7 @@ DESCRIPTION:Accelerate Cambridge On-campus events\nTopics: Law\, Entreprene
 END:VEVENT
 BEGIN:VEVENT
 UID:jbs-pitch-judge-3-winter-2027@cambridge-events
-DTSTAMP:20261212T015230Z
+DTSTAMP:20261212T074959Z
 DTSTART;TZID=Europe/London:20270211T160000
 DTEND;TZID=Europe/London:20270211T173000
 SUMMARY:Pitch @ Judge #3 – Winter 2027
@@ -100,7 +100,7 @@ DESCRIPTION:Accelerate Cambridge On-campus events\nTopics: Law\, Entreprene
 END:VEVENT
 BEGIN:VEVENT
 UID:jbs-pitch-judge-4-winter-2027@cambridge-events
-DTSTAMP:20261212T015230Z
+DTSTAMP:20261212T074959Z
 DTSTART;TZID=Europe/London:20270225T160000
 DTEND;TZID=Europe/London:20270225T173000
 SUMMARY:Pitch @ Judge #4 – Winter 2027
@@ -113,7 +113,7 @@ DESCRIPTION:Accelerate Cambridge On-campus events\nTopics: Law\, Entreprene
 END:VEVENT
 BEGIN:VEVENT
 UID:elab-6b02f9c9af04e33bd3f411ce@cambridge-events
-DTSTAMP:20261212T015230Z
+DTSTAMP:20261212T074959Z
 DTSTART;TZID=Europe/London:20270225T173000
 DTEND;TZID=Europe/London:20270225T183000
 SUMMARY:Building the Future: Technology and Innovation with Kathleen Fisher
@@ -131,7 +131,7 @@ DESCRIPTION:King's Entrepreneurship Lab (King's E-Lab)\nHighlight: Senior f
 END:VEVENT
 BEGIN:VEVENT
 UID:jbs-frontier-tech-female-founders-day@cambridge-events
-DTSTAMP:20261212T015230Z
+DTSTAMP:20261212T074959Z
 DTSTART;TZID=Europe/London:20270308T084500
 DTEND;TZID=Europe/London:20270308T173000
 SUMMARY:Frontier Tech Female Founders Day
@@ -148,7 +148,7 @@ DESCRIPTION:Accelerate Cambridge Entrepreneurship events\nTopics: Entrepren
 END:VEVENT
 BEGIN:VEVENT
 UID:jbs-pitch-judge-5-winter-2027@cambridge-events
-DTSTAMP:20261212T015230Z
+DTSTAMP:20261212T074959Z
 DTSTART;TZID=Europe/London:20270311T160000
 DTEND;TZID=Europe/London:20270311T173000
 SUMMARY:Pitch @ Judge #5 – Winter 2027
