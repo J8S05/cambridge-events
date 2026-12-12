@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T13:33",
+ "generated": "2026-12-12T19:27",
  "topics": [
   "Law",
   "Politics",
@@ -16,13 +16,25 @@
    "ok": true,
    "count": 0
   },
-  "Judge Business School": {
+  "Faculty of Law": {
    "ok": true,
-   "count": 8
+   "count": 0
   },
   "EA Cambridge": {
    "ok": true,
    "count": 0
+  },
+  "Cambridge Enterprise": {
+   "ok": true,
+   "count": 0
+  },
+  "King's E-Lab": {
+   "ok": true,
+   "count": 1
+  },
+  "Judge Business School": {
+   "ok": true,
+   "count": 8
   },
   "POLIS (Politics & International Studies)": {
    "ok": true,
@@ -31,18 +43,6 @@
   "Institute of Criminology": {
    "ok": true,
    "count": 0
-  },
-  "Cambridge Enterprise": {
-   "ok": true,
-   "count": 0
-  },
-  "Faculty of Law": {
-   "ok": true,
-   "count": 0
-  },
-  "King's E-Lab": {
-   "ok": true,
-   "count": 1
   },
   "Centre of Governance and Human Rights (CGHR)": {
    "ok": true,
