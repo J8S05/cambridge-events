@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T13:55",
+ "generated": "2026-12-15T19:39",
  "topics": [
   "Law",
   "Politics",
@@ -16,11 +16,11 @@
    "ok": true,
    "count": 0
   },
-  "Faculty of Law": {
+  "POLIS (Politics & International Studies)": {
    "ok": true,
    "count": 0
   },
-  "EA Cambridge": {
+  "Faculty of Law": {
    "ok": true,
    "count": 0
   },
@@ -28,21 +28,21 @@
    "ok": true,
    "count": 0
   },
-  "Judge Business School": {
-   "ok": true,
-   "count": 8
-  },
   "Cambridge Enterprise": {
    "ok": true,
    "count": 0
   },
+  "EA Cambridge": {
+   "ok": true,
+   "count": 0
+  },
+  "Judge Business School": {
+   "ok": true,
+   "count": 8
+  },
   "King's E-Lab": {
    "ok": true,
    "count": 1
-  },
-  "POLIS (Politics & International Studies)": {
-   "ok": true,
-   "count": 0
   },
   "Centre of Governance and Human Rights (CGHR)": {
    "ok": true,
@@ -52,14 +52,14 @@
    "ok": true,
    "count": 2
   },
-  "Centre for Geopolitics": {
-   "ok": true,
-   "count": 4
-  },
   "Eventbrite": {
    "ok": true,
    "count": 0,
    "note": "HTTP 405"
+  },
+  "Centre for Geopolitics": {
+   "ok": true,
+   "count": 4
   },
   "talks.cam": {
    "ok": true,
