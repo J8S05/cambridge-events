@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T07:11",
+ "generated": "2026-12-17T13:02",
  "topics": [
   "Law",
   "Politics",
@@ -16,19 +16,19 @@
    "ok": true,
    "count": 0
   },
-  "Judge Business School": {
+  "King's E-Lab": {
    "ok": true,
-   "count": 8
+   "count": 1
   },
   "EA Cambridge": {
    "ok": true,
    "count": 0
   },
-  "Institute of Criminology": {
+  "Judge Business School": {
    "ok": true,
-   "count": 0
+   "count": 8
   },
-  "Cambridge Enterprise": {
+  "Institute of Criminology": {
    "ok": true,
    "count": 0
   },
@@ -40,9 +40,13 @@
    "ok": true,
    "count": 0
   },
-  "King's E-Lab": {
+  "Cambridge Enterprise": {
    "ok": true,
-   "count": 1
+   "count": 0
+  },
+  "Centre for Geopolitics": {
+   "ok": true,
+   "count": 3
   },
   "Centre of Governance and Human Rights (CGHR)": {
    "ok": true,
@@ -51,10 +55,6 @@
   "Bennett": {
    "ok": true,
    "count": 2
-  },
-  "Centre for Geopolitics": {
-   "ok": true,
-   "count": 3
   },
   "Eventbrite": {
    "ok": true,
