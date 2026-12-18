@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T01:09",
+ "generated": "2026-12-18T12:45",
  "topics": [
   "Law",
   "Politics",
@@ -16,7 +16,7 @@
    "ok": true,
    "count": 0
   },
-  "EA Cambridge": {
+  "Institute of Criminology": {
    "ok": true,
    "count": 0
   },
@@ -24,7 +24,7 @@
    "ok": true,
    "count": 0
   },
-  "Institute of Criminology": {
+  "EA Cambridge": {
    "ok": true,
    "count": 0
   },
@@ -32,25 +32,25 @@
    "ok": true,
    "count": 0
   },
-  "Faculty of Law": {
+  "Judge Business School": {
    "ok": true,
-   "count": 0
+   "count": 8
   },
   "King's E-Lab": {
    "ok": true,
    "count": 1
   },
-  "Judge Business School": {
-   "ok": true,
-   "count": 8
-  },
-  "Centre of Governance and Human Rights (CGHR)": {
+  "Faculty of Law": {
    "ok": true,
    "count": 0
   },
   "Centre for Geopolitics": {
    "ok": true,
-   "count": 4
+   "count": 5
+  },
+  "Centre of Governance and Human Rights (CGHR)": {
+   "ok": true,
+   "count": 0
   },
   "Bennett": {
    "ok": true,
@@ -158,6 +158,30 @@
    "booking": null,
    "topics": [
     "Law",
+    "International"
+   ],
+   "alsoListed": [],
+   "access": "",
+   "accessNote": "",
+   "highlight": false,
+   "highlightWhy": []
+  },
+  {
+   "id": "centre-bosnian-serbian-relations-after-the-student-lists-victory-between-hope-and-caution",
+   "title": "Bosnian-Serbian relations after the Student List’s victory: Between hope and caution",
+   "start": "2027-01-19T17:00",
+   "end": "2027-01-19T18:30",
+   "allDay": false,
+   "venue": "",
+   "speaker": "",
+   "organiser": "Centre for Geopolitics",
+   "series": "",
+   "description": "",
+   "url": "https://www.cfg.cam.ac.uk/events/bosnian-serbian-relations-after-the-student-lists-victory-between-hope-and-caution/",
+   "source": "Centre for Geopolitics",
+   "sourceGroup": "Research centre",
+   "booking": null,
+   "topics": [
     "International"
    ],
    "alsoListed": [],
