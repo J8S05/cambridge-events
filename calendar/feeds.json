@@ -2,12 +2,12 @@
  {
   "file": "calendar/all.ics",
   "name": "Cambridge Events (all)",
-  "count": 25
+  "count": 27
  },
  {
   "file": "calendar/highlights.ics",
   "name": "Cambridge Events: \ud83c\udf1f Highlights",
-  "count": 1
+  "count": 2
  },
  {
   "file": "calendar/law.ics",
@@ -27,7 +27,7 @@
  {
   "file": "calendar/policy.ics",
   "name": "Cambridge Events: Policy",
-  "count": 6
+  "count": 8
  },
  {
   "file": "calendar/rights-justice.ics",
