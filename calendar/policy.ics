@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:talks-274394@cambridge-events
-DTSTAMP:20261220T213807Z
+DTSTAMP:20261221T054147Z
 DTSTART;TZID=Europe/London:20270114T141500
 DTEND;TZID=Europe/London:20270114T150000
 SUMMARY:Working with Government and Policy Makers
@@ -39,7 +39,7 @@ DESCRIPTION:Speaker: Julia Gog (University of Cambridge)\nIsaac Newton Inst
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-273723@cambridge-events
-DTSTAMP:20261220T213807Z
+DTSTAMP:20261221T054147Z
 DTSTART;TZID=Europe/London:20270120T180000
 DTEND;TZID=Europe/London:20270120T193000
 SUMMARY:St Catharine's Political Economy Seminar -Professor Riccardo Cresce
@@ -65,7 +65,7 @@ DESCRIPTION:Speaker: Professor Riccardo Crescenzi \, London School of Econo
 END:VEVENT
 BEGIN:VEVENT
 UID:jbs-eei-the-behavioural-economics-of-social-media-bans@cambridge-events
-DTSTAMP:20261220T213807Z
+DTSTAMP:20261221T054147Z
 DTSTART;TZID=Europe/London:20270128T123000
 DTEND;TZID=Europe/London:20270128T140000
 SUMMARY:The behavioural economics of social media bans
@@ -82,7 +82,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:centre-chinas-ai-governance-political-narratives-and-geopolitical-ambit
  ions@cambridge-events
-DTSTAMP:20261220T213807Z
+DTSTAMP:20261221T054147Z
 DTSTART;TZID=Europe/London:20270128T140000
 DTEND;TZID=Europe/London:20270128T153000
 SUMMARY:China’s AI governance: Political narratives and geopolitical ambi
@@ -97,7 +97,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jbs-storytelling-and-behavioural-change-in-the-age-of-ai@cambridge-even
  ts
-DTSTAMP:20261220T213807Z
+DTSTAMP:20261221T054147Z
 DTSTART;TZID=Europe/London:20270225T164500
 DTEND;TZID=Europe/London:20270225T180000
 SUMMARY:Storytelling and behavioural change in the age of AI
@@ -113,7 +113,7 @@ DESCRIPTION:El-Erian Institute of Behavioural Economics and Policy events O
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-274399@cambridge-events
-DTSTAMP:20261220T213807Z
+DTSTAMP:20261221T054147Z
 DTSTART;TZID=Europe/London:20270304T090000
 DTEND;TZID=Europe/London:20270304T123000
 SUMMARY:Writing Policy Impact into Funding Applications
@@ -135,39 +135,5 @@ DESCRIPTION:Speaker: CSaP\nCambridge Reproduction\nTopics: Policy\, Rights
  agement\, learn how research can contribute to policy development\, and ga
  in tools for incorporating policy impact into project design from the outs
  et.\n The wor
-END:VEVENT
-BEGIN:VEVENT
-UID:bennett-why-dont-we-just-do-it@cambridge-events
-DTSTAMP:20261220T213807Z
-DTSTART;TZID=Europe/London:20270310T180000
-DTEND;TZID=Europe/London:20270310T190000
-SUMMARY:Why don’t we just do it?
-LOCATION:Yusuf Hamied Centre Christ's College St
-URL:https://www.bennettschool.cam.ac.uk/events/why-dont-we-just-do-it/
-CATEGORIES:Policy
-DESCRIPTION:Bennett School of Public Policy\nHighlight: Senior figure speak
- ing (Dame)\; Senior academic\nTopics: Policy\nDetails: https://www.bennett
- school.cam.ac.uk/events/why-dont-we-just-do-it/\nSign-up needed: https://w
- ww.bennettschool.cam.ac.uk/events/why-dont-we-just-do-it/Booking opens in 
- February 2027\nJoin Professor Dame Theresa Marteau and Baroness Sally Morg
- an as they explore why we know how to be healthier yet struggle to act\, h
- ow powerful industries and institutions stand in the way\, and what we can
-  do to reclaim control of our health and the planet’s.
-END:VEVENT
-BEGIN:VEVENT
-UID:bennett-annual-conference-2027@cambridge-events
-DTSTAMP:20261220T213807Z
-DTSTART;TZID=Europe/London:20270408T094500
-DTEND;TZID=Europe/London:20270408T183000
-SUMMARY:Bennett School of Public Policy Annual Conference 2027
-LOCATION:Churchill College University of Cambridge Storey's Way Cambr
-URL:https://www.bennettschool.cam.ac.uk/events/annual-conference-2027/
-CATEGORIES:Policy
-DESCRIPTION:Bennett School of Public Policy\nTopics: Policy\nDetails: https
- ://www.bennettschool.cam.ac.uk/events/annual-conference-2027/\nSign-up nee
- ded: https://www.bennettschool.cam.ac.uk/events/annual-conference-2027/Boo
- king opens in early 2027\nJoin academics\, policymakers and industry exper
- ts to discuss today’s key policy challenges and the latest research and 
- ideas shaping public policy.
 END:VEVENT
 END:VCALENDAR

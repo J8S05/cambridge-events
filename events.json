@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T21:38",
+ "generated": "2026-12-21T05:41",
  "topics": [
   "Law",
   "Politics",
@@ -16,19 +16,11 @@
    "ok": true,
    "count": 0
   },
+  "Centre of Governance and Human Rights (CGHR)": {
+   "ok": true,
+   "count": 0
+  },
   "EA Cambridge": {
-   "ok": true,
-   "count": 0
-  },
-  "POLIS (Politics & International Studies)": {
-   "ok": true,
-   "count": 0
-  },
-  "Cambridge Enterprise": {
-   "ok": true,
-   "count": 0
-  },
-  "Faculty of Law": {
    "ok": true,
    "count": 0
   },
@@ -40,26 +32,34 @@
    "ok": true,
    "count": 0
   },
+  "Faculty of Law": {
+   "ok": true,
+   "count": 0
+  },
+  "POLIS (Politics & International Studies)": {
+   "ok": true,
+   "count": 0
+  },
+  "Cambridge Enterprise": {
+   "ok": true,
+   "count": 0
+  },
   "King's E-Lab": {
    "ok": true,
    "count": 1
   },
-  "Centre of Governance and Human Rights (CGHR)": {
+  "Bennett": {
    "ok": true,
    "count": 0
   },
-  "Bennett": {
+  "Centre for Geopolitics": {
    "ok": true,
-   "count": 2
+   "count": 5
   },
   "Eventbrite": {
    "ok": true,
    "count": 0,
    "note": "HTTP 405"
-  },
-  "Centre for Geopolitics": {
-   "ok": true,
-   "count": 5
   },
   "talks.cam": {
    "ok": true,
@@ -637,33 +637,6 @@
    "highlightWhy": []
   },
   {
-   "id": "bennett-why-dont-we-just-do-it",
-   "title": "Why don’t we just do it?",
-   "start": "2027-03-10T18:00",
-   "end": "2027-03-10T19:00",
-   "allDay": false,
-   "venue": "Yusuf Hamied Centre Christ's College St",
-   "speaker": "",
-   "organiser": "Bennett School of Public Policy",
-   "series": "",
-   "description": "Join Professor Dame Theresa Marteau and Baroness Sally Morgan as they explore why we know how to be healthier yet struggle to act, how powerful industries and institutions stand in the way, and what we can do to reclaim control of our health and the planet’s.",
-   "url": "https://www.bennettschool.cam.ac.uk/events/why-dont-we-just-do-it/",
-   "source": "Bennett School of Public Policy",
-   "sourceGroup": "Department",
-   "booking": "https://www.bennettschool.cam.ac.uk/events/why-dont-we-just-do-it/Booking opens in February 2027",
-   "topics": [
-    "Policy"
-   ],
-   "alsoListed": [],
-   "access": "register",
-   "accessNote": "Book Your Place",
-   "highlight": true,
-   "highlightWhy": [
-    "Senior figure speaking (Dame)",
-    "Senior academic"
-   ]
-  },
-  {
    "id": "jbs-pitch-judge-5-winter-2027",
    "title": "Pitch @ Judge #5 – Winter 2027",
    "start": "2027-03-11T16:00",
@@ -709,30 +682,6 @@
    "alsoListed": [],
    "access": "",
    "accessNote": "",
-   "highlight": false,
-   "highlightWhy": []
-  },
-  {
-   "id": "bennett-annual-conference-2027",
-   "title": "Bennett School of Public Policy Annual Conference 2027",
-   "start": "2027-04-08T09:45",
-   "end": "2027-04-08T18:30",
-   "allDay": false,
-   "venue": "Churchill College University of Cambridge Storey's Way Cambr",
-   "speaker": "",
-   "organiser": "Bennett School of Public Policy",
-   "series": "",
-   "description": "Join academics, policymakers and industry experts to discuss today’s key policy challenges and the latest research and ideas shaping public policy.",
-   "url": "https://www.bennettschool.cam.ac.uk/events/annual-conference-2027/",
-   "source": "Bennett School of Public Policy",
-   "sourceGroup": "Department",
-   "booking": "https://www.bennettschool.cam.ac.uk/events/annual-conference-2027/Booking opens in early 2027",
-   "topics": [
-    "Policy"
-   ],
-   "alsoListed": [],
-   "access": "register",
-   "accessNote": "Book Your Place",
    "highlight": false,
    "highlightWhy": []
   }

@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:elab-6b02f9c9af04e33bd3f411ce@cambridge-events
-DTSTAMP:20261220T213807Z
+DTSTAMP:20261221T054147Z
 DTSTART;TZID=Europe/London:20270225T173000
 DTEND;TZID=Europe/London:20270225T183000
 SUMMARY:Building the Future: Technology and Innovation with Kathleen Fisher
@@ -41,23 +41,5 @@ DESCRIPTION:King's Entrepreneurship Lab (King's E-Lab)\nHighlight: Senior f
  will share insights from her career spanning computer science\, artificial
   intelligence\, cybersecurity\, and national-scale innovation\, exploring 
  how ambitious ideas become impactful solutions.
-END:VEVENT
-BEGIN:VEVENT
-UID:bennett-why-dont-we-just-do-it@cambridge-events
-DTSTAMP:20261220T213807Z
-DTSTART;TZID=Europe/London:20270310T180000
-DTEND;TZID=Europe/London:20270310T190000
-SUMMARY:Why don’t we just do it?
-LOCATION:Yusuf Hamied Centre Christ's College St
-URL:https://www.bennettschool.cam.ac.uk/events/why-dont-we-just-do-it/
-CATEGORIES:Policy
-DESCRIPTION:Bennett School of Public Policy\nHighlight: Senior figure speak
- ing (Dame)\; Senior academic\nTopics: Policy\nDetails: https://www.bennett
- school.cam.ac.uk/events/why-dont-we-just-do-it/\nSign-up needed: https://w
- ww.bennettschool.cam.ac.uk/events/why-dont-we-just-do-it/Booking opens in 
- February 2027\nJoin Professor Dame Theresa Marteau and Baroness Sally Morg
- an as they explore why we know how to be healthier yet struggle to act\, h
- ow powerful industries and institutions stand in the way\, and what we can
-  do to reclaim control of our health and the planet’s.
 END:VEVENT
 END:VCALENDAR
