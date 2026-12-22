@@ -27,7 +27,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:centre-fragile-fortress-kaliningrad-russias-achilles-heel@cambridge-eve
  nts
-DTSTAMP:20261222T003643Z
+DTSTAMP:20261222T140107Z
 DTSTART;TZID=Europe/London:20270107T133000
 DTEND;TZID=Europe/London:20270107T183000
 SUMMARY:‘Fragile Fortress’ – Kaliningrad: Russia’s Achilles heel
@@ -40,7 +40,7 @@ DESCRIPTION:Centre for Geopolitics\nTopics: International\nDetails: https:/
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-274394@cambridge-events
-DTSTAMP:20261222T003643Z
+DTSTAMP:20261222T140107Z
 DTSTART;TZID=Europe/London:20270114T141500
 DTEND;TZID=Europe/London:20270114T150000
 SUMMARY:Working with Government and Policy Makers
@@ -53,7 +53,7 @@ DESCRIPTION:Speaker: Julia Gog (University of Cambridge)\nIsaac Newton Inst
 END:VEVENT
 BEGIN:VEVENT
 UID:jbs-pitch-judge-1-winter-2027@cambridge-events
-DTSTAMP:20261222T003643Z
+DTSTAMP:20261222T140107Z
 DTSTART;TZID=Europe/London:20270114T160000
 DTEND;TZID=Europe/London:20270114T173000
 SUMMARY:Pitch @ Judge #1 – Winter 2027
@@ -66,7 +66,7 @@ DESCRIPTION:Accelerate Cambridge On-campus events\nTopics: Law\, Entreprene
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-273975@cambridge-events
-DTSTAMP:20261222T003643Z
+DTSTAMP:20261222T140107Z
 DTSTART;TZID=Europe/London:20270119T140000
 DTEND;TZID=Europe/London:20270119T150000
 SUMMARY:Counterfeit Procedure: How 'Digital Arrest' Fraud Simulates the Sta
@@ -94,7 +94,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:centre-bosnian-serbian-relations-after-the-student-lists-victory-betwee
  n-hope-an@cambridge-events
-DTSTAMP:20261222T003643Z
+DTSTAMP:20261222T140107Z
 DTSTART;TZID=Europe/London:20270119T170000
 DTEND;TZID=Europe/London:20270119T183000
 SUMMARY:Bosnian-Serbian relations after the Student List’s victory: Betwe
@@ -108,7 +108,7 @@ DESCRIPTION:Centre for Geopolitics\nTopics: International\nDetails: https:/
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-273723@cambridge-events
-DTSTAMP:20261222T003643Z
+DTSTAMP:20261222T140107Z
 DTSTART;TZID=Europe/London:20270120T180000
 DTEND;TZID=Europe/London:20270120T193000
 SUMMARY:St Catharine's Political Economy Seminar -Professor Riccardo Cresce
@@ -134,7 +134,7 @@ DESCRIPTION:Speaker: Professor Riccardo Crescenzi \, London School of Econo
 END:VEVENT
 BEGIN:VEVENT
 UID:jbs-eei-the-behavioural-economics-of-social-media-bans@cambridge-events
-DTSTAMP:20261222T003643Z
+DTSTAMP:20261222T140107Z
 DTSTART;TZID=Europe/London:20270128T123000
 DTEND;TZID=Europe/London:20270128T140000
 SUMMARY:The behavioural economics of social media bans
@@ -151,7 +151,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:centre-chinas-ai-governance-political-narratives-and-geopolitical-ambit
  ions@cambridge-events
-DTSTAMP:20261222T003643Z
+DTSTAMP:20261222T140107Z
 DTSTART;TZID=Europe/London:20270128T140000
 DTEND;TZID=Europe/London:20270128T153000
 SUMMARY:China’s AI governance: Political narratives and geopolitical ambi
@@ -165,7 +165,7 @@ DESCRIPTION:Centre for Geopolitics\nTopics: Politics\, International\, Poli
 END:VEVENT
 BEGIN:VEVENT
 UID:jbs-pitch-judge-2-winter-2027@cambridge-events
-DTSTAMP:20261222T003643Z
+DTSTAMP:20261222T140107Z
 DTSTART;TZID=Europe/London:20270128T160000
 DTEND;TZID=Europe/London:20270128T173000
 SUMMARY:Pitch @ Judge #2 – Winter 2027
@@ -178,7 +178,7 @@ DESCRIPTION:Accelerate Cambridge On-campus events\nTopics: Law\, Entreprene
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-274488@cambridge-events
-DTSTAMP:20261222T003643Z
+DTSTAMP:20261222T140107Z
 DTSTART;TZID=Europe/London:20270201T170000
 DTEND;TZID=Europe/London:20270201T190000
 SUMMARY:How the UK navigated the 1973 oil shock through debt\, diplomacy an
@@ -204,7 +204,7 @@ DESCRIPTION:Speaker: James Sladden\, University of Cambridge\nFinancial His
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-273737@cambridge-events
-DTSTAMP:20261222T003643Z
+DTSTAMP:20261222T140107Z
 DTSTART;TZID=Europe/London:20270209T180000
 DTEND;TZID=Europe/London:20270209T193000
 SUMMARY:St Catharine's Political Economy Seminar - Professor Andrés Rodrí
@@ -232,7 +232,7 @@ DESCRIPTION:Speaker: Professor Andrés Rodríguez-Pose\, London School of E
 END:VEVENT
 BEGIN:VEVENT
 UID:jbs-pitch-judge-3-winter-2027@cambridge-events
-DTSTAMP:20261222T003643Z
+DTSTAMP:20261222T140107Z
 DTSTART;TZID=Europe/London:20270211T160000
 DTEND;TZID=Europe/London:20270211T173000
 SUMMARY:Pitch @ Judge #3 – Winter 2027
@@ -245,7 +245,7 @@ DESCRIPTION:Accelerate Cambridge On-campus events\nTopics: Law\, Entreprene
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-274489@cambridge-events
-DTSTAMP:20261222T003643Z
+DTSTAMP:20261222T140107Z
 DTSTART;TZID=Europe/London:20270215T170000
 DTEND;TZID=Europe/London:20270215T190000
 SUMMARY:Between credibility and sovereignty: Britain and European monetary 
@@ -272,7 +272,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:centre-maos-worst-defeat-in-1949-the-battle-of-kinmen-and-its-enduring-
  lessons-f@cambridge-events
-DTSTAMP:20261222T003643Z
+DTSTAMP:20261222T140107Z
 DTSTART;TZID=Europe/London:20270216T100000
 DTEND;TZID=Europe/London:20270216T110000
 SUMMARY:Mao’s worst defeat in 1949: The Battle of Kinmen and its enduring
@@ -286,7 +286,7 @@ DESCRIPTION:Centre for Geopolitics\nTopics: International\nDetails: https:/
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-273981@cambridge-events
-DTSTAMP:20261222T003643Z
+DTSTAMP:20261222T140107Z
 DTSTART;TZID=Europe/London:20270216T163000
 DTEND;TZID=Europe/London:20270216T180000
 SUMMARY:The Salmon Industry in Alaska and Corporate Colonialism: Two Histor
@@ -300,7 +300,7 @@ DESCRIPTION:Speaker: Maximilien Zahnd (Law\, University of Warwick)\nScott
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-247641@cambridge-events
-DTSTAMP:20261222T003643Z
+DTSTAMP:20261222T140107Z
 DTSTART;TZID=Europe/London:20270225T140000
 DTEND;TZID=Europe/London:20270225T150000
 SUMMARY:Mutation and selection across the human body and the distinctive bi
@@ -324,7 +324,7 @@ DESCRIPTION:Speaker: Dr Raheleh Rahbari from Wellcome Sanger Institute\, Hi
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-274527@cambridge-events
-DTSTAMP:20261222T003643Z
+DTSTAMP:20261222T140107Z
 DTSTART;TZID=Europe/London:20270225T160000
 DTEND;TZID=Europe/London:20270225T170000
 SUMMARY:Selection Events Shaping Serum Antibody Responses to Infection and 
@@ -352,7 +352,7 @@ DESCRIPTION:Speaker: Prof Oliver Bannard\, Professor of Adaptive Immunity\,
 END:VEVENT
 BEGIN:VEVENT
 UID:jbs-pitch-judge-4-winter-2027@cambridge-events
-DTSTAMP:20261222T003643Z
+DTSTAMP:20261222T140107Z
 DTSTART;TZID=Europe/London:20270225T160000
 DTEND;TZID=Europe/London:20270225T173000
 SUMMARY:Pitch @ Judge #4 – Winter 2027
@@ -366,7 +366,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jbs-storytelling-and-behavioural-change-in-the-age-of-ai@cambridge-even
  ts
-DTSTAMP:20261222T003643Z
+DTSTAMP:20261222T140107Z
 DTSTART;TZID=Europe/London:20270225T164500
 DTEND;TZID=Europe/London:20270225T180000
 SUMMARY:Storytelling and behavioural change in the age of AI
@@ -382,7 +382,7 @@ DESCRIPTION:El-Erian Institute of Behavioural Economics and Policy events O
 END:VEVENT
 BEGIN:VEVENT
 UID:elab-6b02f9c9af04e33bd3f411ce@cambridge-events
-DTSTAMP:20261222T003643Z
+DTSTAMP:20261222T140107Z
 DTSTART;TZID=Europe/London:20270225T173000
 DTEND;TZID=Europe/London:20270225T183000
 SUMMARY:Building the Future: Technology and Innovation with Kathleen Fisher
@@ -400,7 +400,7 @@ DESCRIPTION:King's Entrepreneurship Lab (King's E-Lab)\nHighlight: Senior f
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-274399@cambridge-events
-DTSTAMP:20261222T003643Z
+DTSTAMP:20261222T140107Z
 DTSTART;TZID=Europe/London:20270304T090000
 DTEND;TZID=Europe/London:20270304T123000
 SUMMARY:Writing Policy Impact into Funding Applications
@@ -425,7 +425,7 @@ DESCRIPTION:Speaker: CSaP\nCambridge Reproduction\nTopics: Policy\, Rights
 END:VEVENT
 BEGIN:VEVENT
 UID:jbs-frontier-tech-female-founders-day@cambridge-events
-DTSTAMP:20261222T003643Z
+DTSTAMP:20261222T140107Z
 DTSTART;TZID=Europe/London:20270308T084500
 DTEND;TZID=Europe/London:20270308T173000
 SUMMARY:Frontier Tech Female Founders Day
@@ -442,7 +442,7 @@ DESCRIPTION:Accelerate Cambridge Entrepreneurship events\nTopics: Entrepren
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-273872@cambridge-events
-DTSTAMP:20261222T003643Z
+DTSTAMP:20261222T140107Z
 DTSTART;TZID=Europe/London:20270309T160000
 DTEND;TZID=Europe/London:20270309T180000
 SUMMARY:Cold War - hot heritage? Making sense of the Cold War in the High N
@@ -457,7 +457,7 @@ DESCRIPTION:Speaker: Holger Nehring (History & Heritage\, University of Sti
 END:VEVENT
 BEGIN:VEVENT
 UID:bennett-why-dont-we-just-do-it@cambridge-events
-DTSTAMP:20261222T003643Z
+DTSTAMP:20261222T140107Z
 DTSTART;TZID=Europe/London:20270310T180000
 DTEND;TZID=Europe/London:20270310T190000
 SUMMARY:Why don’t we just do it?
@@ -475,7 +475,7 @@ DESCRIPTION:Bennett School of Public Policy\nHighlight: Senior figure speak
 END:VEVENT
 BEGIN:VEVENT
 UID:jbs-pitch-judge-5-winter-2027@cambridge-events
-DTSTAMP:20261222T003643Z
+DTSTAMP:20261222T140107Z
 DTSTART;TZID=Europe/London:20270311T160000
 DTEND;TZID=Europe/London:20270311T173000
 SUMMARY:Pitch @ Judge #5 – Winter 2027
@@ -489,7 +489,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:centre-2027-baltic-symposium-1975-helsinki-accords-and-the-baltic@cambr
  idge-events
-DTSTAMP:20261222T003643Z
+DTSTAMP:20261222T140107Z
 DTSTART;TZID=Europe/London:20270408T090000
 DTEND;TZID=Europe/London:20270408T183000
 SUMMARY:2027 Baltic Symposium: ‘1975 Helsinki Accords and the Baltic’
@@ -502,7 +502,7 @@ DESCRIPTION:Centre for Geopolitics\nTopics: International\nDetails: https:/
 END:VEVENT
 BEGIN:VEVENT
 UID:bennett-annual-conference-2027@cambridge-events
-DTSTAMP:20261222T003643Z
+DTSTAMP:20261222T140107Z
 DTSTART;TZID=Europe/London:20270408T094500
 DTEND;TZID=Europe/London:20270408T183000
 SUMMARY:Bennett School of Public Policy Annual Conference 2027
