@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T22:57",
+ "generated": "2026-12-24T06:04",
  "topics": [
   "Law",
   "Politics",
@@ -16,11 +16,19 @@
    "ok": true,
    "count": 0
   },
+  "EA Cambridge": {
+   "ok": true,
+   "count": 0
+  },
   "Institute of Criminology": {
    "ok": true,
    "count": 0
   },
-  "POLIS (Politics & International Studies)": {
+  "King's E-Lab": {
+   "ok": true,
+   "count": 1
+  },
+  "Cambridge Enterprise": {
    "ok": true,
    "count": 0
   },
@@ -28,17 +36,9 @@
    "ok": true,
    "count": 0
   },
-  "EA Cambridge": {
+  "POLIS (Politics & International Studies)": {
    "ok": true,
    "count": 0
-  },
-  "Cambridge Enterprise": {
-   "ok": true,
-   "count": 0
-  },
-  "King's E-Lab": {
-   "ok": true,
-   "count": 1
   },
   "Judge Business School": {
    "ok": true,
@@ -47,6 +47,10 @@
   "Centre of Governance and Human Rights (CGHR)": {
    "ok": true,
    "count": 0
+  },
+  "Centre for Geopolitics": {
+   "ok": true,
+   "count": 6
   },
   "Bennett": {
    "ok": true,
@@ -57,13 +61,9 @@
    "count": 0,
    "note": "HTTP 405"
   },
-  "Centre for Geopolitics": {
-   "ok": true,
-   "count": 6
-  },
   "talks.cam": {
    "ok": true,
-   "count": 11
+   "count": 12
   }
  },
  "events": [
@@ -757,6 +757,30 @@
    "alsoListed": [],
    "access": "register",
    "accessNote": "Book Your Place",
+   "highlight": false,
+   "highlightWhy": []
+  },
+  {
+   "id": "talks-274450",
+   "title": "Jonathan Wiener on Space Law",
+   "start": "2027-04-22T11:00",
+   "end": "2027-04-22T12:00",
+   "allDay": false,
+   "venue": "Battcock, Room F17",
+   "speaker": "Jonathan Wiener (Duke University Law)",
+   "organiser": "Paul Rimmer",
+   "series": "LCLU Coffee Meetings",
+   "description": "In Person",
+   "url": "https://talks.cam.ac.uk/talk/index/274450/",
+   "source": "talks.cam: LCLU Coffee Meetings",
+   "sourceGroup": "talks.cam",
+   "booking": null,
+   "topics": [
+    "Law"
+   ],
+   "alsoListed": [],
+   "access": "",
+   "accessNote": "",
    "highlight": false,
    "highlightWhy": []
   }
