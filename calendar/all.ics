@@ -27,7 +27,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:centre-fragile-fortress-kaliningrad-russias-achilles-heel@cambridge-eve
  nts
-DTSTAMP:20261224T135340Z
+DTSTAMP:20261224T225556Z
 DTSTART;TZID=Europe/London:20270107T133000
 DTEND;TZID=Europe/London:20270107T183000
 SUMMARY:‘Fragile Fortress’ – Kaliningrad: Russia’s Achilles heel
@@ -40,7 +40,7 @@ DESCRIPTION:Centre for Geopolitics\nTopics: International\nDetails: https:/
 END:VEVENT
 BEGIN:VEVENT
 UID:centre-world-order-fragmentation-or-realignment@cambridge-events
-DTSTAMP:20261224T135340Z
+DTSTAMP:20261224T225556Z
 DTSTART;TZID=Europe/London:20270112T173000
 DTEND;TZID=Europe/London:20270112T190000
 SUMMARY:‘World Order: Fragmentation or Realignment?’ – The second ann
@@ -49,11 +49,14 @@ URL:https://www.cfg.cam.ac.uk/events/world-order-fragmentation-or-realignme
  nt/
 CATEGORIES:International
 DESCRIPTION:Centre for Geopolitics\nTopics: International\nDetails: https:/
- /www.cfg.cam.ac.uk/events/world-order-fragmentation-or-realignment/
+ /www.cfg.cam.ac.uk/events/world-order-fragmentation-or-realignment/\nSign-
+ up needed: https://www.eventbrite.co.uk/e/world-order-fragmentation-or-rea
+ lignment-tickets-2007754960133\nIs the international order fragmenting\, o
+ r are we witnessing a realignment of power?
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-274394@cambridge-events
-DTSTAMP:20261224T135340Z
+DTSTAMP:20261224T225556Z
 DTSTART;TZID=Europe/London:20270114T141500
 DTEND;TZID=Europe/London:20270114T150000
 SUMMARY:Working with Government and Policy Makers
@@ -66,7 +69,7 @@ DESCRIPTION:Speaker: Julia Gog (University of Cambridge)\nIsaac Newton Inst
 END:VEVENT
 BEGIN:VEVENT
 UID:jbs-pitch-judge-1-winter-2027@cambridge-events
-DTSTAMP:20261224T135340Z
+DTSTAMP:20261224T225556Z
 DTSTART;TZID=Europe/London:20270114T160000
 DTEND;TZID=Europe/London:20270114T173000
 SUMMARY:Pitch @ Judge #1 – Winter 2027
@@ -79,7 +82,7 @@ DESCRIPTION:Accelerate Cambridge On-campus events\nTopics: Law\, Entreprene
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-273975@cambridge-events
-DTSTAMP:20261224T135340Z
+DTSTAMP:20261224T225556Z
 DTSTART;TZID=Europe/London:20270119T140000
 DTEND;TZID=Europe/London:20270119T150000
 SUMMARY:Counterfeit Procedure: How 'Digital Arrest' Fraud Simulates the Sta
@@ -107,7 +110,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:centre-bosnian-serbian-relations-after-the-student-lists-victory-betwee
  n-hope-an@cambridge-events
-DTSTAMP:20261224T135340Z
+DTSTAMP:20261224T225556Z
 DTSTART;TZID=Europe/London:20270119T170000
 DTEND;TZID=Europe/London:20270119T183000
 SUMMARY:Bosnian-Serbian relations after the Student List’s victory: Betwe
@@ -121,7 +124,7 @@ DESCRIPTION:Centre for Geopolitics\nTopics: International\nDetails: https:/
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-273723@cambridge-events
-DTSTAMP:20261224T135340Z
+DTSTAMP:20261224T225556Z
 DTSTART;TZID=Europe/London:20270120T180000
 DTEND;TZID=Europe/London:20270120T193000
 SUMMARY:St Catharine's Political Economy Seminar -Professor Riccardo Cresce
@@ -146,8 +149,95 @@ DESCRIPTION:Speaker: Professor Riccardo Crescenzi \, London School of Econo
  I) on inequalities in the era of global megatrends.
 END:VEVENT
 BEGIN:VEVENT
+UID:eb-2005473438039@cambridge-events
+DTSTAMP:20261224T225556Z
+DTSTART;TZID=Europe/London:20270120T183000
+DTEND;TZID=Europe/London:20270120T203000
+SUMMARY:It's not drought\, it's pillage
+LOCATION:German Lutheran Church\, 4 Shaftesbury Road\, Cambridge\, CB2 8BW
+URL:https://www.eventbrite.co.uk/e/its-not-drought-its-pillage-tickets-2005
+ 473438039
+CATEGORIES:Politics
+DESCRIPTION:Friends of the Cam\nTopics: Politics\nDetails: https://www.even
+ tbrite.co.uk/e/its-not-drought-its-pillage-tickets-2005473438039\nSign-up 
+ needed: https://www.eventbrite.co.uk/e/its-not-drought-its-pillage-tickets
+ -2005473438039\nWhat we can learn from exploring the links between environ
+ mental damage caused by Big Tech and water protest movements in Latin Amer
+ ica.
+END:VEVENT
+BEGIN:VEVENT
+UID:eb-2004116502408@cambridge-events
+DTSTAMP:20261224T225556Z
+DTSTART;TZID=Europe/London:20270121T190000
+DTEND;TZID=Europe/London:20270121T220000
+SUMMARY:Pitch Your Friend - IRL dating Night in Cambridge
+LOCATION:The Tivoli\, Cambridge\, 16 Chesterton Road\, Cambridge\, CB4 3AX
+URL:https://www.eventbrite.co.uk/e/pitch-your-friend-irl-dating-night-in-ca
+ mbridge-tickets-2004116502408
+CATEGORIES:Entrepreneurship
+DESCRIPTION:Gareth Lewis Marketing & Events\nTopics: Entrepreneurship\nDeta
+ ils: https://www.eventbrite.co.uk/e/pitch-your-friend-irl-dating-night-in-
+ cambridge-tickets-2004116502408\nSign-up needed: https://www.eventbrite.co
+ .uk/e/pitch-your-friend-irl-dating-night-in-cambridge-tickets-200411650240
+ 8\nFriends pitch their single friends live on stage to an audience of sing
+ les. A dating event in Cambridge like no other. Who would you pitch?
+END:VEVENT
+BEGIN:VEVENT
+UID:eb-2004774391171@cambridge-events
+DTSTAMP:20261224T225556Z
+DTSTART;TZID=Europe/London:20270122T173000
+DTEND;TZID=Europe/London:20270122T183000
+SUMMARY:Mackenzie Stuart Lecture 2027
+LOCATION:Faculty of Law\, 10 W Rd\, South Cambridgeshire\, CB3 9DZ
+URL:https://www.eventbrite.co.uk/e/mackenzie-stuart-lecture-2027-tickets-20
+ 04774391171
+CATEGORIES:Law,Rights & Justice
+DESCRIPTION:Centre for European Legal Studies\nHighlight: Named public lect
+ ure\; Senior figure speaking (Lord)\nTopics: Law\, Rights & Justice\nDetai
+ ls: https://www.eventbrite.co.uk/e/mackenzie-stuart-lecture-2027-tickets-2
+ 004774391171\nSign-up needed: https://www.eventbrite.co.uk/e/mackenzie-stu
+ art-lecture-2027-tickets-2004774391171\nCELS hosts an annual public lectur
+ e in honour of Lord Mackenzie-Stuart\, the first British Judge to be Presi
+ dent of the Court of Justice.
+END:VEVENT
+BEGIN:VEVENT
+UID:eb-2005295974240@cambridge-events
+DTSTAMP:20261224T225556Z
+DTSTART;TZID=Europe/London:20270125T170000
+DTEND;TZID=Europe/London:20270125T190000
+SUMMARY:Invent Your Entrepreneurial Self\, at Innovate Cambridge
+LOCATION:The Glasshouse\, Innovate Cambridge\, 100 Hills Road\, Cambridge\,
+  CB2 1LQ
+URL:https://www.eventbrite.co.uk/e/invent-your-entrepreneurial-self-at-inno
+ vate-cambridge-tickets-2005295974240
+CATEGORIES:Entrepreneurship
+DESCRIPTION:Katy Tuncer\nTopics: Entrepreneurship\nDetails: https://www.eve
+ ntbrite.co.uk/e/invent-your-entrepreneurial-self-at-innovate-cambridge-tic
+ kets-2005295974240\nSign-up needed: https://www.eventbrite.co.uk/e/invent-
+ your-entrepreneurial-self-at-innovate-cambridge-tickets-2005295974240\nTip
+ s and stories from Katy Tuncer and Cambridge entrepreneurs as she introduc
+ es HUMANUP – the real founder's journey\, told as a story.
+END:VEVENT
+BEGIN:VEVENT
+UID:eb-2003675708983@cambridge-events
+DTSTAMP:20261224T225556Z
+DTSTART;TZID=Europe/London:20270127T180000
+DTEND;TZID=Europe/London:20270127T200000
+SUMMARY:Cambridge AI Academy: Build your own AI Agents
+LOCATION:Hills Road Sixth Form College\, Hills Road\, Cambridge\, CB2 8PE
+URL:https://www.eventbrite.co.uk/e/cambridge-ai-academy-build-your-own-ai-a
+ gents-tickets-2003675708983
+CATEGORIES:Entrepreneurship
+DESCRIPTION:Marianna & Rifat\nTopics: Entrepreneurship\nDetails: https://ww
+ w.eventbrite.co.uk/e/cambridge-ai-academy-build-your-own-ai-agents-tickets
+ -2003675708983\nSign-up needed: https://www.eventbrite.co.uk/e/cambridge-a
+ i-academy-build-your-own-ai-agents-tickets-2003675708983\nBuild your own A
+ I agents over a coffee. Bring your laptop\, work on projects and share ide
+ as with consultants and entrepreneurs in Cambridge.
+END:VEVENT
+BEGIN:VEVENT
 UID:jbs-eei-the-behavioural-economics-of-social-media-bans@cambridge-events
-DTSTAMP:20261224T135340Z
+DTSTAMP:20261224T225556Z
 DTSTART;TZID=Europe/London:20270128T123000
 DTEND;TZID=Europe/London:20270128T140000
 SUMMARY:The behavioural economics of social media bans
@@ -164,7 +254,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:centre-chinas-ai-governance-political-narratives-and-geopolitical-ambit
  ions@cambridge-events
-DTSTAMP:20261224T135340Z
+DTSTAMP:20261224T225556Z
 DTSTART;TZID=Europe/London:20270128T140000
 DTEND;TZID=Europe/London:20270128T153000
 SUMMARY:China’s AI governance: Political narratives and geopolitical ambi
@@ -178,7 +268,7 @@ DESCRIPTION:Centre for Geopolitics\nTopics: Politics\, International\, Poli
 END:VEVENT
 BEGIN:VEVENT
 UID:jbs-pitch-judge-2-winter-2027@cambridge-events
-DTSTAMP:20261224T135340Z
+DTSTAMP:20261224T225556Z
 DTSTART;TZID=Europe/London:20270128T160000
 DTEND;TZID=Europe/London:20270128T173000
 SUMMARY:Pitch @ Judge #2 – Winter 2027
@@ -190,8 +280,27 @@ DESCRIPTION:Accelerate Cambridge On-campus events\nTopics: Law\, Entreprene
  7/\nVentures pitching to be confirmed.
 END:VEVENT
 BEGIN:VEVENT
+UID:eb-2006111952854@cambridge-events
+DTSTAMP:20261224T225556Z
+DTSTART;TZID=Europe/London:20270128T164500
+DTEND;TZID=Europe/London:20270128T190000
+SUMMARY:Cass Sunstein - ‘Animals Matter: The Case for a Kinder World’ B
+ ook Launch
+LOCATION:Faculty of Law\, 10 West Road\, Cambridge\, CB3 9DZ
+URL:https://www.eventbrite.co.uk/e/cass-sunstein-animals-matter-the-case-fo
+ r-a-kinder-world-book-launch-tickets-2006111952854
+CATEGORIES:Law
+DESCRIPTION:Cambridge Centre for Animal Rights Law\nTopics: Law\nDetails: h
+ ttps://www.eventbrite.co.uk/e/cass-sunstein-animals-matter-the-case-for-a-
+ kinder-world-book-launch-tickets-2006111952854\nSign-up needed: https://ww
+ w.eventbrite.co.uk/e/cass-sunstein-animals-matter-the-case-for-a-kinder-wo
+ rld-book-launch-tickets-2006111952854\nCass Sunstein will launch 'Animals 
+ Matter: The Case for a Kinder World’ (Princeton University Press 2027) a
+ t the Cambridge Faculty of Law.
+END:VEVENT
+BEGIN:VEVENT
 UID:talks-274488@cambridge-events
-DTSTAMP:20261224T135340Z
+DTSTAMP:20261224T225556Z
 DTSTART;TZID=Europe/London:20270201T170000
 DTEND;TZID=Europe/London:20270201T190000
 SUMMARY:How the UK navigated the 1973 oil shock through debt\, diplomacy an
@@ -216,8 +325,47 @@ DESCRIPTION:Speaker: James Sladden\, University of Cambridge\nFinancial His
  crisis which challenged the power of the industrialise
 END:VEVENT
 BEGIN:VEVENT
+UID:eb-2006920534343@cambridge-events
+DTSTAMP:20261224T225556Z
+DTSTART;TZID=Europe/London:20270202T173000
+DTEND;TZID=Europe/London:20270202T183000
+SUMMARY:The New Empire of AI: Power\, Inequality and the Making of an AI Wo
+ rld
+LOCATION:Rosemary Murray Library\, Murray Edwards College\, Huntingdon Road
+ \, Cambridge\, CB3 0DF
+URL:https://www.eventbrite.co.uk/e/the-new-empire-of-ai-power-inequality-an
+ d-the-making-of-an-ai-world-tickets-2006920534343
+CATEGORIES:International,Rights & Justice
+DESCRIPTION:Murray Edwards College\nTopics: International\, Rights & Justic
+ e\nDetails: https://www.eventbrite.co.uk/e/the-new-empire-of-ai-power-ineq
+ uality-and-the-making-of-an-ai-world-tickets-2006920534343\nSign-up needed
+ : https://www.eventbrite.co.uk/e/the-new-empire-of-ai-power-inequality-and
+ -the-making-of-an-ai-world-tickets-2006920534343\nRosemary Murray Library 
+ Conversations
+END:VEVENT
+BEGIN:VEVENT
+UID:eb-2005878465487@cambridge-events
+DTSTAMP:20261224T225556Z
+DTSTART;TZID=Europe/London:20270205T160000
+DTEND;TZID=Europe/London:20270205T180000
+SUMMARY:Tort Law and Climate Change - Cambridge Seminar Series Law & Climat
+ e Crisis
+LOCATION:David Attenborough Building\, Pembroke Street\, Cambridge\, CB2 3Q
+ Z
+URL:https://www.eventbrite.co.uk/e/tort-law-and-climate-change-cambridge-se
+ minar-series-law-climate-crisis-tickets-2005878465487
+CATEGORIES:Law,Policy
+DESCRIPTION:The Centre for Climate Engagement at Hughes Hall\nHighlight: Se
+ nior figure speaking (Lord)\nTopics: Law\, Policy\nDetails: https://www.ev
+ entbrite.co.uk/e/tort-law-and-climate-change-cambridge-seminar-series-law-
+ climate-crisis-tickets-2005878465487\nSign-up needed: https://www.eventbri
+ te.co.uk/e/tort-law-and-climate-change-cambridge-seminar-series-law-climat
+ e-crisis-tickets-2005878465487\nIn this seminar\, Lord Philip Sales (UK Su
+ preme Court) examines tort law in the context of climate change.
+END:VEVENT
+BEGIN:VEVENT
 UID:talks-273737@cambridge-events
-DTSTAMP:20261224T135340Z
+DTSTAMP:20261224T225556Z
 DTSTART;TZID=Europe/London:20270209T180000
 DTEND;TZID=Europe/London:20270209T193000
 SUMMARY:St Catharine's Political Economy Seminar - Professor Andrés Rodrí
@@ -245,7 +393,7 @@ DESCRIPTION:Speaker: Professor Andrés Rodríguez-Pose\, London School of E
 END:VEVENT
 BEGIN:VEVENT
 UID:jbs-pitch-judge-3-winter-2027@cambridge-events
-DTSTAMP:20261224T135340Z
+DTSTAMP:20261224T225556Z
 DTSTART;TZID=Europe/London:20270211T160000
 DTEND;TZID=Europe/London:20270211T173000
 SUMMARY:Pitch @ Judge #3 – Winter 2027
@@ -258,7 +406,7 @@ DESCRIPTION:Accelerate Cambridge On-campus events\nTopics: Law\, Entreprene
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-274489@cambridge-events
-DTSTAMP:20261224T135340Z
+DTSTAMP:20261224T225556Z
 DTSTART;TZID=Europe/London:20270215T170000
 DTEND;TZID=Europe/London:20270215T190000
 SUMMARY:Between credibility and sovereignty: Britain and European monetary 
@@ -283,9 +431,27 @@ DESCRIPTION:Speaker: Dr Juliane Clegg\, University of Stuttgart\nFinancial
  licy\, national sovereignty came t
 END:VEVENT
 BEGIN:VEVENT
+UID:eb-2006724957367@cambridge-events
+DTSTAMP:20261224T225556Z
+DTSTART;TZID=Europe/London:20270215T180000
+DTEND;TZID=Europe/London:20270215T200000
+SUMMARY:The History of Witchcraft & Women: Magic\, rituals & the patriarchy
+LOCATION:Cambridge Junction\, Clifton Way\, Cambridge CB1 7GX\, Cambridge
+URL:https://www.eventbrite.co.uk/e/the-history-of-witchcraft-women-magic-ri
+ tuals-the-patriarchy-tickets-2006724957367
+CATEGORIES:Politics,Rights & Justice
+DESCRIPTION:Seed Talks\nTopics: Politics\, Rights & Justice\nDetails: https
+ ://www.eventbrite.co.uk/e/the-history-of-witchcraft-women-magic-rituals-th
+ e-patriarchy-tickets-2006724957367\nSign-up needed: https://www.eventbrite
+ .co.uk/e/the-history-of-witchcraft-women-magic-rituals-the-patriarchy-tick
+ ets-2006724957367\nExplore early modern witchcraft in a new light and its 
+ ties to feminist and political movements throughout history. Followed by Q
+ &A.
+END:VEVENT
+BEGIN:VEVENT
 UID:centre-maos-worst-defeat-in-1949-the-battle-of-kinmen-and-its-enduring-
  lessons-f@cambridge-events
-DTSTAMP:20261224T135340Z
+DTSTAMP:20261224T225556Z
 DTSTART;TZID=Europe/London:20270216T100000
 DTEND;TZID=Europe/London:20270216T110000
 SUMMARY:Mao’s worst defeat in 1949: The Battle of Kinmen and its enduring
@@ -299,7 +465,7 @@ DESCRIPTION:Centre for Geopolitics\nTopics: International\nDetails: https:/
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-273981@cambridge-events
-DTSTAMP:20261224T135340Z
+DTSTAMP:20261224T225556Z
 DTSTART;TZID=Europe/London:20270216T163000
 DTEND;TZID=Europe/London:20270216T180000
 SUMMARY:The Salmon Industry in Alaska and Corporate Colonialism: Two Histor
@@ -312,8 +478,27 @@ DESCRIPTION:Speaker: Maximilien Zahnd (Law\, University of Warwick)\nScott
  ps://talks.cam.ac.uk/talk/index/273981/
 END:VEVENT
 BEGIN:VEVENT
+UID:eb-2006509111767@cambridge-events
+DTSTAMP:20261224T225556Z
+DTSTART;TZID=Europe/London:20270219T160000
+DTEND;TZID=Europe/London:20270219T180000
+SUMMARY:Climate Change and AI Law - Cambridge Seminar Series Law & Climate 
+ Crisis
+LOCATION:David Attenborough Building\, Pembroke Street\, Cambridge\, CB2 3Q
+ Z
+URL:https://www.eventbrite.co.uk/e/climate-change-and-ai-law-cambridge-semi
+ nar-series-law-climate-crisis-tickets-2006509111767
+CATEGORIES:Law,Policy
+DESCRIPTION:The Centre for Climate Engagement at Hughes Hall\nTopics: Law\,
+  Policy\nDetails: https://www.eventbrite.co.uk/e/climate-change-and-ai-law
+ -cambridge-seminar-series-law-climate-crisis-tickets-2006509111767\nSign-u
+ p needed: https://www.eventbrite.co.uk/e/climate-change-and-ai-law-cambrid
+ ge-seminar-series-law-climate-crisis-tickets-2006509111767\nIn this semina
+ r\, Giulia Trojano examines climate change and AI Law.
+END:VEVENT
+BEGIN:VEVENT
 UID:talks-247641@cambridge-events
-DTSTAMP:20261224T135340Z
+DTSTAMP:20261224T225556Z
 DTSTART;TZID=Europe/London:20270225T140000
 DTEND;TZID=Europe/London:20270225T150000
 SUMMARY:Mutation and selection across the human body and the distinctive bi
@@ -337,7 +522,7 @@ DESCRIPTION:Speaker: Dr Raheleh Rahbari from Wellcome Sanger Institute\, Hi
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-274527@cambridge-events
-DTSTAMP:20261224T135340Z
+DTSTAMP:20261224T225556Z
 DTSTART;TZID=Europe/London:20270225T160000
 DTEND;TZID=Europe/London:20270225T170000
 SUMMARY:Selection Events Shaping Serum Antibody Responses to Infection and 
@@ -365,7 +550,7 @@ DESCRIPTION:Speaker: Prof Oliver Bannard\, Professor of Adaptive Immunity\,
 END:VEVENT
 BEGIN:VEVENT
 UID:jbs-pitch-judge-4-winter-2027@cambridge-events
-DTSTAMP:20261224T135340Z
+DTSTAMP:20261224T225556Z
 DTSTART;TZID=Europe/London:20270225T160000
 DTEND;TZID=Europe/London:20270225T173000
 SUMMARY:Pitch @ Judge #4 – Winter 2027
@@ -379,7 +564,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jbs-storytelling-and-behavioural-change-in-the-age-of-ai@cambridge-even
  ts
-DTSTAMP:20261224T135340Z
+DTSTAMP:20261224T225556Z
 DTSTART;TZID=Europe/London:20270225T164500
 DTEND;TZID=Europe/London:20270225T180000
 SUMMARY:Storytelling and behavioural change in the age of AI
@@ -395,7 +580,7 @@ DESCRIPTION:El-Erian Institute of Behavioural Economics and Policy events O
 END:VEVENT
 BEGIN:VEVENT
 UID:elab-6b02f9c9af04e33bd3f411ce@cambridge-events
-DTSTAMP:20261224T135340Z
+DTSTAMP:20261224T225556Z
 DTSTART;TZID=Europe/London:20270225T173000
 DTEND;TZID=Europe/London:20270225T183000
 SUMMARY:Building the Future: Technology and Innovation with Kathleen Fisher
@@ -412,8 +597,45 @@ DESCRIPTION:King's Entrepreneurship Lab (King's E-Lab)\nHighlight: Senior f
  how ambitious ideas become impactful solutions.
 END:VEVENT
 BEGIN:VEVENT
+UID:eb-2005644392368@cambridge-events
+DTSTAMP:20261224T225556Z
+DTSTART;TZID=Europe/London:20270226T160000
+DTEND;TZID=Europe/London:20270226T180000
+SUMMARY:Climate Change and Comparative Law - Seminar Series Law & Climate C
+ risis
+LOCATION:David Attenborough Building\, Pembroke Street\, Cambridge\, CB2 3Q
+ Z
+URL:https://www.eventbrite.co.uk/e/climate-change-and-comparative-law-semin
+ ar-series-law-climate-crisis-tickets-2005644392368
+CATEGORIES:Law,Policy
+DESCRIPTION:The Centre for Climate Engagement at Hughes Hall\nTopics: Law\,
+  Policy\nDetails: https://www.eventbrite.co.uk/e/climate-change-and-compar
+ ative-law-seminar-series-law-climate-crisis-tickets-2005644392368\nSign-up
+  needed: https://www.eventbrite.co.uk/e/climate-change-and-comparative-law
+ -seminar-series-law-climate-crisis-tickets-2005644392368\nIn this seminar\
+ , Dr Ivano Alogna examines the methodological and epistemological challeng
+ es that climate change poses for comparative law.
+END:VEVENT
+BEGIN:VEVENT
+UID:eb-1991047160655@cambridge-events
+DTSTAMP:20261224T225556Z
+DTSTART;TZID=Europe/London:20270301T173000
+DTEND;TZID=Europe/London:20270301T183000
+SUMMARY:Two Scientific Giants: Laplace\,  Gauss  and the Law of Errors
+LOCATION:Bristol-Myers Squibb Lecture Theatre\, Department of Chemistry\, 2
+ 9 Lensfield Road\, Cambridge\, CB2 1ER
+URL:https://www.eventbrite.co.uk/e/two-scientific-giants-laplace-gauss-and-
+ the-law-of-errors-tickets-1991047160655
+CATEGORIES:Law
+DESCRIPTION:Cambridge Philosophical Society\nTopics: Law\nDetails: https://
+ www.eventbrite.co.uk/e/two-scientific-giants-laplace-gauss-and-the-law-of-
+ errors-tickets-1991047160655\nSign-up needed: https://www.eventbrite.co.uk
+ /e/two-scientific-giants-laplace-gauss-and-the-law-of-errors-tickets-19910
+ 47160655\nProfessor Thomas Körner
+END:VEVENT
+BEGIN:VEVENT
 UID:talks-274399@cambridge-events
-DTSTAMP:20261224T135340Z
+DTSTAMP:20261224T225556Z
 DTSTART;TZID=Europe/London:20270304T090000
 DTEND;TZID=Europe/London:20270304T123000
 SUMMARY:Writing Policy Impact into Funding Applications
@@ -438,7 +660,7 @@ DESCRIPTION:Speaker: CSaP\nCambridge Reproduction\nTopics: Policy\, Rights
 END:VEVENT
 BEGIN:VEVENT
 UID:jbs-frontier-tech-female-founders-day@cambridge-events
-DTSTAMP:20261224T135340Z
+DTSTAMP:20261224T225556Z
 DTSTART;TZID=Europe/London:20270308T084500
 DTEND;TZID=Europe/London:20270308T173000
 SUMMARY:Frontier Tech Female Founders Day
@@ -455,7 +677,7 @@ DESCRIPTION:Accelerate Cambridge Entrepreneurship events\nTopics: Entrepren
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-273872@cambridge-events
-DTSTAMP:20261224T135340Z
+DTSTAMP:20261224T225556Z
 DTSTART;TZID=Europe/London:20270309T160000
 DTEND;TZID=Europe/London:20270309T180000
 SUMMARY:Cold War - hot heritage? Making sense of the Cold War in the High N
@@ -469,26 +691,25 @@ DESCRIPTION:Speaker: Holger Nehring (History & Heritage\, University of Sti
  \nDetails: https://talks.cam.ac.uk/talk/index/273872/
 END:VEVENT
 BEGIN:VEVENT
-UID:bennett-why-dont-we-just-do-it@cambridge-events
-DTSTAMP:20261224T135340Z
-DTSTART;TZID=Europe/London:20270310T180000
-DTEND;TZID=Europe/London:20270310T190000
-SUMMARY:Why don’t we just do it?
-LOCATION:Yusuf Hamied Centre Christ's College St
-URL:https://www.bennettschool.cam.ac.uk/events/why-dont-we-just-do-it/
-CATEGORIES:Policy
-DESCRIPTION:Bennett School of Public Policy\nHighlight: Senior figure speak
- ing (Dame)\; Senior academic\nTopics: Policy\nDetails: https://www.bennett
- school.cam.ac.uk/events/why-dont-we-just-do-it/\nSign-up needed: https://w
- ww.bennettschool.cam.ac.uk/events/why-dont-we-just-do-it/Booking opens in 
- February 2027\nJoin Professor Dame Theresa Marteau and Baroness Sally Morg
- an as they explore why we know how to be healthier yet struggle to act\, h
- ow powerful industries and institutions stand in the way\, and what we can
-  do to reclaim control of our health and the planet’s.
+UID:eb-2005785615771@cambridge-events
+DTSTAMP:20261224T225556Z
+DTSTART;TZID=Europe/London:20270311T130000
+DTEND;TZID=Europe/London:20270311T170000
+SUMMARY:Advancing Climate\, Nature and Land Governance
+LOCATION:University of Cambridge\, Trinity Lane\, Cambridge\, CB2 1TN
+URL:https://www.eventbrite.ca/e/advancing-climate-nature-and-land-governanc
+ e-tickets-2005785615771
+CATEGORIES:Law,International,Policy
+DESCRIPTION:The Centre for International Sustainable Development Law (CISDL
+ )\nTopics: Law\, International\, Policy\nDetails: https://www.eventbrite.c
+ a/e/advancing-climate-nature-and-land-governance-tickets-2005785615771\nSi
+ gn-up needed: https://www.eventbrite.ca/e/advancing-climate-nature-and-lan
+ d-governance-tickets-2005785615771\nAdvancing Climate\, Nature and Land Go
+ vernance: International Law and Policy Experts Roundtables
 END:VEVENT
 BEGIN:VEVENT
 UID:jbs-pitch-judge-5-winter-2027@cambridge-events
-DTSTAMP:20261224T135340Z
+DTSTAMP:20261224T225556Z
 DTSTART;TZID=Europe/London:20270311T160000
 DTEND;TZID=Europe/London:20270311T173000
 SUMMARY:Pitch @ Judge #5 – Winter 2027
@@ -500,9 +721,29 @@ DESCRIPTION:Accelerate Cambridge On-campus events\nTopics: Law\, Entreprene
  7/\nVentures pitching to be confirmed.
 END:VEVENT
 BEGIN:VEVENT
+UID:eb-2006247933576@cambridge-events
+DTSTAMP:20261224T225556Z
+DTSTART;TZID=Europe/London:20270312T160000
+DTEND;TZID=Europe/London:20270312T180000
+SUMMARY:Climate Change and Human Rights Law -  Seminar Series Law & Climate
+  Crisis
+LOCATION:David Attenborough Building\, Pembroke Street\, Cambridge\, CB2 3Q
+ Z
+URL:https://www.eventbrite.co.uk/e/climate-change-and-human-rights-law-semi
+ nar-series-law-climate-crisis-tickets-2006247933576
+CATEGORIES:Law,Policy,Rights & Justice
+DESCRIPTION:The Centre for Climate Engagement at Hughes Hall\nTopics: Law\,
+  Policy\, Rights & Justice\nDetails: https://www.eventbrite.co.uk/e/climat
+ e-change-and-human-rights-law-seminar-series-law-climate-crisis-tickets-20
+ 06247933576\nSign-up needed: https://www.eventbrite.co.uk/e/climate-change
+ -and-human-rights-law-seminar-series-law-climate-crisis-tickets-2006247933
+ 576\nThis seminar features Professor Annalisa Savaresi (University of East
+ ern Finland\, University of Stirling)
+END:VEVENT
+BEGIN:VEVENT
 UID:centre-2027-baltic-symposium-1975-helsinki-accords-and-the-baltic@cambr
  idge-events
-DTSTAMP:20261224T135340Z
+DTSTAMP:20261224T225556Z
 DTSTART;TZID=Europe/London:20270408T090000
 DTEND;TZID=Europe/London:20270408T183000
 SUMMARY:2027 Baltic Symposium: ‘1975 Helsinki Accords and the Baltic’
@@ -514,24 +755,26 @@ DESCRIPTION:Centre for Geopolitics\nTopics: International\nDetails: https:/
  the-baltic/
 END:VEVENT
 BEGIN:VEVENT
-UID:bennett-annual-conference-2027@cambridge-events
-DTSTAMP:20261224T135340Z
-DTSTART;TZID=Europe/London:20270408T094500
-DTEND;TZID=Europe/London:20270408T183000
-SUMMARY:Bennett School of Public Policy Annual Conference 2027
-LOCATION:Churchill College University of Cambridge Storey's Way Cambr
-URL:https://www.bennettschool.cam.ac.uk/events/annual-conference-2027/
-CATEGORIES:Policy
-DESCRIPTION:Bennett School of Public Policy\nTopics: Policy\nDetails: https
- ://www.bennettschool.cam.ac.uk/events/annual-conference-2027/\nSign-up nee
- ded: https://www.bennettschool.cam.ac.uk/events/annual-conference-2027/Boo
- king opens in early 2027\nJoin academics\, policymakers and industry exper
- ts to discuss today’s key policy challenges and the latest research and 
- ideas shaping public policy.
+UID:eb-2006651471569@cambridge-events
+DTSTAMP:20261224T225556Z
+DTSTART;TZID=Europe/London:20270410T160000
+DTEND;TZID=Europe/London:20270410T181500
+SUMMARY:Beyond the Sidelines | Tommy Dann Cup Photography Workshop
+LOCATION:Cambridge University Rugby Union Football Club\, Grange Road\, Cam
+ bridge\, CB3 9BN
+URL:https://www.eventbrite.co.uk/e/beyond-the-sidelines-tommy-dann-cup-phot
+ ography-workshop-tickets-2006651471569
+CATEGORIES:Entrepreneurship
+DESCRIPTION:Campkins Cameras\nTopics: Entrepreneurship\nDetails: https://ww
+ w.eventbrite.co.uk/e/beyond-the-sidelines-tommy-dann-cup-photography-works
+ hop-tickets-2006651471569\nSign-up needed: https://www.eventbrite.co.uk/e/
+ beyond-the-sidelines-tommy-dann-cup-photography-workshop-tickets-200665147
+ 1569\nGet pitch-side at the Tommy Dann Cup with Campkins! Capture live rug
+ by\, develop your sports photography and support a great cause.
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-274450@cambridge-events
-DTSTAMP:20261224T135340Z
+DTSTAMP:20261224T225556Z
 DTSTART;TZID=Europe/London:20270422T110000
 DTEND;TZID=Europe/London:20270422T120000
 SUMMARY:Jonathan Wiener on Space Law

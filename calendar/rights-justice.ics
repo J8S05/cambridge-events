@@ -25,8 +25,63 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:eb-2004774391171@cambridge-events
+DTSTAMP:20261224T225556Z
+DTSTART;TZID=Europe/London:20270122T173000
+DTEND;TZID=Europe/London:20270122T183000
+SUMMARY:Mackenzie Stuart Lecture 2027
+LOCATION:Faculty of Law\, 10 W Rd\, South Cambridgeshire\, CB3 9DZ
+URL:https://www.eventbrite.co.uk/e/mackenzie-stuart-lecture-2027-tickets-20
+ 04774391171
+CATEGORIES:Law,Rights & Justice
+DESCRIPTION:Centre for European Legal Studies\nHighlight: Named public lect
+ ure\; Senior figure speaking (Lord)\nTopics: Law\, Rights & Justice\nDetai
+ ls: https://www.eventbrite.co.uk/e/mackenzie-stuart-lecture-2027-tickets-2
+ 004774391171\nSign-up needed: https://www.eventbrite.co.uk/e/mackenzie-stu
+ art-lecture-2027-tickets-2004774391171\nCELS hosts an annual public lectur
+ e in honour of Lord Mackenzie-Stuart\, the first British Judge to be Presi
+ dent of the Court of Justice.
+END:VEVENT
+BEGIN:VEVENT
+UID:eb-2006920534343@cambridge-events
+DTSTAMP:20261224T225556Z
+DTSTART;TZID=Europe/London:20270202T173000
+DTEND;TZID=Europe/London:20270202T183000
+SUMMARY:The New Empire of AI: Power\, Inequality and the Making of an AI Wo
+ rld
+LOCATION:Rosemary Murray Library\, Murray Edwards College\, Huntingdon Road
+ \, Cambridge\, CB3 0DF
+URL:https://www.eventbrite.co.uk/e/the-new-empire-of-ai-power-inequality-an
+ d-the-making-of-an-ai-world-tickets-2006920534343
+CATEGORIES:International,Rights & Justice
+DESCRIPTION:Murray Edwards College\nTopics: International\, Rights & Justic
+ e\nDetails: https://www.eventbrite.co.uk/e/the-new-empire-of-ai-power-ineq
+ uality-and-the-making-of-an-ai-world-tickets-2006920534343\nSign-up needed
+ : https://www.eventbrite.co.uk/e/the-new-empire-of-ai-power-inequality-and
+ -the-making-of-an-ai-world-tickets-2006920534343\nRosemary Murray Library 
+ Conversations
+END:VEVENT
+BEGIN:VEVENT
+UID:eb-2006724957367@cambridge-events
+DTSTAMP:20261224T225556Z
+DTSTART;TZID=Europe/London:20270215T180000
+DTEND;TZID=Europe/London:20270215T200000
+SUMMARY:The History of Witchcraft & Women: Magic\, rituals & the patriarchy
+LOCATION:Cambridge Junction\, Clifton Way\, Cambridge CB1 7GX\, Cambridge
+URL:https://www.eventbrite.co.uk/e/the-history-of-witchcraft-women-magic-ri
+ tuals-the-patriarchy-tickets-2006724957367
+CATEGORIES:Politics,Rights & Justice
+DESCRIPTION:Seed Talks\nTopics: Politics\, Rights & Justice\nDetails: https
+ ://www.eventbrite.co.uk/e/the-history-of-witchcraft-women-magic-rituals-th
+ e-patriarchy-tickets-2006724957367\nSign-up needed: https://www.eventbrite
+ .co.uk/e/the-history-of-witchcraft-women-magic-rituals-the-patriarchy-tick
+ ets-2006724957367\nExplore early modern witchcraft in a new light and its 
+ ties to feminist and political movements throughout history. Followed by Q
+ &A.
+END:VEVENT
+BEGIN:VEVENT
 UID:talks-274399@cambridge-events
-DTSTAMP:20261224T135340Z
+DTSTAMP:20261224T225556Z
 DTSTART;TZID=Europe/London:20270304T090000
 DTEND;TZID=Europe/London:20270304T123000
 SUMMARY:Writing Policy Impact into Funding Applications
@@ -48,5 +103,25 @@ DESCRIPTION:Speaker: CSaP\nCambridge Reproduction\nTopics: Policy\, Rights
  agement\, learn how research can contribute to policy development\, and ga
  in tools for incorporating policy impact into project design from the outs
  et.\n The wor
+END:VEVENT
+BEGIN:VEVENT
+UID:eb-2006247933576@cambridge-events
+DTSTAMP:20261224T225556Z
+DTSTART;TZID=Europe/London:20270312T160000
+DTEND;TZID=Europe/London:20270312T180000
+SUMMARY:Climate Change and Human Rights Law -  Seminar Series Law & Climate
+  Crisis
+LOCATION:David Attenborough Building\, Pembroke Street\, Cambridge\, CB2 3Q
+ Z
+URL:https://www.eventbrite.co.uk/e/climate-change-and-human-rights-law-semi
+ nar-series-law-climate-crisis-tickets-2006247933576
+CATEGORIES:Law,Policy,Rights & Justice
+DESCRIPTION:The Centre for Climate Engagement at Hughes Hall\nTopics: Law\,
+  Policy\, Rights & Justice\nDetails: https://www.eventbrite.co.uk/e/climat
+ e-change-and-human-rights-law-seminar-series-law-climate-crisis-tickets-20
+ 06247933576\nSign-up needed: https://www.eventbrite.co.uk/e/climate-change
+ -and-human-rights-law-seminar-series-law-climate-crisis-tickets-2006247933
+ 576\nThis seminar features Professor Annalisa Savaresi (University of East
+ ern Finland\, University of Stirling)
 END:VEVENT
 END:VCALENDAR
