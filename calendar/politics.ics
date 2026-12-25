@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:talks-274394@cambridge-events
-DTSTAMP:20261225T134721Z
+DTSTAMP:20261225T225558Z
 DTSTART;TZID=Europe/London:20270114T141500
 DTEND;TZID=Europe/London:20270114T150000
 SUMMARY:Working with Government and Policy Makers
@@ -39,7 +39,7 @@ DESCRIPTION:Speaker: Julia Gog (University of Cambridge)\nIsaac Newton Inst
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-273723@cambridge-events
-DTSTAMP:20261225T134721Z
+DTSTAMP:20261225T225558Z
 DTSTART;TZID=Europe/London:20270120T180000
 DTEND;TZID=Europe/London:20270120T193000
 SUMMARY:St Catharine's Political Economy Seminar -Professor Riccardo Cresce
@@ -64,26 +64,9 @@ DESCRIPTION:Speaker: Professor Riccardo Crescenzi \, London School of Econo
  I) on inequalities in the era of global megatrends.
 END:VEVENT
 BEGIN:VEVENT
-UID:eb-2005473438039@cambridge-events
-DTSTAMP:20261225T134721Z
-DTSTART;TZID=Europe/London:20270120T183000
-DTEND;TZID=Europe/London:20270120T203000
-SUMMARY:It's not drought\, it's pillage
-LOCATION:German Lutheran Church\, 4 Shaftesbury Road\, Cambridge\, CB2 8BW
-URL:https://www.eventbrite.co.uk/e/its-not-drought-its-pillage-tickets-2005
- 473438039
-CATEGORIES:Politics
-DESCRIPTION:Friends of the Cam\nTopics: Politics\nDetails: https://www.even
- tbrite.co.uk/e/its-not-drought-its-pillage-tickets-2005473438039\nSign-up 
- needed: https://www.eventbrite.co.uk/e/its-not-drought-its-pillage-tickets
- -2005473438039\nWhat we can learn from exploring the links between environ
- mental damage caused by Big Tech and water protest movements in Latin Amer
- ica.
-END:VEVENT
-BEGIN:VEVENT
 UID:centre-chinas-ai-governance-political-narratives-and-geopolitical-ambit
  ions@cambridge-events
-DTSTAMP:20261225T134721Z
+DTSTAMP:20261225T225558Z
 DTSTART;TZID=Europe/London:20270128T140000
 DTEND;TZID=Europe/London:20270128T153000
 SUMMARY:China’s AI governance: Political narratives and geopolitical ambi
@@ -96,25 +79,8 @@ DESCRIPTION:Centre for Geopolitics\nTopics: Politics\, International\, Poli
  al-narratives-and-geopolitical-ambitions/
 END:VEVENT
 BEGIN:VEVENT
-UID:eb-2007704118063@cambridge-events
-DTSTAMP:20261225T134721Z
-DTSTART;TZID=Europe/London:20270128T193000
-DTEND;TZID=Europe/London:20270128T210000
-SUMMARY:Is the AI race a threat to humanity
-LOCATION:Friends Meeting House\, 12 Jesus Lane\, Cambridge\, CB5 8BA
-URL:https://www.eventbrite.com/e/is-the-ai-race-a-threat-to-humanity-ticket
- s-2007704118063
-CATEGORIES:Politics
-DESCRIPTION:Cambridge Socialist Workers Party\nTopics: Politics\nDetails: h
- ttps://www.eventbrite.com/e/is-the-ai-race-a-threat-to-humanity-tickets-20
- 07704118063\nSign-up needed: https://www.eventbrite.com/e/is-the-ai-race-a
- -threat-to-humanity-tickets-2007704118063\nAn introduction to the fast mov
- ing world of AI\, what impact it is having on the political economy and ho
- w socialist should respond.
-END:VEVENT
-BEGIN:VEVENT
 UID:talks-274488@cambridge-events
-DTSTAMP:20261225T134721Z
+DTSTAMP:20261225T225558Z
 DTSTART;TZID=Europe/London:20270201T170000
 DTEND;TZID=Europe/London:20270201T190000
 SUMMARY:How the UK navigated the 1973 oil shock through debt\, diplomacy an
@@ -140,7 +106,7 @@ DESCRIPTION:Speaker: James Sladden\, University of Cambridge\nFinancial His
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-273737@cambridge-events
-DTSTAMP:20261225T134721Z
+DTSTAMP:20261225T225558Z
 DTSTART;TZID=Europe/London:20270209T180000
 DTEND;TZID=Europe/London:20270209T193000
 SUMMARY:St Catharine's Political Economy Seminar - Professor Andrés Rodrí
@@ -168,7 +134,7 @@ DESCRIPTION:Speaker: Professor Andrés Rodríguez-Pose\, London School of E
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-274489@cambridge-events
-DTSTAMP:20261225T134721Z
+DTSTAMP:20261225T225558Z
 DTSTART;TZID=Europe/London:20270215T170000
 DTEND;TZID=Europe/London:20270215T190000
 SUMMARY:Between credibility and sovereignty: Britain and European monetary 
@@ -194,7 +160,7 @@ DESCRIPTION:Speaker: Dr Juliane Clegg\, University of Stuttgart\nFinancial
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-273981@cambridge-events
-DTSTAMP:20261225T134721Z
+DTSTAMP:20261225T225558Z
 DTSTART;TZID=Europe/London:20270216T163000
 DTEND;TZID=Europe/London:20270216T180000
 SUMMARY:The Salmon Industry in Alaska and Corporate Colonialism: Two Histor
@@ -208,7 +174,7 @@ DESCRIPTION:Speaker: Maximilien Zahnd (Law\, University of Warwick)\nScott
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-247641@cambridge-events
-DTSTAMP:20261225T134721Z
+DTSTAMP:20261225T225558Z
 DTSTART;TZID=Europe/London:20270225T140000
 DTEND;TZID=Europe/London:20270225T150000
 SUMMARY:Mutation and selection across the human body and the distinctive bi
@@ -232,7 +198,7 @@ DESCRIPTION:Speaker: Dr Raheleh Rahbari from Wellcome Sanger Institute\, Hi
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-274527@cambridge-events
-DTSTAMP:20261225T134721Z
+DTSTAMP:20261225T225558Z
 DTSTART;TZID=Europe/London:20270225T160000
 DTEND;TZID=Europe/London:20270225T170000
 SUMMARY:Selection Events Shaping Serum Antibody Responses to Infection and 
@@ -260,7 +226,7 @@ DESCRIPTION:Speaker: Prof Oliver Bannard\, Professor of Adaptive Immunity\,
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-273872@cambridge-events
-DTSTAMP:20261225T134721Z
+DTSTAMP:20261225T225558Z
 DTSTART;TZID=Europe/London:20270309T160000
 DTEND;TZID=Europe/London:20270309T180000
 SUMMARY:Cold War - hot heritage? Making sense of the Cold War in the High N
