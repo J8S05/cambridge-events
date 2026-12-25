@@ -27,7 +27,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:centre-fragile-fortress-kaliningrad-russias-achilles-heel@cambridge-eve
  nts
-DTSTAMP:20261225T060050Z
+DTSTAMP:20261225T134721Z
 DTSTART;TZID=Europe/London:20270107T133000
 DTEND;TZID=Europe/London:20270107T183000
 SUMMARY:‘Fragile Fortress’ – Kaliningrad: Russia’s Achilles heel
@@ -40,7 +40,7 @@ DESCRIPTION:Centre for Geopolitics\nTopics: International\nDetails: https:/
 END:VEVENT
 BEGIN:VEVENT
 UID:centre-world-order-fragmentation-or-realignment@cambridge-events
-DTSTAMP:20261225T060050Z
+DTSTAMP:20261225T134721Z
 DTSTART;TZID=Europe/London:20270112T173000
 DTEND;TZID=Europe/London:20270112T190000
 SUMMARY:‘World Order: Fragmentation or Realignment?’ – The second ann
@@ -49,11 +49,14 @@ URL:https://www.cfg.cam.ac.uk/events/world-order-fragmentation-or-realignme
  nt/
 CATEGORIES:International
 DESCRIPTION:Centre for Geopolitics\nTopics: International\nDetails: https:/
- /www.cfg.cam.ac.uk/events/world-order-fragmentation-or-realignment/
+ /www.cfg.cam.ac.uk/events/world-order-fragmentation-or-realignment/\nSign-
+ up needed: https://www.eventbrite.co.uk/e/world-order-fragmentation-or-rea
+ lignment-tickets-2007754960133\nIs the international order fragmenting\, o
+ r are we witnessing a realignment of power?
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-273975@cambridge-events
-DTSTAMP:20261225T060050Z
+DTSTAMP:20261225T134721Z
 DTSTART;TZID=Europe/London:20270119T140000
 DTEND;TZID=Europe/London:20270119T150000
 SUMMARY:Counterfeit Procedure: How 'Digital Arrest' Fraud Simulates the Sta
@@ -81,7 +84,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:centre-bosnian-serbian-relations-after-the-student-lists-victory-betwee
  n-hope-an@cambridge-events
-DTSTAMP:20261225T060050Z
+DTSTAMP:20261225T134721Z
 DTSTART;TZID=Europe/London:20270119T170000
 DTEND;TZID=Europe/London:20270119T183000
 SUMMARY:Bosnian-Serbian relations after the Student List’s victory: Betwe
@@ -96,7 +99,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:centre-chinas-ai-governance-political-narratives-and-geopolitical-ambit
  ions@cambridge-events
-DTSTAMP:20261225T060050Z
+DTSTAMP:20261225T134721Z
 DTSTART;TZID=Europe/London:20270128T140000
 DTEND;TZID=Europe/London:20270128T153000
 SUMMARY:China’s AI governance: Political narratives and geopolitical ambi
@@ -110,7 +113,7 @@ DESCRIPTION:Centre for Geopolitics\nTopics: Politics\, International\, Poli
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-274488@cambridge-events
-DTSTAMP:20261225T060050Z
+DTSTAMP:20261225T134721Z
 DTSTART;TZID=Europe/London:20270201T170000
 DTEND;TZID=Europe/London:20270201T190000
 SUMMARY:How the UK navigated the 1973 oil shock through debt\, diplomacy an
@@ -135,9 +138,28 @@ DESCRIPTION:Speaker: James Sladden\, University of Cambridge\nFinancial His
  crisis which challenged the power of the industrialise
 END:VEVENT
 BEGIN:VEVENT
+UID:eb-2006920534343@cambridge-events
+DTSTAMP:20261225T134721Z
+DTSTART;TZID=Europe/London:20270202T173000
+DTEND;TZID=Europe/London:20270202T183000
+SUMMARY:The New Empire of AI: Power\, Inequality and the Making of an AI Wo
+ rld
+LOCATION:Rosemary Murray Library\, Murray Edwards College\, Huntingdon Road
+ \, Cambridge\, CB3 0DF
+URL:https://www.eventbrite.co.uk/e/the-new-empire-of-ai-power-inequality-an
+ d-the-making-of-an-ai-world-tickets-2006920534343
+CATEGORIES:International,Rights & Justice
+DESCRIPTION:Murray Edwards College\nTopics: International\, Rights & Justic
+ e\nDetails: https://www.eventbrite.co.uk/e/the-new-empire-of-ai-power-ineq
+ uality-and-the-making-of-an-ai-world-tickets-2006920534343\nSign-up needed
+ : https://www.eventbrite.co.uk/e/the-new-empire-of-ai-power-inequality-and
+ -the-making-of-an-ai-world-tickets-2006920534343\nRosemary Murray Library 
+ Conversations
+END:VEVENT
+BEGIN:VEVENT
 UID:centre-maos-worst-defeat-in-1949-the-battle-of-kinmen-and-its-enduring-
  lessons-f@cambridge-events
-DTSTAMP:20261225T060050Z
+DTSTAMP:20261225T134721Z
 DTSTART;TZID=Europe/London:20270216T100000
 DTEND;TZID=Europe/London:20270216T110000
 SUMMARY:Mao’s worst defeat in 1949: The Battle of Kinmen and its enduring
@@ -151,7 +173,7 @@ DESCRIPTION:Centre for Geopolitics\nTopics: International\nDetails: https:/
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-273981@cambridge-events
-DTSTAMP:20261225T060050Z
+DTSTAMP:20261225T134721Z
 DTSTART;TZID=Europe/London:20270216T163000
 DTEND;TZID=Europe/London:20270216T180000
 SUMMARY:The Salmon Industry in Alaska and Corporate Colonialism: Two Histor
@@ -165,7 +187,7 @@ DESCRIPTION:Speaker: Maximilien Zahnd (Law\, University of Warwick)\nScott
 END:VEVENT
 BEGIN:VEVENT
 UID:elab-6b02f9c9af04e33bd3f411ce@cambridge-events
-DTSTAMP:20261225T060050Z
+DTSTAMP:20261225T134721Z
 DTSTART;TZID=Europe/London:20270225T173000
 DTEND;TZID=Europe/London:20270225T183000
 SUMMARY:Building the Future: Technology and Innovation with Kathleen Fisher
@@ -183,7 +205,7 @@ DESCRIPTION:King's Entrepreneurship Lab (King's E-Lab)\nHighlight: Senior f
 END:VEVENT
 BEGIN:VEVENT
 UID:talks-273872@cambridge-events
-DTSTAMP:20261225T060050Z
+DTSTAMP:20261225T134721Z
 DTSTART;TZID=Europe/London:20270309T160000
 DTEND;TZID=Europe/London:20270309T180000
 SUMMARY:Cold War - hot heritage? Making sense of the Cold War in the High N
@@ -197,9 +219,26 @@ DESCRIPTION:Speaker: Holger Nehring (History & Heritage\, University of Sti
  \nDetails: https://talks.cam.ac.uk/talk/index/273872/
 END:VEVENT
 BEGIN:VEVENT
+UID:eb-2005785615771@cambridge-events
+DTSTAMP:20261225T134721Z
+DTSTART;TZID=Europe/London:20270311T130000
+DTEND;TZID=Europe/London:20270311T170000
+SUMMARY:Advancing Climate\, Nature and Land Governance
+LOCATION:University of Cambridge\, Trinity Lane\, Cambridge\, CB2 1TN
+URL:https://www.eventbrite.ca/e/advancing-climate-nature-and-land-governanc
+ e-tickets-2005785615771
+CATEGORIES:Law,International,Policy
+DESCRIPTION:The Centre for International Sustainable Development Law (CISDL
+ )\nTopics: Law\, International\, Policy\nDetails: https://www.eventbrite.c
+ a/e/advancing-climate-nature-and-land-governance-tickets-2005785615771\nSi
+ gn-up needed: https://www.eventbrite.ca/e/advancing-climate-nature-and-lan
+ d-governance-tickets-2005785615771\nAdvancing Climate\, Nature and Land Go
+ vernance: International Law and Policy Experts Roundtables
+END:VEVENT
+BEGIN:VEVENT
 UID:centre-2027-baltic-symposium-1975-helsinki-accords-and-the-baltic@cambr
  idge-events
-DTSTAMP:20261225T060050Z
+DTSTAMP:20261225T134721Z
 DTSTART;TZID=Europe/London:20270408T090000
 DTEND;TZID=Europe/London:20270408T183000
 SUMMARY:2027 Baltic Symposium: ‘1975 Helsinki Accords and the Baltic’
