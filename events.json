@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T22:55",
+ "generated": "2026-12-26T05:54",
  "topics": [
   "Law",
   "Politics",
@@ -20,6 +20,10 @@
    "ok": true,
    "count": 0
   },
+  "POLIS (Politics & International Studies)": {
+   "ok": true,
+   "count": 0
+  },
   "Faculty of Law": {
    "ok": true,
    "count": 0
@@ -36,10 +40,6 @@
    "ok": true,
    "count": 1
   },
-  "POLIS (Politics & International Studies)": {
-   "ok": true,
-   "count": 0
-  },
   "Judge Business School": {
    "ok": true,
    "count": 8
@@ -52,14 +52,14 @@
    "ok": true,
    "count": 2
   },
+  "Centre for Geopolitics": {
+   "ok": true,
+   "count": 6
+  },
   "Eventbrite": {
    "ok": true,
    "count": 0,
    "note": "HTTP 405"
-  },
-  "Centre for Geopolitics": {
-   "ok": true,
-   "count": 6
   },
   "talks.cam": {
    "ok": true,
