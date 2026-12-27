@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:jbs-pitch-judge-1-winter-2027@cambridge-events
-DTSTAMP:20261227T131725Z
+DTSTAMP:20261227T221755Z
 DTSTART;TZID=Europe/London:20270114T160000
 DTEND;TZID=Europe/London:20270114T173000
 SUMMARY:Pitch @ Judge #1 – Winter 2027
@@ -38,25 +38,8 @@ DESCRIPTION:Accelerate Cambridge On-campus events\nTopics: Law\, Entreprene
  7/\nVentures pitching to be confirmed.
 END:VEVENT
 BEGIN:VEVENT
-UID:eb-2004116502408@cambridge-events
-DTSTAMP:20261227T131725Z
-DTSTART;TZID=Europe/London:20270121T190000
-DTEND;TZID=Europe/London:20270121T220000
-SUMMARY:Pitch Your Friend - IRL dating Night in Cambridge
-LOCATION:The Tivoli\, Cambridge\, 16 Chesterton Road\, Cambridge\, CB4 3AX
-URL:https://www.eventbrite.co.uk/e/pitch-your-friend-irl-dating-night-in-ca
- mbridge-tickets-2004116502408
-CATEGORIES:Entrepreneurship
-DESCRIPTION:Gareth Lewis Marketing & Events\nTopics: Entrepreneurship\nDeta
- ils: https://www.eventbrite.co.uk/e/pitch-your-friend-irl-dating-night-in-
- cambridge-tickets-2004116502408\nSign-up needed: https://www.eventbrite.co
- .uk/e/pitch-your-friend-irl-dating-night-in-cambridge-tickets-200411650240
- 8\nFriends pitch their single friends live on stage to an audience of sing
- les. A dating event in Cambridge like no other. Who would you pitch?
-END:VEVENT
-BEGIN:VEVENT
 UID:eb-2005295974240@cambridge-events
-DTSTAMP:20261227T131725Z
+DTSTAMP:20261227T221755Z
 DTSTART;TZID=Europe/London:20270125T170000
 DTEND;TZID=Europe/London:20270125T190000
 SUMMARY:Invent Your Entrepreneurial Self\, at Innovate Cambridge
@@ -74,7 +57,7 @@ DESCRIPTION:Katy Tuncer\nTopics: Entrepreneurship\nDetails: https://www.eve
 END:VEVENT
 BEGIN:VEVENT
 UID:eb-2003675708983@cambridge-events
-DTSTAMP:20261227T131725Z
+DTSTAMP:20261227T221755Z
 DTSTART;TZID=Europe/London:20270127T180000
 DTEND;TZID=Europe/London:20270127T200000
 SUMMARY:Cambridge AI Academy: Build your own AI Agents
@@ -91,7 +74,7 @@ DESCRIPTION:Marianna & Rifat\nTopics: Entrepreneurship\nDetails: https://ww
 END:VEVENT
 BEGIN:VEVENT
 UID:jbs-pitch-judge-2-winter-2027@cambridge-events
-DTSTAMP:20261227T131725Z
+DTSTAMP:20261227T221755Z
 DTSTART;TZID=Europe/London:20270128T160000
 DTEND;TZID=Europe/London:20270128T173000
 SUMMARY:Pitch @ Judge #2 – Winter 2027
@@ -104,7 +87,7 @@ DESCRIPTION:Accelerate Cambridge On-campus events\nTopics: Law\, Entreprene
 END:VEVENT
 BEGIN:VEVENT
 UID:elab-6b30d9c045adfe0cef7bd6d2@cambridge-events
-DTSTAMP:20261227T131725Z
+DTSTAMP:20261227T221755Z
 DTSTART;TZID=Europe/London:20270129T093000
 DTEND;TZID=Europe/London:20270129T113000
 SUMMARY:Bootstrappers Business Growth Clinic: Cambridge
@@ -121,7 +104,7 @@ DESCRIPTION:King's Entrepreneurship Lab (King's E-Lab)\nTopics: Entrepreneu
 END:VEVENT
 BEGIN:VEVENT
 UID:jbs-pitch-judge-3-winter-2027@cambridge-events
-DTSTAMP:20261227T131725Z
+DTSTAMP:20261227T221755Z
 DTSTART;TZID=Europe/London:20270211T160000
 DTEND;TZID=Europe/London:20270211T173000
 SUMMARY:Pitch @ Judge #3 – Winter 2027
@@ -134,7 +117,7 @@ DESCRIPTION:Accelerate Cambridge On-campus events\nTopics: Law\, Entreprene
 END:VEVENT
 BEGIN:VEVENT
 UID:jbs-pitch-judge-4-winter-2027@cambridge-events
-DTSTAMP:20261227T131725Z
+DTSTAMP:20261227T221755Z
 DTSTART;TZID=Europe/London:20270225T160000
 DTEND;TZID=Europe/London:20270225T173000
 SUMMARY:Pitch @ Judge #4 – Winter 2027
@@ -147,7 +130,7 @@ DESCRIPTION:Accelerate Cambridge On-campus events\nTopics: Law\, Entreprene
 END:VEVENT
 BEGIN:VEVENT
 UID:elab-6b02f9c9af04e33bd3f411ce@cambridge-events
-DTSTAMP:20261227T131725Z
+DTSTAMP:20261227T221755Z
 DTSTART;TZID=Europe/London:20270225T173000
 DTEND;TZID=Europe/London:20270225T183000
 SUMMARY:Building the Future: Technology and Innovation with Kathleen Fisher
@@ -165,7 +148,7 @@ DESCRIPTION:King's Entrepreneurship Lab (King's E-Lab)\nHighlight: Senior f
 END:VEVENT
 BEGIN:VEVENT
 UID:jbs-frontier-tech-female-founders-day@cambridge-events
-DTSTAMP:20261227T131725Z
+DTSTAMP:20261227T221755Z
 DTSTART;TZID=Europe/London:20270308T084500
 DTEND;TZID=Europe/London:20270308T173000
 SUMMARY:Frontier Tech Female Founders Day
@@ -182,7 +165,7 @@ DESCRIPTION:Accelerate Cambridge Entrepreneurship events\nTopics: Entrepren
 END:VEVENT
 BEGIN:VEVENT
 UID:jbs-pitch-judge-5-winter-2027@cambridge-events
-DTSTAMP:20261227T131725Z
+DTSTAMP:20261227T221755Z
 DTSTART;TZID=Europe/London:20270311T160000
 DTEND;TZID=Europe/London:20270311T173000
 SUMMARY:Pitch @ Judge #5 – Winter 2027

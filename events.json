@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T13:17",
+ "generated": "2026-12-27T22:17",
  "topics": [
   "Law",
   "Politics",
@@ -20,11 +20,11 @@
    "ok": true,
    "count": 0
   },
-  "POLIS (Politics & International Studies)": {
+  "Bennett": {
    "ok": true,
    "count": 0
   },
-  "Faculty of Law": {
+  "Cambridge Enterprise": {
    "ok": true,
    "count": 0
   },
@@ -32,7 +32,11 @@
    "ok": true,
    "count": 0
   },
-  "Bennett": {
+  "POLIS (Politics & International Studies)": {
+   "ok": true,
+   "count": 0
+  },
+  "Institute of Criminology": {
    "ok": true,
    "count": 0
   },
@@ -40,11 +44,7 @@
    "ok": true,
    "count": 2
   },
-  "Institute of Criminology": {
-   "ok": true,
-   "count": 0
-  },
-  "Cambridge Enterprise": {
+  "Faculty of Law": {
    "ok": true,
    "count": 0
   },
@@ -58,7 +58,7 @@
   },
   "Eventbrite": {
    "ok": true,
-   "count": 13
+   "count": 14
   },
   "talks.cam": {
    "ok": true,
@@ -268,29 +268,6 @@
    "highlightWhy": []
   },
   {
-   "id": "eb-2004116502408",
-   "title": "Pitch Your Friend - IRL dating Night in Cambridge",
-   "start": "2027-01-21T19:00",
-   "end": "2027-01-21T22:00",
-   "allDay": false,
-   "venue": "The Tivoli, Cambridge, 16 Chesterton Road, Cambridge, CB4 3AX",
-   "speaker": "",
-   "organiser": "Gareth Lewis Marketing & Events",
-   "series": "",
-   "description": "Friends pitch their single friends live on stage to an audience of singles. A dating event in Cambridge like no other. Who would you pitch?",
-   "url": "https://www.eventbrite.co.uk/e/pitch-your-friend-irl-dating-night-in-cambridge-tickets-2004116502408",
-   "source": "Eventbrite: Gareth Lewis Marketing & Events",
-   "sourceGroup": "Eventbrite",
-   "booking": "https://www.eventbrite.co.uk/e/pitch-your-friend-irl-dating-night-in-cambridge-tickets-2004116502408",
-   "topics": [
-    "Entrepreneurship"
-   ],
-   "alsoListed": [],
-   "access": "register",
-   "highlight": false,
-   "highlightWhy": []
-  },
-  {
    "id": "eb-2004774391171",
    "title": "Mackenzie Stuart Lecture 2027",
    "start": "2027-01-22T17:30",
@@ -462,6 +439,29 @@
    "highlightWhy": []
   },
   {
+   "id": "eb-2007704118063",
+   "title": "Is the AI race a threat to humanity",
+   "start": "2027-01-28T19:30",
+   "end": "2027-01-28T21:00",
+   "allDay": false,
+   "venue": "Friends Meeting House, 12 Jesus Lane, Cambridge, CB5 8BA",
+   "speaker": "",
+   "organiser": "Cambridge Socialist Workers Party",
+   "series": "",
+   "description": "An introduction to the fast moving world of AI, what impact it is having on the political economy and how socialist should respond.",
+   "url": "https://www.eventbrite.com/e/is-the-ai-race-a-threat-to-humanity-tickets-2007704118063",
+   "source": "Eventbrite: Cambridge Socialist Workers Party",
+   "sourceGroup": "Eventbrite",
+   "booking": "https://www.eventbrite.com/e/is-the-ai-race-a-threat-to-humanity-tickets-2007704118063",
+   "topics": [
+    "Politics"
+   ],
+   "alsoListed": [],
+   "access": "register",
+   "highlight": false,
+   "highlightWhy": []
+  },
+  {
    "id": "elab-6b30d9c045adfe0cef7bd6d2",
    "title": "Bootstrappers Business Growth Clinic: Cambridge",
    "start": "2027-01-29T09:30",
@@ -533,6 +533,32 @@
    "access": "register",
    "highlight": false,
    "highlightWhy": []
+  },
+  {
+   "id": "eb-2005878465487",
+   "title": "Tort Law and Climate Change - Cambridge Seminar Series Law & Climate Crisis",
+   "start": "2027-02-05T16:00",
+   "end": "2027-02-05T18:00",
+   "allDay": false,
+   "venue": "David Attenborough Building, Pembroke Street, Cambridge, CB2 3QZ",
+   "speaker": "",
+   "organiser": "The Centre for Climate Engagement at Hughes Hall",
+   "series": "",
+   "description": "In this seminar, Lord Philip Sales (UK Supreme Court) examines tort law in the context of climate change.",
+   "url": "https://www.eventbrite.co.uk/e/tort-law-and-climate-change-cambridge-seminar-series-law-climate-crisis-tickets-2005878465487",
+   "source": "Eventbrite: The Centre for Climate Engagement at Hughes Hall",
+   "sourceGroup": "Eventbrite",
+   "booking": "https://www.eventbrite.co.uk/e/tort-law-and-climate-change-cambridge-seminar-series-law-climate-crisis-tickets-2005878465487",
+   "topics": [
+    "Law",
+    "Policy"
+   ],
+   "alsoListed": [],
+   "access": "register",
+   "highlight": true,
+   "highlightWhy": [
+    "Senior figure speaking (Lord)"
+   ]
   },
   {
    "id": "talks-273737",
