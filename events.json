@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T06:27",
+ "generated": "2026-12-30T23:41",
  "topics": [
   "Law",
   "Politics",
@@ -16,13 +16,9 @@
    "ok": true,
    "count": 0
   },
-  "Faculty of Law": {
+  "King's E-Lab": {
    "ok": true,
-   "count": 0
-  },
-  "Cambridge Enterprise": {
-   "ok": true,
-   "count": 0
+   "count": 5
   },
   "Institute of Criminology": {
    "ok": true,
@@ -32,13 +28,17 @@
    "ok": true,
    "count": 0
   },
-  "POLIS (Politics & International Studies)": {
+  "Faculty of Law": {
    "ok": true,
    "count": 0
   },
-  "King's E-Lab": {
+  "Cambridge Enterprise": {
    "ok": true,
-   "count": 2
+   "count": 0
+  },
+  "POLIS (Politics & International Studies)": {
+   "ok": true,
+   "count": 0
   },
   "Judge Business School": {
    "ok": true,
@@ -59,7 +59,7 @@
   },
   "Centre for Geopolitics": {
    "ok": true,
-   "count": 6
+   "count": 5
   },
   "talks.cam": {
    "ok": true,
@@ -68,26 +68,26 @@
  },
  "events": [
   {
-   "id": "centre-fragile-fortress-kaliningrad-russias-achilles-heel",
-   "title": "‘Fragile Fortress’ – Kaliningrad: Russia’s Achilles heel",
-   "start": "2027-01-07T13:30",
-   "end": "2027-01-07T18:30",
+   "id": "elab-6b35733ecc53501bc0a49b5b",
+   "title": "E-Lab 2027 Social Venture Residential",
+   "start": "2027-01-11T08:30",
+   "end": "2027-01-13T17:30",
    "allDay": false,
    "venue": "",
    "speaker": "",
-   "organiser": "Centre for Geopolitics",
+   "organiser": "King's Entrepreneurship Lab (King's E-Lab)",
    "series": "",
-   "description": "",
-   "url": "https://www.cfg.cam.ac.uk/events/fragile-fortress-kaliningrad-russias-achilles-heel/",
-   "source": "Centre for Geopolitics",
-   "sourceGroup": "Research centre",
+   "description": "‍The E-Lab Social Venture Residential, run in collaboration with the Mastercard Foundation programme is designed to support students of all disciplines in developing sustainable and ethical projects with a positive social and environmental impact.",
+   "url": "https://www.kingselab.org/all-events/2027-social-venture-residential",
+   "source": "King's E-Lab",
+   "sourceGroup": "Entrepreneurship",
    "booking": null,
    "topics": [
-    "International"
+    "Entrepreneurship"
    ],
    "alsoListed": [],
-   "access": "register",
-   "accessNote": "Places are limited and attendance is by invitation only.",
+   "access": "",
+   "accessNote": "",
    "highlight": false,
    "highlightWhy": []
   },
@@ -108,6 +108,30 @@
    "booking": null,
    "topics": [
     "International"
+   ],
+   "alsoListed": [],
+   "access": "",
+   "accessNote": "",
+   "highlight": false,
+   "highlightWhy": []
+  },
+  {
+   "id": "elab-6b3581ffb704c3774ec94287",
+   "title": "Social Ventures Residential Showcase & Celebration Dinner 2027",
+   "start": "2027-01-13T18:00",
+   "end": "2027-01-13T21:30",
+   "allDay": false,
+   "venue": "Kings College Cambridge , King's Parade",
+   "speaker": "",
+   "organiser": "King's Entrepreneurship Lab (King's E-Lab)",
+   "series": "",
+   "description": "The residential ends on a high on Wednesday 13th January. At the final showcase, kicking off at 6pm, each team pitches its venture to mentors and the E-Lab community followed by a drinks reception and celebration dinner at King's.",
+   "url": "https://www.kingselab.org/all-events/e-lab-svr-showcase-dinner",
+   "source": "King's E-Lab",
+   "sourceGroup": "Entrepreneurship",
+   "booking": null,
+   "topics": [
+    "Entrepreneurship"
    ],
    "alsoListed": [],
    "access": "",
@@ -483,6 +507,33 @@
    "alsoListed": [],
    "access": "",
    "accessNote": "",
+   "highlight": false,
+   "highlightWhy": []
+  },
+  {
+   "id": "elab-6b35849f6f002474bec927c2",
+   "title": "The Drone Revolution: Nataliya Gumenyuk on How Ukraine Is Changing the Way Wars Are Fought",
+   "start": "2027-02-18T17:30",
+   "end": "2027-02-18T18:30",
+   "allDay": false,
+   "venue": "King's College, King's Parade",
+   "speaker": "",
+   "organiser": "King's Entrepreneurship Lab (King's E-Lab)",
+   "series": "",
+   "description": "Join King's College Provost Gillian Tett for a conversation with Ukrainian journalist and author Nataliya Gumenyuk about how Ukraine's use of drones is reshaping modern warfare, and what that means for conflict reporting, international security and accountability for war crimes. Nataliya's forthcoming book, The Drone Revolution , is published in February 2027.",
+   "url": "https://www.kingselab.org/all-events/nataliya-gumenyuk",
+   "source": "King's E-Lab",
+   "sourceGroup": "Entrepreneurship",
+   "booking": "https://www.eventbrite.co.uk/e/the-drone-revolution-nataliya-gumenyuk-in-conversation-with-gillian-tett-tickets-2008250697898?aff=oddtdtcreator",
+   "topics": [
+    "Entrepreneurship",
+    "Politics",
+    "International",
+    "Criminology"
+   ],
+   "alsoListed": [],
+   "access": "register",
+   "accessNote": "TICKETS : Register here ! Registration will open closer to the time.",
    "highlight": false,
    "highlightWhy": []
   },

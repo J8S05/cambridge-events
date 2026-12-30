@@ -24,4 +24,25 @@ DTSTART:19701025T020000
 RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:elab-6b35849f6f002474bec927c2@cambridge-events
+DTSTAMP:20261230T234102Z
+DTSTART;TZID=Europe/London:20270218T173000
+DTEND;TZID=Europe/London:20270218T183000
+SUMMARY:The Drone Revolution: Nataliya Gumenyuk on How Ukraine Is Changing 
+ the Way Wars Are Fought
+LOCATION:King's College\, King's Parade
+URL:https://www.kingselab.org/all-events/nataliya-gumenyuk
+CATEGORIES:Entrepreneurship,Politics,International,Criminology
+DESCRIPTION:King's Entrepreneurship Lab (King's E-Lab)\nTopics: Entrepreneu
+ rship\, Politics\, International\, Criminology\nDetails: https://www.kings
+ elab.org/all-events/nataliya-gumenyuk\nSign-up needed: https://www.eventbr
+ ite.co.uk/e/the-drone-revolution-nataliya-gumenyuk-in-conversation-with-gi
+ llian-tett-tickets-2008250697898?aff=oddtdtcreator\nJoin King's College Pr
+ ovost Gillian Tett for a conversation with Ukrainian journalist and author
+  Nataliya Gumenyuk about how Ukraine's use of drones is reshaping modern w
+ arfare\, and what that means for conflict reporting\, international securi
+ ty and accountability for war crimes. Nataliya's forthcoming book\, The Dr
+ one Revolution \, is published in February 2027.
+END:VEVENT
 END:VCALENDAR
