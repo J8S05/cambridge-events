@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T06:55",
+ "generated": "2027-01-01T19:53",
  "topics": [
   "Law",
   "Politics",
@@ -20,6 +20,10 @@
    "ok": true,
    "count": 0
   },
+  "Institute of Criminology": {
+   "ok": true,
+   "count": 0
+  },
   "Faculty of Law": {
    "ok": true,
    "count": 0
@@ -29,10 +33,6 @@
    "count": 0
   },
   "POLIS (Politics & International Studies)": {
-   "ok": true,
-   "count": 0
-  },
-  "Institute of Criminology": {
    "ok": true,
    "count": 0
   },
